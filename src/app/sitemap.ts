@@ -15,7 +15,13 @@ export const sitemapPaths = [
   '/products/zones-tonales',
   '/dev',
   '/epk',
+  '/forfait-ia',
 ] as const
+
+// Pages published in a subset of locales only (default: every locale).
+const pathLocales: Partial<Record<(typeof sitemapPaths)[number], readonly string[]>> = {
+  '/forfait-ia': ['fr'],
+}
 
 // Only publicly-linked, ready pages.
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -24,7 +30,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return sitemapPaths.flatMap((path) => {
     const entry = dates[path]
     const lastModified = entry?.date ? new Date(entry.date) : undefined
-    return locales.map((locale) => ({
+    const pageLocales = pathLocales[path] ?? locales
+    return pageLocales.map((locale) => ({
       url: `${SITE_URL}/${locale}${path}`,
       ...(lastModified ? { lastModified } : {}),
       changeFrequency: 'monthly' as const,
@@ -32,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: {
         languages: {
           ...Object.fromEntries(
-            locales.map((loc) => [loc, `${SITE_URL}/${loc}${path}`])
+            pageLocales.map((loc) => [loc, `${SITE_URL}/${loc}${path}`])
           ),
           'x-default': `${SITE_URL}/fr${path}`,
         },

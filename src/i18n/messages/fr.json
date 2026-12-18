@@ -864,5 +864,134 @@
       },
       "honest": "Il existe des outils de dossier de presse bon marché, et certains sont bons. Si vous aimez écrire votre bio et trier vos photos, utilisez-en un. Ceci s’adresse au musicien qui préfère jouer, et veut que quelqu’un avec un regard d’éditeur décide de ce que le programmateur voit en premier."
     }
+  },
+  "forfaitIa": {
+    "meta": {
+      "title": "Forfait IA : faire disparaître l'admin des PME de service",
+      "description": "Expert IA de l'admin pour les PME de service à Bruxelles et en Wallonie. Une automatisation branchée sur vos outils actuels, au forfait. Parlons 45 minutes de votre admin."
+    },
+    "cta": "Parlons 45 minutes de votre admin",
+    "hero": {
+      "eyebrow": "Forfait IA · Boris Rorsvort",
+      "h1": "Votre équipe retape les mêmes infos d'un outil à l'autre. Je branche vos outils pour qu'elle arrête.",
+      "sub": "Je suis expert IA pour faire disparaître l'admin des PME de service : une automatisation branchée sur vos outils actuels, au forfait et pas à la journée.",
+      "honest": "Si ce n'est pas pour vous, je vous le dirai."
+    },
+    "chain": {
+      "label": "Exemple",
+      "caption": "Une seule info, cinq saisies.",
+      "captionAfter": "Une seule info, une seule saisie.",
+      "value": "12 mars · 180 invités · Namur",
+      "auto": "rempli tout seul",
+      "rows": {
+        "mail": "Mail",
+        "sheet": "Tableur",
+        "quote": "Devis",
+        "planning": "Planning",
+        "invoice": "Facture"
+      }
+    },
+    "problem": {
+      "eyebrow": "Le problème",
+      "h2": "Une date, un lieu, un nombre d'invités. Combien de fois votre équipe les retape-t-elle ?",
+      "p1": "On les lit dans un mail, on les copie dans un tableur, puis on les retape dans le devis, dans le planning et dans la facture. Chaque outil a sa case, et c'est quelqu'un de votre équipe qui fait le lien à la main.",
+      "p2": "Vous payez des gens compétents pour faire du copier-coller. Vous savez que l'IA pourrait aider, mais personne n'a le temps de s'y mettre, et chacun bricole avec ChatGPT dans son coin.",
+      "p3": "Acheter un outil de plus n'y change pas grand-chose : souvent, il ajoute une saisie."
+    },
+    "change": {
+      "eyebrow": "Ce qui change",
+      "h2": "Le lundi matin, l'info est déjà au bon endroit.",
+      "items": {
+        "mail": "Le mail reçu est lu, et ce qu'il contient est rangé dans le bon tableau et le bon document.",
+        "once": "Une info saisie une fois passe d'un outil à l'autre sans qu'on la retape.",
+        "followups": "La liste des relances dues vous attend le matin."
+      },
+      "outro": "Votre équipe garde ses heures pour les événements."
+    },
+    "guide": {
+      "eyebrow": "Qui je suis",
+      "h2": "J'ai commencé par mon propre admin.",
+      "p1": "Je suis musicien, et je booke des concerts : des lieux, des contrats, des fiches techniques, des relances, et des contacts à retrouver dans des mois de mails. Avant de le proposer à une PME, je l'ai fait disparaître chez moi.",
+      "listLabel": "Ce qui tourne aujourd'hui chez moi",
+      "proofs": {
+        "venues": {
+          "figure": "1 426",
+          "text": "lieux de concert dans un carnet qui se tient à jour tout seul. Les lieux ont été importés, géolocalisés, enrichis, dédoublonnés et notés, et chaque matin il me sort la liste des relances dues."
+        },
+        "mail": {
+          "title": "Un secrétaire qui lit mes mails",
+          "text": "Il reporte chaque message dans le bon tableau et le bon document, puis l'archive. Chaque semaine, il me donne les tâches à anticiper."
+        },
+        "pipeline": {
+          "title": "Des assistants qui suivent un pipeline de prospection",
+          "text": "Ils cherchent, trient, préparent les brouillons de mails et les relances, et tiennent les statistiques."
+        },
+        "production": {
+          "title": "Une chaîne de production pour les sites et les identités graphiques",
+          "text": "Plusieurs assistants travaillent en parallèle, des propositions à la mise en ligne, avec des relectures entre les deux."
+        }
+      }
+    },
+    "plan": {
+      "eyebrow": "Comment ça se passe",
+      "h2": "Trois étapes. La première ne vous engage à rien.",
+      "steps": {
+        "call": "On parle 45 minutes de votre admin. Vous me montrez où votre équipe cherche, collecte et retape.",
+        "verdict": "Je vous dis ce qui peut disparaître, et ce qui ne vaut pas la peine d'être automatisé.",
+        "build": "Je branche l'automatisation sur les outils que vous utilisez déjà, pour un forfait fixé d'avance et pas à la journée."
+      }
+    },
+    "fit": {
+      "eyebrow": "Pour qui",
+      "h2": "Les PME de service de 20 à 200 personnes, à Bruxelles et en Wallonie.",
+      "p1": "Des agences d'événementiel d'abord, puis le recrutement, la communication, les voyages de groupe et les RH. Le plus souvent, il y a plusieurs équipes, des freelances autour, et des infos qui passent à la main d'un outil à l'autre.",
+      "notFor": "Si votre équipe s'en sort très bien avec ChatGPT, ou si l'admin tient chez vous en deux heures par semaine, ce n'est sûrement pas pour vous."
+    },
+    "faq": {
+      "eyebrow": "Questions",
+      "items": {
+        "price": {
+          "q": "C'est combien ?",
+          "a": "Ça dépend de ce que vous voulez faire disparaître, et c'est ce qu'on regarde pendant les 45 minutes. Le prix est un forfait, jamais un nombre de jours."
+        },
+        "chatgpt": {
+          "q": "On fait déjà tout avec ChatGPT.",
+          "a": "Tant mieux. Et ce que ça a fait disparaître de votre admin vous suffit ?"
+        },
+        "tools": {
+          "q": "Faut-il changer d'outils ?",
+          "a": "Non. Je branche l'automatisation sur ceux que vous utilisez déjà."
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "Prendre 45 minutes",
+      "h2": "Chaque semaine sans rien changer, ce sont les mêmes heures de ressaisie.",
+      "lead": "Prenons 45 minutes pour regarder votre situation. Pour qu'elles servent vraiment, notez d'ici là les trois tâches que votre équipe retape le plus souvent.",
+      "no": "N'hésitez pas à me dire non.",
+      "closing": "Une info saisie une fois ne devrait plus jamais être retapée.",
+      "direct": "Vous préférez écrire vous-même ?"
+    },
+    "form": {
+      "labelName": "Prénom et nom",
+      "labelCompany": "Entreprise",
+      "labelEmail": "Adresse professionnelle",
+      "labelSize": "Taille de l'équipe",
+      "sizeOptions": {
+        "lt20": "Moins de 20 personnes",
+        "20to50": "20 à 50 personnes",
+        "50to200": "50 à 200 personnes",
+        "gt200": "Plus de 200 personnes"
+      },
+      "labelRetype": "Ce que votre équipe retape le plus",
+      "optional": "facultatif",
+      "placeholderRetype": "Par exemple : les infos d'une demande, recopiées dans le devis puis dans le planning.",
+      "submit": "Envoyer ma demande d'appel",
+      "notice": "Je vous réponds sous 24 h ouvrables avec deux créneaux de 45 minutes, en matinée.",
+      "mailSubject": "Forfait IA : demande d'appel de {name}",
+      "successTitle": "Votre messagerie vient d'ouvrir le message.",
+      "successSub": "Il ne reste qu'à l'envoyer. Je vous réponds sous 24 h ouvrables avec deux créneaux.",
+      "successFallback": "Rien ne s'est ouvert ? Écrivez-moi directement à"
+    }
   }
 }
