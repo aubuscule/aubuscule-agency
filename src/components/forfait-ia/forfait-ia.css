@@ -346,6 +346,7 @@
 /* ---- Contact ---------------------------------------------------------- */
 
 .fia-contact {
+  scroll-margin-top: var(--sp-20);
   display: grid;
   grid-template-columns: 0.85fr 1.15fr;
   gap: var(--sp-14);
