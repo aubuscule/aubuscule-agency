@@ -22,6 +22,8 @@ export async function generateMetadata({
     alternates: {
       canonical: '/fr/forfait-ia',
     },
+    // tasteskill page kind (design-taste-frontend): a service, site-kind other
+    other: { 'site-kind': 'other', 'page-type': 'service' },
     openGraph: {
       title: t('title'),
       description: t('description'),

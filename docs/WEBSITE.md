@@ -1,5 +1,13 @@
 # Website
 
+> **Refonte du 18/12.** Les textes en ligne sont ceux de `src/i18n/messages/fr.json` (espace `forfaitIa`), réécrits à partir de `docs/OFFER.md`. Les briefs plus bas décrivent la version du 16/12 et servent d'historique.
+>
+> - **Quoi** : « Automatisation IA de l'admin pour PME de service ». Six tâches nommées (tri des e-mails, enrichissement de base de données, recherche et prospection, création automatique de documents, synchronisation de données, répondeur automatique), au forfait, sans abonnement.
+> - **Pour qui** : gérants de PME de service de 20 à 200 personnes, Belgique francophone, l'événementiel d'abord.
+> - **Pourquoi moi** : deux des six automatisations tournent déjà chaque jour, chez Boris et chez AF Booking ; Boris a d'abord automatisé son propre admin de booking ; il dit non pendant l'appel s'il ne voit pas de gain.
+> - **Ton** : « je », vouvoiement, phrases courtes, pas de « clients », « solutions », « résultats », « révolutionner », « booster », pas de tiret cadratin. Relecture par un lecteur neuf (sous-agent qui ne voyait que le texte), puis `humanizer` et `typography` (fr).
+> - **Titre retenu** : « Automatisation IA de l'admin pour PME de service ». Variantes : « Forfait IA : l'admin des PME de service, automatisée » ; « Forfait IA zéro ressaisie, pour PME de service ».
+
 Périmètre : la page Forfait IA (voir CREATE-WEBSITE-PLAN.md). Phases 2 et 3. Statut : plan et textes validés par Boris le 16/12, sauf le titre (concours de titres en cours, le titre A sert de texte provisoire). Codé dans `src/components/forfait-ia/` et `src/app/[locale]/forfait-ia/`.
 
 ## Sitemap

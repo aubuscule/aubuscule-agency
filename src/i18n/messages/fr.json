@@ -867,131 +867,134 @@
   },
   "forfaitIa": {
     "meta": {
-      "title": "Forfait IA : faire disparaître l'admin des PME de service",
-      "description": "Expert IA de l'admin pour les PME de service à Bruxelles et en Wallonie. Une automatisation branchée sur vos outils actuels, au forfait. Parlons 45 minutes de votre admin."
+      "title": "Forfait IA : automatisation de l’admin pour PME de service",
+      "description": "J’automatise ce que votre équipe retape à la main : e-mails, fiches, devis. Pour les PME de service de 20 à 200 personnes en Belgique francophone, au forfait."
     },
-    "cta": "Parlons 45 minutes de votre admin",
+    "cta": "Demander un appel de 45 minutes",
     "hero": {
-      "eyebrow": "Forfait IA · Boris Rorsvort",
-      "h1": "Votre équipe retape les mêmes infos d'un outil à l'autre. Je branche vos outils pour qu'elle arrête.",
-      "sub": "Je suis expert IA pour faire disparaître l'admin des PME de service : une automatisation branchée sur vos outils actuels, au forfait et pas à la journée.",
-      "honest": "Si ce n'est pas pour vous, je vous le dirai."
+      "kicker": "Forfait IA, par Boris Rorsvort",
+      "h1": "Automatisation IA de l’admin pour PME de service",
+      "lead": "Vos e-mails triés, vos fiches complétées, vos devis remplis : ce que votre équipe retape à la main, je le confie à une automatisation branchée sur vos outils. Au forfait, sans abonnement.",
+      "honest": "Si je ne vois pas de gain pendant l’appel, je vous le dis et on s’arrête là.",
+      "photoAlt": "Boris Rorsvort, en veste sombre, dans un bureau",
+      "floatLabel": "Déjà en place",
+      "floatText": "Deux des six automatisations tournent chaque jour, chez moi et chez AF Booking."
     },
-    "chain": {
-      "label": "Exemple",
-      "caption": "Une seule info, cinq saisies.",
-      "captionAfter": "Une seule info, une seule saisie.",
-      "value": "12 mars · 180 invités · Namur",
-      "auto": "rempli tout seul",
-      "rows": {
-        "mail": "Mail",
-        "sheet": "Tableur",
-        "quote": "Devis",
-        "planning": "Planning",
-        "invoice": "Facture"
-      }
-    },
-    "problem": {
-      "eyebrow": "Le problème",
-      "h2": "Une date, un lieu, un nombre d'invités. Combien de fois votre équipe les retape-t-elle ?",
-      "p1": "On les lit dans un mail, on les copie dans un tableur, puis on les retape dans le devis, dans le planning et dans la facture. Chaque outil a sa case, et c'est quelqu'un de votre équipe qui fait le lien à la main.",
-      "p2": "Vous payez des gens compétents pour faire du copier-coller. Vous savez que l'IA pourrait aider, mais personne n'a le temps de s'y mettre, et chacun bricole avec ChatGPT dans son coin.",
-      "p3": "Acheter un outil de plus n'y change pas grand-chose : souvent, il ajoute une saisie."
-    },
-    "change": {
-      "eyebrow": "Ce qui change",
-      "h2": "Le lundi matin, l'info est déjà au bon endroit.",
+    "tasks": {
+      "h2": "Six tâches que j’automatise.",
+      "h2Muted": "On choisit pendant l’appel celle qui fait gagner le plus.",
       "items": {
-        "mail": "Le mail reçu est lu, et ce qu'il contient est rangé dans le bon tableau et le bon document.",
-        "once": "Une info saisie une fois passe d'un outil à l'autre sans qu'on la retape.",
-        "followups": "La liste des relances dues vous attend le matin."
-      },
-      "outro": "Votre équipe garde ses heures pour les événements."
-    },
-    "guide": {
-      "eyebrow": "Qui je suis",
-      "h2": "J'ai commencé par mon propre admin.",
-      "p1": "Je suis musicien, et je booke des concerts : des lieux, des contrats, des fiches techniques, des relances, et des contacts à retrouver dans des mois de mails. Avant de le proposer à une PME, je l'ai fait disparaître chez moi.",
-      "listLabel": "Ce qui tourne aujourd'hui chez moi",
-      "proofs": {
-        "venues": {
-          "figure": "1 426",
-          "text": "lieux de concert dans un carnet qui se tient à jour tout seul. Les lieux ont été importés, géolocalisés, enrichis, dédoublonnés et notés, et chaque matin il me sort la liste des relances dues."
-        },
         "mail": {
-          "title": "Un secrétaire qui lit mes mails",
-          "text": "Il reporte chaque message dans le bon tableau et le bon document, puis l'archive. Chaque semaine, il me donne les tâches à anticiper."
+          "title": "Tri des e-mails",
+          "text": "Chaque message reçu est lu, classé et rangé dans le bon dossier ou le bon tableau."
         },
-        "pipeline": {
-          "title": "Des assistants qui suivent un pipeline de prospection",
-          "text": "Ils cherchent, trient, préparent les brouillons de mails et les relances, et tiennent les statistiques."
+        "base": {
+          "title": "Enrichissement de base de données",
+          "text": "Vos fiches de contacts se remplissent avec les coordonnées et les informations qui manquent."
         },
-        "production": {
-          "title": "Une chaîne de production pour les sites et les identités graphiques",
-          "text": "Plusieurs assistants travaillent en parallèle, des propositions à la mise en ligne, avec des relectures entre les deux."
+        "prospects": {
+          "title": "Recherche et prospection",
+          "text": "Une liste d’entreprises à contacter, trouvée et triée, avec un premier brouillon de message pour chacune."
+        },
+        "docs": {
+          "title": "Création automatique de documents",
+          "text": "Devis, contrats et fiches se remplissent avec les infos que vous avez déjà."
+        },
+        "sync": {
+          "title": "Synchronisation de données",
+          "text": "Une info saisie dans un outil arrive dans les autres sans qu’on la retape."
+        },
+        "reply": {
+          "title": "Répondeur automatique",
+          "text": "Les questions qui reviennent reçoivent tout de suite une première réponse, écrite à partir de vos infos."
         }
       }
     },
-    "plan": {
-      "eyebrow": "Comment ça se passe",
-      "h2": "Trois étapes. La première ne vous engage à rien.",
-      "steps": {
-        "call": "On parle 45 minutes de votre admin. Vous me montrez où votre équipe cherche, collecte et retape.",
-        "verdict": "Je vous dis ce qui peut disparaître, et ce qui ne vaut pas la peine d'être automatisé.",
-        "build": "Je branche l'automatisation sur les outils que vous utilisez déjà, pour un forfait fixé d'avance et pas à la journée."
+    "statement": {
+      "h2": "Boris Rorsvort, musicien et développeur",
+      "before": "Une info saisie une fois chez vous ne devrait plus jamais être",
+      "strong": "retapée",
+      "after": ".",
+      "bio": "Je suis musicien et je booke des concerts : des lieux, des contrats, des relances et beaucoup de mails. J’ai d’abord automatisé cet admin-là, avant de le proposer à des PME."
+    },
+    "steps": {
+      "h2": "Un projet en trois étapes",
+      "items": {
+        "call": {
+          "title": "Un appel de 45 minutes",
+          "text": "Vous me montrez ce que l’équipe retape, et je vous dis ce qui peut disparaître."
+        },
+        "price": {
+          "title": "Un forfait fixé avant de commencer",
+          "text": "On choisit ensemble la tâche à automatiser, les modèles d’IA et l’endroit où vos données sont hébergées."
+        },
+        "build": {
+          "title": "Une automatisation branchée sur vos outils",
+          "text": "Je la construis et je la branche sur ce que l’équipe utilise déjà. Pas d’abonnement ensuite."
+        }
       }
     },
-    "fit": {
-      "eyebrow": "Pour qui",
-      "h2": "Les PME de service de 20 à 200 personnes, à Bruxelles et en Wallonie.",
-      "p1": "Des agences d'événementiel d'abord, puis le recrutement, la communication, les voyages de groupe et les RH. Le plus souvent, il y a plusieurs équipes, des freelances autour, et des infos qui passent à la main d'un outil à l'autre.",
-      "notFor": "Si votre équipe s'en sort très bien avec ChatGPT, ou si l'admin tient chez vous en deux heures par semaine, ce n'est sûrement pas pour vous."
-    },
     "faq": {
-      "eyebrow": "Questions",
+      "h2": "Questions des gérants",
       "items": {
-        "price": {
-          "q": "C'est combien ?",
-          "a": "Ça dépend de ce que vous voulez faire disparaître, et c'est ce qu'on regarde pendant les 45 minutes. Le prix est un forfait, jamais un nombre de jours."
+        "who": {
+          "q": "Pour qui ?",
+          "a": "Les PME de service de 20 à 200 personnes en Belgique francophone, l’événementiel d’abord. Si votre équipe a déjà automatisé ces tâches, ce n’est sûrement pas pour vous."
         },
-        "chatgpt": {
-          "q": "On fait déjà tout avec ChatGPT.",
-          "a": "Tant mieux. Et ce que ça a fait disparaître de votre admin vous suffit ?"
+        "price": {
+          "q": "Combien ça coûte ?",
+          "a": "Un forfait fixé après l’appel, selon ce qu’on automatise. Jamais à la journée, et pas d’abonnement."
+        },
+        "data": {
+          "q": "Et nos données ?",
+          "a": "Les modèles d’IA et l’hébergement se choisissent au cas par cas, avec vous."
         },
         "tools": {
-          "q": "Faut-il changer d'outils ?",
-          "a": "Non. Je branche l'automatisation sur ceux que vous utilisez déjà."
+          "q": "Faut-il changer d’outils ?",
+          "a": "Non. L’automatisation se branche sur les outils que l’équipe utilise déjà, quand ils le permettent : je vous le dis pendant l’appel."
         }
       }
     },
     "contact": {
-      "eyebrow": "Prendre 45 minutes",
-      "h2": "Chaque semaine sans rien changer, ce sont les mêmes heures de ressaisie.",
-      "lead": "Prenons 45 minutes pour regarder votre situation. Pour qu'elles servent vraiment, notez d'ici là les trois tâches que votre équipe retape le plus souvent.",
-      "no": "N'hésitez pas à me dire non.",
-      "closing": "Une info saisie une fois ne devrait plus jamais être retapée.",
-      "direct": "Vous préférez écrire vous-même ?"
+      "h2": "Un appel de 45 minutes avec moi",
+      "lead": "Pour que l’appel serve, notez d’ici là les trois tâches que votre équipe retape le plus souvent.",
+      "next": {
+        "reply": "Une réponse sous 24 h ouvrables, avec deux créneaux en matinée",
+        "call": "Un appel de 45 minutes, avec moi",
+        "honest": "Si je ne vois pas de gain, je vous le dis et on s’arrête là"
+      }
     },
     "form": {
       "labelName": "Prénom et nom",
       "labelCompany": "Entreprise",
       "labelEmail": "Adresse professionnelle",
-      "labelSize": "Taille de l'équipe",
+      "labelSize": "Taille de l’équipe",
       "sizeOptions": {
         "lt20": "Moins de 20 personnes",
         "20to50": "20 à 50 personnes",
         "50to200": "50 à 200 personnes",
         "gt200": "Plus de 200 personnes"
       },
-      "labelRetype": "Ce que votre équipe retape le plus",
-      "optional": "facultatif",
-      "placeholderRetype": "Par exemple : les infos d'une demande, recopiées dans le devis puis dans le planning.",
-      "submit": "Envoyer ma demande d'appel",
-      "notice": "Je vous réponds sous 24 h ouvrables avec deux créneaux de 45 minutes, en matinée.",
-      "mailSubject": "Forfait IA : demande d'appel de {name}",
-      "successTitle": "Votre messagerie vient d'ouvrir le message.",
-      "successSub": "Il ne reste qu'à l'envoyer. Je vous réponds sous 24 h ouvrables avec deux créneaux.",
-      "successFallback": "Rien ne s'est ouvert ? Écrivez-moi directement à"
+      "labelRetype": "Ce que votre équipe retape le plus (facultatif)",
+      "errorName": "Écrivez votre prénom et votre nom.",
+      "errorCompany": "Écrivez le nom de votre entreprise.",
+      "errorEmail": "Écrivez une adresse e-mail complète, par exemple prenom@entreprise.be.",
+      "errorSize": "Choisissez la taille de votre équipe.",
+      "mailSubject": "Forfait IA : demande d’appel de {name}",
+      "successTitle": "Votre demande d’appel est prête dans votre messagerie.",
+      "successSub": "Il reste à l’envoyer. Je réponds sous 24 h ouvrables avec deux créneaux en matinée.",
+      "successFallback": "Rien ne s’est ouvert ? Écrivez-moi à",
+      "statusErrors": "{count, plural, one {# champ à compléter.} other {# champs à compléter.}}"
+    },
+    "diagram": {
+      "alt": "Une automatisation au centre, reliée aux outils de l’équipe : e-mails, tableur, base de contacts, devis, planning et factures.",
+      "center": "Automatisation",
+      "mail": "E-mails",
+      "sheet": "Tableur",
+      "contacts": "Base de contacts",
+      "quote": "Devis",
+      "planning": "Planning",
+      "invoice": "Factures"
     }
   }
 }
