@@ -107,3 +107,10 @@ expectations.push(
     ok(`/${l}/dev`, { label: 'E-Ink Planner', match: /class="dev-project-note">[^<]+<\/p><a href="https:\/\/cal\.com\/aubuscule\/quick-call"/, notMatch: /href="dev\.showcase/ }),
   ),
 )
+
+// Lot 3 : /dev parle au « on » / « we » / « wij », comme l'accueil (décision de Boris, PR 25).
+expectations.push(
+  ok('/fr/dev', { label: 'voix /dev', match: /<h1[^>]*>On écrit les outils que personne ne vend\.<\/h1>/ }),
+  ok('/en/dev', { label: 'voix /dev', match: /<h1[^>]*>We write the tools nobody sells\.<\/h1>/ }),
+  ok('/nl/dev', { label: 'voix /dev', match: /<h1[^>]*>We schrijven de tools die niemand verkoopt\.<\/h1>/ }),
+)

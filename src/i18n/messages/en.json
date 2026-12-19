@@ -507,19 +507,19 @@
   "dev": {
     "meta": {
       "title": "Custom software and apps",
-      "description": "I build custom software and apps for Windows, macOS, Linux and the web. One need, one solution, keys handed over.",
+      "description": "We build custom software and apps for Windows, macOS, Linux and the web. One need, one solution, keys handed over.",
       "ogDescription": "Custom software and apps for Windows, macOS, Linux and the web, and bridges between your tools."
     },
     "hero": {
       "eyebrow": "Custom development",
-      "h1": "I write the tools nobody sells.",
-      "sub": "I build <bold>apps for Windows, macOS and Linux, web tools and data bridges</bold> for when you spend more time working around a piece of software than working with it.",
+      "h1": "We write the tools nobody sells.",
+      "sub": "We build <bold>apps for Windows, macOS and Linux, web tools and data bridges</bold> for when you spend more time working around a piece of software than working with it.",
       "ctaShowcase": "See the work",
       "ctaCall": "Book a quick call"
     },
     "domains": {
-      "eyebrow": "What I do",
-      "h2": "What I build",
+      "eyebrow": "What we do",
+      "h2": "What we build",
       "lead": "For when off-the-shelf software is too rigid for the way you work.",
       "items": {
         "desktop": {
@@ -545,56 +545,56 @@
       }
     },
     "process": {
-      "eyebrow": "How I work",
+      "eyebrow": "How we work",
       "h2": "One need, one solution, keys handed over",
-      "lead": "I start from what slows you down, I build the tool, then I hand you the code and the data. You don’t depend on me afterwards.",
+      "lead": "We start from what slows you down, build the tool, then hand you the code and the data. You don’t depend on us afterwards.",
       "steps": {
         "s1": {
           "num": "01",
           "title": "The need",
-          "text": "You show me what gets stuck today. With you, I pin down the smallest version that will be useful."
+          "text": "You show us what gets stuck today. Together we pin down the smallest version that will be useful."
         },
         "s2": {
           "num": "02",
           "title": "The solution",
-          "text": "I deliver a first working version quickly, and you test it with your real data."
+          "text": "We deliver a first working version quickly, and you test it with your real data."
         },
         "s3": {
           "num": "03",
           "title": "The keys",
-          "text": "I install the tool, explain how it works and hand over the full source code."
+          "text": "We install the tool, explain how it works and hand over the full source code."
         }
       }
     },
     "principles": {
       "eyebrow": "Principles",
-      "h2": "How I write code",
+      "h2": "How we write code",
       "lead": "A few rules drawn from twenty years of development and design.",
       "items": {
         "kiss": {
           "num": "01",
           "title": "KISS: simple first",
-          "text": "The simplest solution is usually the sturdiest. I don’t stack layers when a few clear functions will do."
+          "text": "The simplest solution is usually the sturdiest. We don’t stack layers when a few clear functions will do."
         },
         "components": {
           "num": "02",
           "title": "Independent modules",
-          "text": "I split the code into small modules with one job each. You can test or change one without breaking anything else."
+          "text": "We split the code into small modules with one job each. Any one of them can be tested or changed without breaking anything else."
         },
         "noSurprises": {
           "num": "03",
           "title": "No surprises",
-          "text": "Readable code over clever tricks. If a function isn’t clear on first reading, I rewrite it."
+          "text": "Readable code over clever tricks. If a function isn’t clear on first reading, we rewrite it."
         },
         "yagni": {
           "num": "04",
           "title": "YAGNI: nothing in advance",
-          "text": "I don’t code what might be useful in six months. I solve today’s need and adapt when it changes."
+          "text": "We don’t code what might be useful in six months. We solve today’s need and adapt when it changes."
         },
         "lean": {
           "num": "05",
           "title": "Short steps",
-          "text": "A usable first version in a few days beats a long specification. I test quickly in the field, then adjust."
+          "text": "A usable first version in a few days beats a long specification. We test quickly in the field, then adjust."
         },
         "openSource": {
           "num": "06",
@@ -606,7 +606,7 @@
     "showcase": {
       "eyebrow": "Work",
       "h2": "Tools in use",
-      "lead": "I designed and built them from real needs, on stage, on a tablet or at a desk.",
+      "lead": "We designed and built them from real needs, on stage, on a tablet or at a desk.",
       "items": {
         "remplate": {
           "num": "01",
@@ -666,7 +666,7 @@
             "Vector PDF",
             "E-Ink"
           ],
-          "linkText": "Not online yet. I can show it to you on a call.",
+          "linkText": "Not online yet. We can show it to you on a call.",
           "linkHref": null,
           "external": false
         },
@@ -674,7 +674,7 @@
           "num": "05",
           "title": "Zones Tonales",
           "type": "Interactive PDF · Musical harmony",
-          "summary": "Composition tables that show chord progressions and modulations in every key. I wrote the tool that draws them, based on Alexandre Furnelle’s method.",
+          "summary": "Composition tables that show chord progressions and modulations in every key. We wrote the tool that draws them, based on Alexandre Furnelle’s method.",
           "tags": [
             "Node.js",
             "SVG",
@@ -689,8 +689,8 @@
     "contact": {
       "eyebrow": "Contact",
       "h2": "Software to build, or a tool holding you back?",
-      "lead": "Tell me what slows you down or the tool you wish you had. I’ll talk it through with you on a call and tell you honestly whether custom work is worth it.",
-      "emailLabel": "Write to me directly",
+      "lead": "Tell us what slows you down or the tool you wish you had. We’ll talk it through with you on a call and tell you honestly whether custom work is worth it.",
+      "emailLabel": "Write to us directly",
       "githubLabel": "GitHub organisation"
     }
   },

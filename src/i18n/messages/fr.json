@@ -507,19 +507,19 @@
   "dev": {
     "meta": {
       "title": "Logiciel sur mesure et applications",
-      "description": "Je développe des logiciels et des applications sur mesure pour Windows, macOS, Linux et le web. Un besoin, une solution, les clés remises.",
+      "description": "On développe des logiciels et des applications sur mesure pour Windows, macOS, Linux et le web. Un besoin, une solution, les clés remises.",
       "ogDescription": "Logiciels et applications sur mesure pour Windows, macOS, Linux et le web, et passerelles entre vos outils."
     },
     "hero": {
       "eyebrow": "Développement sur mesure",
-      "h1": "J’écris les outils que personne ne vend.",
-      "sub": "Je développe des <bold>applications pour Windows, macOS et Linux, des outils web et des passerelles de données</bold> pour les cas où vous passez plus de temps à contourner un logiciel qu’à travailler avec.",
+      "h1": "On écrit les outils que personne ne vend.",
+      "sub": "On développe des <bold>applications pour Windows, macOS et Linux, des outils web et des passerelles de données</bold> pour les cas où vous passez plus de temps à contourner un logiciel qu’à travailler avec.",
       "ctaShowcase": "Voir les réalisations",
       "ctaCall": "Réserver un appel"
     },
     "domains": {
       "eyebrow": "Savoir-faire",
-      "h2": "Ce que je construis",
+      "h2": "Ce qu’on construit",
       "lead": "Quand les logiciels du commerce sont trop rigides pour votre façon de faire.",
       "items": {
         "desktop": {
@@ -547,54 +547,54 @@
     "process": {
       "eyebrow": "Façon de travailler",
       "h2": "Un besoin, une solution, les clés remises",
-      "lead": "Je pars de ce qui vous ralentit, je construis l’outil, puis je vous remets le code et les données. Vous ne dépendez pas de moi pour la suite.",
+      "lead": "On part de ce qui vous ralentit, on construit l’outil, puis on vous remet le code et les données. Vous ne dépendez pas de nous pour la suite.",
       "steps": {
         "s1": {
           "num": "01",
           "title": "Le besoin",
-          "text": "Vous me montrez ce qui coince aujourd’hui. Je définis avec vous la plus petite version qui vous sera utile."
+          "text": "Vous nous montrez ce qui coince aujourd’hui. On définit avec vous la plus petite version qui vous sera utile."
         },
         "s2": {
           "num": "02",
           "title": "La solution",
-          "text": "Je livre vite une première version qui marche, et vous la testez avec vos vraies données."
+          "text": "On livre vite une première version qui marche, et vous la testez avec vos vraies données."
         },
         "s3": {
           "num": "03",
           "title": "Les clés",
-          "text": "J’installe l’outil, je vous explique comment il fonctionne et je vous remets tout le code source."
+          "text": "On installe l’outil, on vous explique comment il fonctionne et on vous remet tout le code source."
         }
       }
     },
     "principles": {
       "eyebrow": "Principes",
-      "h2": "Comment j’écris le code",
+      "h2": "Comment on écrit le code",
       "lead": "Quelques règles tirées de vingt ans de développement et de design.",
       "items": {
         "kiss": {
           "num": "01",
           "title": "KISS : faire simple d’abord",
-          "text": "La solution la plus simple est souvent la plus solide. Je n’empile pas de couches quand quelques fonctions claires suffisent."
+          "text": "La solution la plus simple est souvent la plus solide. On n’empile pas de couches quand quelques fonctions claires suffisent."
         },
         "components": {
           "num": "02",
           "title": "Des modules indépendants",
-          "text": "Je découpe le code en petits modules qui ont chacun un seul rôle. On peut en tester ou en changer un sans rien casser ailleurs."
+          "text": "On découpe le code en petits modules qui ont chacun un seul rôle. Chacun se teste ou se change sans rien casser ailleurs."
         },
         "noSurprises": {
           "num": "03",
           "title": "Zéro surprise",
-          "text": "Du code lisible plutôt que des astuces. Si une fonction ne se comprend pas à la première lecture, je la réécris."
+          "text": "Du code lisible plutôt que des astuces. Si une fonction ne se comprend pas à la première lecture, on la réécrit."
         },
         "yagni": {
           "num": "04",
           "title": "YAGNI : rien par avance",
-          "text": "Je ne code pas ce qui servira peut-être dans six mois. Je réponds au besoin d’aujourd’hui et j’adapte quand il change."
+          "text": "On ne code pas ce qui servira peut-être dans six mois. On répond au besoin d’aujourd’hui et on adapte quand il change."
         },
         "lean": {
           "num": "05",
           "title": "Des étapes courtes",
-          "text": "Une première version utilisable en quelques jours vaut mieux qu’un long cahier des charges. Je teste vite sur le terrain, puis j’ajuste."
+          "text": "Une première version utilisable en quelques jours vaut mieux qu’un long cahier des charges. On teste vite sur le terrain, puis on ajuste."
         },
         "openSource": {
           "num": "06",
@@ -606,7 +606,7 @@
     "showcase": {
       "eyebrow": "Réalisations",
       "h2": "Des outils en service",
-      "lead": "Je les ai conçus et développés à partir de besoins réels, sur scène, sur tablette ou au bureau.",
+      "lead": "On les a conçus et développés à partir de besoins réels, sur scène, sur tablette ou au bureau.",
       "items": {
         "remplate": {
           "num": "01",
@@ -666,7 +666,7 @@
             "PDF vectoriel",
             "E-Ink"
           ],
-          "linkText": "Pas encore en ligne. Je vous le montre en appel.",
+          "linkText": "Pas encore en ligne. On vous le montre en appel.",
           "linkHref": null,
           "external": false
         },
@@ -674,7 +674,7 @@
           "num": "05",
           "title": "Zones Tonales",
           "type": "PDF interactif · Harmonie musicale",
-          "summary": "Des tables de composition pour voir les enchaînements d’accords et les modulations dans toutes les tonalités. J’ai écrit l’outil qui les dessine, à partir de la méthode d’Alexandre Furnelle.",
+          "summary": "Des tables de composition pour voir les enchaînements d’accords et les modulations dans toutes les tonalités. On a écrit l’outil qui les dessine, à partir de la méthode d’Alexandre Furnelle.",
           "tags": [
             "Node.js",
             "SVG",
@@ -689,8 +689,8 @@
     "contact": {
       "eyebrow": "Contact",
       "h2": "Un logiciel à faire, ou un outil qui vous freine ?",
-      "lead": "Dites-moi ce qui vous ralentit ou l’outil que vous aimeriez avoir. On en parle en appel, et je vous dis franchement si le sur-mesure en vaut la peine.",
-      "emailLabel": "Écrivez-moi directement",
+      "lead": "Dites-nous ce qui vous ralentit ou l’outil que vous aimeriez avoir. On en parle en appel, et on vous dit franchement si le sur-mesure en vaut la peine.",
+      "emailLabel": "Écrivez-nous directement",
       "githubLabel": "Organisation GitHub"
     }
   },

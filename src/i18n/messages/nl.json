@@ -507,19 +507,19 @@
   "dev": {
     "meta": {
       "title": "Software op maat en apps",
-      "description": "Ik ontwikkel software en apps op maat voor Windows, macOS, Linux en het web. Eén behoefte, één oplossing, de sleutels overgedragen.",
+      "description": "We ontwikkelen software en apps op maat voor Windows, macOS, Linux en het web. Eén behoefte, één oplossing, de sleutels overgedragen.",
       "ogDescription": "Software en apps op maat voor Windows, macOS, Linux en het web, en koppelingen tussen uw tools."
     },
     "hero": {
       "eyebrow": "Ontwikkeling op maat",
-      "h1": "Ik schrijf de tools die niemand verkoopt.",
-      "sub": "Ik bouw <bold>apps voor Windows, macOS en Linux, webtools en datakoppelingen</bold> voor wanneer u meer tijd kwijt bent aan het omzeilen van software dan aan het werken ermee.",
+      "h1": "We schrijven de tools die niemand verkoopt.",
+      "sub": "We bouwen <bold>apps voor Windows, macOS en Linux, webtools en datakoppelingen</bold> voor wanneer u meer tijd kwijt bent aan het omzeilen van software dan aan het werken ermee.",
       "ctaShowcase": "Bekijk het werk",
       "ctaCall": "Plan een gesprek"
     },
     "domains": {
       "eyebrow": "Vakmanschap",
-      "h2": "Wat ik bouw",
+      "h2": "Wat we bouwen",
       "lead": "Voor wanneer standaardsoftware te stroef is voor uw manier van werken.",
       "items": {
         "desktop": {
@@ -547,54 +547,54 @@
     "process": {
       "eyebrow": "Werkwijze",
       "h2": "Eén behoefte, één oplossing, de sleutels overgedragen",
-      "lead": "Ik vertrek van wat u afremt, bouw de tool en geef u daarna de code en de gegevens. U hangt daarna niet van mij af.",
+      "lead": "We vertrekken van wat u afremt, bouwen de tool en geven u daarna de code en de gegevens. U hangt daarna niet van ons af.",
       "steps": {
         "s1": {
           "num": "01",
           "title": "De behoefte",
-          "text": "U toont mij wat vandaag vastloopt. Samen met u bepaal ik de kleinste versie die u echt helpt."
+          "text": "U toont ons wat vandaag vastloopt. Samen met u bepalen we de kleinste versie die u echt helpt."
         },
         "s2": {
           "num": "02",
           "title": "De oplossing",
-          "text": "Ik lever snel een eerste werkende versie, en u test die met uw echte gegevens."
+          "text": "We leveren snel een eerste werkende versie, en u test die met uw echte gegevens."
         },
         "s3": {
           "num": "03",
           "title": "De sleutels",
-          "text": "Ik installeer de tool, leg uit hoe hij werkt en geef u de volledige broncode."
+          "text": "We installeren de tool, leggen uit hoe hij werkt en geven u de volledige broncode."
         }
       }
     },
     "principles": {
       "eyebrow": "Principes",
-      "h2": "Hoe ik code schrijf",
+      "h2": "Hoe we code schrijven",
       "lead": "Een paar regels uit twintig jaar ontwikkeling en design.",
       "items": {
         "kiss": {
           "num": "01",
           "title": "KISS: eerst eenvoudig",
-          "text": "De eenvoudigste oplossing is meestal de stevigste. Ik stapel geen lagen als een paar heldere functies volstaan."
+          "text": "De eenvoudigste oplossing is meestal de stevigste. We stapelen geen lagen als een paar heldere functies volstaan."
         },
         "components": {
           "num": "02",
           "title": "Losse modules",
-          "text": "Ik deel de code op in kleine modules met elk één taak. U kunt er één testen of aanpassen zonder elders iets te breken."
+          "text": "We delen de code op in kleine modules met elk één taak. Elke module kan getest of aangepast worden zonder elders iets te breken."
         },
         "noSurprises": {
           "num": "03",
           "title": "Geen verrassingen",
-          "text": "Leesbare code boven slimme trucjes. Als een functie niet bij de eerste lezing duidelijk is, herschrijf ik ze."
+          "text": "Leesbare code boven slimme trucjes. Als een functie niet bij de eerste lezing duidelijk is, herschrijven we ze."
         },
         "yagni": {
           "num": "04",
           "title": "YAGNI: niets op voorhand",
-          "text": "Ik bouw niet wat over zes maanden misschien nodig is. Ik los de behoefte van vandaag op en pas aan wanneer ze verandert."
+          "text": "We bouwen niet wat over zes maanden misschien nodig is. We lossen de behoefte van vandaag op en passen aan wanneer ze verandert."
         },
         "lean": {
           "num": "05",
           "title": "Korte stappen",
-          "text": "Een bruikbare eerste versie in een paar dagen is beter dan een lang lastenboek. Ik test snel in de praktijk en stuur dan bij."
+          "text": "Een bruikbare eerste versie in een paar dagen is beter dan een lang lastenboek. We testen snel in de praktijk en sturen dan bij."
         },
         "openSource": {
           "num": "06",
@@ -606,7 +606,7 @@
     "showcase": {
       "eyebrow": "Realisaties",
       "h2": "Tools die in gebruik zijn",
-      "lead": "Ik heb ze ontworpen en gebouwd vanuit echte behoeften, op het podium, op een tablet of aan het bureau.",
+      "lead": "We hebben ze ontworpen en gebouwd vanuit echte behoeften, op het podium, op een tablet of aan het bureau.",
       "items": {
         "remplate": {
           "num": "01",
@@ -666,7 +666,7 @@
             "Vector-pdf",
             "E-Ink"
           ],
-          "linkText": "Nog niet online. Ik toon hem u graag in een gesprek.",
+          "linkText": "Nog niet online. We tonen hem u graag in een gesprek.",
           "linkHref": null,
           "external": false
         },
@@ -674,7 +674,7 @@
           "num": "05",
           "title": "Zones Tonales",
           "type": "Interactieve pdf · Muzikale harmonie",
-          "summary": "Compositietabellen die akkoordprogressies en modulaties in alle toonaarden tonen. Ik schreef de tool die ze tekent, op basis van de methode van Alexandre Furnelle.",
+          "summary": "Compositietabellen die akkoordprogressies en modulaties in alle toonaarden tonen. We schreven de tool die ze tekent, op basis van de methode van Alexandre Furnelle.",
           "tags": [
             "Node.js",
             "SVG",
@@ -689,8 +689,8 @@
     "contact": {
       "eyebrow": "Contact",
       "h2": "Software te bouwen, of een tool die u afremt?",
-      "lead": "Vertel me wat u vertraagt of welke tool u zou willen hebben. Ik bespreek het met u in een gesprek en zeg u eerlijk of maatwerk de moeite loont.",
-      "emailLabel": "Schrijf me rechtstreeks",
+      "lead": "Vertel ons wat u vertraagt of welke tool u zou willen hebben. We bespreken het met u in een gesprek en zeggen u eerlijk of maatwerk de moeite loont.",
+      "emailLabel": "Schrijf ons rechtstreeks",
       "githubLabel": "GitHub-organisatie"
     }
   },

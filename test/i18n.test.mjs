@@ -50,8 +50,8 @@ test('i18n: /dev réalisations et méta', () => {
     assert.equal(d.showcase.items.einkPlanner.linkHref, null)
     assert.equal(d.contact.form, undefined, l)
     assert.equal(d.why, undefined, l)
-    // Voix : la page parle au « je », plus au « nous » / « we » / « wij ».
-    assert.doesNotMatch(JSON.stringify(d), { fr: /\b[Nn]ous\b/, en: /\b(we|We|our|Our)\b/, nl: /\b(wij|Wij|we|We|ons|onze)\b/ }[l], l)
+    // Voix : la page parle au « on » / « we » / « wij », comme l'accueil (décision de Boris, PR 25).
+    assert.doesNotMatch(JSON.stringify(d), { fr: /\b([Jj]e|[Mm]oi)\b|\b[Jj]’|-moi\b/, en: /\b(I|me|my|My)\b|\bI’/, nl: /\b([Ii]k|mij|me|mijn|Mijn)\b/ }[l], l)
   }
   assert.equal(load('fr').dev.meta.title, 'Logiciel sur mesure et applications')
   assert.equal(load('en').dev.meta.title, 'Custom software and apps')
