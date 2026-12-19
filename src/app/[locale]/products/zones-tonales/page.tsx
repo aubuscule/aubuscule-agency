@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ZonesTonalesPage } from "@/components/products/ZonesTonalesPage";
 
 export async function generateMetadata({
@@ -39,7 +39,8 @@ export async function generateMetadata({
   };
 }
 
-export default async function ZonesTonalesRoute() {
+export default async function ZonesTonalesRoute({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale((await params).locale)
   return (
     <main id="main-content">
       <div className="wrap">

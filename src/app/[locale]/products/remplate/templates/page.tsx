@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { getTranslations } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { RemplateTemplates } from '@/components/products/RemplateTemplates'
 
 export async function generateMetadata({
@@ -43,6 +43,7 @@ export async function generateMetadata({
   }
 }
 
-export default async function TemplatesRoute() {
+export default async function TemplatesRoute({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale((await params).locale)
   return <RemplateTemplates />
 }
