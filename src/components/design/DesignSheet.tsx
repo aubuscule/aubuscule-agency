@@ -9,7 +9,6 @@ const ROUTES = [
 ] as const
 
 // One identity, four routes side by side. No route is singled out: the client has not chosen yet.
-// Rendered only while SHOW_TRANSVERSALE is on (see DesignWork's caller and src/i18n/request.ts).
 export function DesignSheet() {
   const t = useTranslations('design.sheet')
 

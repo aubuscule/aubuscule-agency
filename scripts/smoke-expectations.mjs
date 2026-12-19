@@ -115,7 +115,7 @@ expectations.push(
   ok('/nl/dev', { label: 'voix /dev', match: /<h1[^>]*>We schrijven de tools die niemand verkoopt\.<\/h1>/ }),
 )
 
-// Lot 4 : page /design, reliée depuis le menu et l'accueil, Transversale masqué par défaut
+// Lot 4 : page /design, reliée depuis le menu et l'accueil, Transversale toujours affiché
 const designTitle = { fr: 'Identité visuelle, logo et site web', en: 'Visual identity, logo and website', nl: 'Visuele identiteit, logo en website' }
 const designH1 = {
   fr: 'On dessine ce que les gens voient de votre projet avant de vous rencontrer.',
@@ -140,12 +140,12 @@ expectations.push(
         '"provider":{"@id":"https://www.aubuscule.com/#organization"}',
         '"employee":{"@type":"Person","name":"Éric"',
         '600',
+        'Transversale',
       ],
       match: [new RegExp(`<h1[^>]*>${designH1[l].replace(/\./g, '\\.')}</h1>`), activeLink(`/${l}/design`)],
-      // Off by default: no Transversale anywhere in the HTML, RSC payload and JSON-LD included.
-      notContains: ['Transversale'],
+      // Transversale is always shown: the card and the four-route sheet are in the HTML.
       notMatch: [/<form/],
-      count: [{ pattern: /class="dev-project-card"/g, n: 4 }, { pattern: /class="card design-offer-card"/g, n: 3 }],
+      count: [{ pattern: /class="dev-project-card"/g, n: 5 }, { pattern: /class="card design-offer-card"/g, n: 3 }],
     }),
   ),
   ...['/fr', '/fr/dev', '/en/automation-ai'].map((p) =>

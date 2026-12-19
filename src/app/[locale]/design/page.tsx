@@ -9,7 +9,6 @@ import { DesignWork } from '@/components/design/DesignWork'
 import { Testimonials } from '@/components/design/Testimonials'
 import { DesignCollaborator } from '@/components/design/DesignCollaborator'
 import { DesignContact } from '@/components/design/DesignContact'
-import { SHOW_TRANSVERSALE } from '@/lib/site'
 
 export default async function DesignPage({ params }: { params: Promise<{ locale: string }> }) {
   setRequestLocale((await params).locale)
@@ -19,8 +18,8 @@ export default async function DesignPage({ params }: { params: Promise<{ locale:
         <DesignHero />
         <DesignOffers />
         <DesignProcess />
-        {SHOW_TRANSVERSALE && <DesignSheet />}
-        <DesignWork showTransversale={SHOW_TRANSVERSALE} />
+        <DesignSheet />
+        <DesignWork />
         <Testimonials />
         <DesignCollaborator />
         <DesignContact />
