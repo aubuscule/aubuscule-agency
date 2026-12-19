@@ -51,4 +51,7 @@ export const expectations = [
       notMatch: /class="footer-copy">(Musiciens|Musicians|Muzikanten)/,
     }),
   ),
+
+  // Lot 1 : brouillons de blog hors index
+  ...['fr', 'en', 'nl'].map((l) => ok(`/${l}/blog/nimporte-quoi`, { label: 'noindex', match: /<meta name="robots" content="noindex/ })),
 ]
