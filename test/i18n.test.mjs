@@ -66,6 +66,7 @@ test('i18n: /design', () => {
     assert.deepEqual(Object.keys(d.process.steps), ['s1', 's2', 's3', 's4', 's5'], l)
     assert.equal(d.work.justTwoLads.title, 'Just Two Lads', l)
     assert.doesNotMatch(JSON.stringify(d), /The Two Lads/, l)
+    assert.deepEqual(Object.keys(d.sheet.routes), ['trait', 'gaffer', 'placeLibre', 'strates'], l)
     assert.equal(d.collaborator.name, 'Éric', l)
     // L'offre une page reprend le prix de /epk sans le changer.
     assert.equal(d.offers.site.price, load(l).epk.offer.price, l)

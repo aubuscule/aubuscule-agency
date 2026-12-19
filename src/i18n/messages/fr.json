@@ -786,6 +786,41 @@
         }
       }
     },
+    "sheet": {
+      "eyebrow": "Planche",
+      "h2": "Une identité, quatre pistes : l’exemple Transversale",
+      "lead": "On ne choisit pas à la place du client : on met les pistes côte à côte, chacune en situation. Voici les quatre qu’on a proposées à l’asbl Transversale.",
+      "routes": {
+        "trait": {
+          "name": "Le Trait",
+          "desc": "Un trait de feutre rouge qui barre le mot.",
+          "shot": "Site d’un mini-festival",
+          "logoAlt": "Logo de la piste Le Trait : le mot « transversale » en écriture manuscrite sombre, barré d’un trait rouge.",
+          "shotAlt": "Maquette de la piste Le Trait : page d’accueil d’un mini-festival, titre en italique gras et bandeau rouge sous la photo."
+        },
+        "gaffer": {
+          "name": "Le Gaffer",
+          "desc": "Des bouts de ruban adhésif collés sur les lettres.",
+          "shot": "Carte de visite, recto et verso",
+          "logoAlt": "Logo de la piste Le Gaffer : une étoile de rubans adhésifs et le mot « transversale » en capitales vertes.",
+          "shotAlt": "Maquette de la piste Le Gaffer : carte de visite verte au recto, orange au verso, avec des bouts de ruban adhésif blanc."
+        },
+        "placeLibre": {
+          "name": "La Place libre",
+          "desc": "Des ronds de couleur disposés autour d’un vide.",
+          "shot": "Marque et logotype, en couleur et en noir",
+          "logoAlt": "Logo de la piste La Place libre : des ronds colorés en cercle, puis « transversale » en rouge.",
+          "shotAlt": "Planche de la piste La Place libre : la marque et le logotype en couleur, puis en noir et blanc."
+        },
+        "strates": {
+          "name": "Strates",
+          "desc": "Des bandes de couleur empilées comme des couches.",
+          "shot": "Site d’un mini-festival",
+          "logoAlt": "Logo de la piste Strates : trois bandes de couleur empilées et le mot « Transversale » en prune.",
+          "shotAlt": "Maquette de la piste Strates : page d’accueil d’un mini-festival, photo découpée en forme organique et bandeau prune."
+        }
+      }
+    },
     "work": {
       "eyebrow": "Réalisations",
       "h2": "Ce qu’on a dessiné",

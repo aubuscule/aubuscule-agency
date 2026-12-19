@@ -786,6 +786,41 @@
         }
       }
     },
+    "sheet": {
+      "eyebrow": "Sheet",
+      "h2": "One identity, four routes: the Transversale example",
+      "lead": "We don’t pick for the client: we lay the routes side by side, each one in use. These are the four we proposed to the non-profit Transversale.",
+      "routes": {
+        "trait": {
+          "name": "Le Trait",
+          "desc": "A red felt-tip stroke crossing out the word.",
+          "shot": "Website for a mini-festival",
+          "logoAlt": "Le Trait logo: the word “transversale” in dark handwriting, struck through by a red line.",
+          "shotAlt": "Le Trait mock-up: a mini-festival home page with a bold italic title and a red band under the photo."
+        },
+        "gaffer": {
+          "name": "Le Gaffer",
+          "desc": "Pieces of gaffer tape stuck over the letters.",
+          "shot": "Business card, front and back",
+          "logoAlt": "Le Gaffer logo: a star of crossed tape strips and the word “transversale” in green capitals.",
+          "shotAlt": "Le Gaffer mock-up: a green business card front and an orange back, with strips of white tape."
+        },
+        "placeLibre": {
+          "name": "La Place libre",
+          "desc": "Coloured dots arranged around an empty space.",
+          "shot": "Mark and wordmark, in colour and in black",
+          "logoAlt": "La Place libre logo: coloured dots in a circle, then “transversale” in red.",
+          "shotAlt": "La Place libre sheet: the mark and wordmark in colour, then in black and white."
+        },
+        "strates": {
+          "name": "Strates",
+          "desc": "Bands of colour stacked like layers.",
+          "shot": "Website for a mini-festival",
+          "logoAlt": "Strates logo: three stacked colour bands and the word “Transversale” in plum.",
+          "shotAlt": "Strates mock-up: a mini-festival home page, the photo cut in an organic shape, and a plum band."
+        }
+      }
+    },
     "work": {
       "eyebrow": "Work",
       "h2": "What we’ve designed",

@@ -786,6 +786,41 @@
         }
       }
     },
+    "sheet": {
+      "eyebrow": "Plaat",
+      "h2": "Eén identiteit, vier sporen: het voorbeeld Transversale",
+      "lead": "We kiezen niet in de plaats van de klant: we leggen de sporen naast elkaar, elk in gebruik. Dit zijn de vier die we aan de vzw Transversale voorstelden.",
+      "routes": {
+        "trait": {
+          "name": "Le Trait",
+          "desc": "Een rode viltstiftstreep die het woord doorhaalt.",
+          "shot": "Website van een minifestival",
+          "logoAlt": "Logo van Le Trait: het woord “transversale” in donker handschrift, doorgestreept met een rode lijn.",
+          "shotAlt": "Mock-up van Le Trait: startpagina van een minifestival met vette cursieve titel en een rode band onder de foto."
+        },
+        "gaffer": {
+          "name": "Le Gaffer",
+          "desc": "Stukken plakband over de letters geplakt.",
+          "shot": "Visitekaartje, voor- en achterkant",
+          "logoAlt": "Logo van Le Gaffer: een ster van gekruiste plakbandstroken en het woord “transversale” in groene hoofdletters.",
+          "shotAlt": "Mock-up van Le Gaffer: een groen visitekaartje en een oranje achterkant, met stroken wit plakband."
+        },
+        "placeLibre": {
+          "name": "La Place libre",
+          "desc": "Gekleurde stippen rond een lege plek.",
+          "shot": "Merkteken en woordmerk, in kleur en in zwart",
+          "logoAlt": "Logo van La Place libre: gekleurde stippen in een cirkel, daarna “transversale” in rood.",
+          "shotAlt": "Plaat van La Place libre: het merkteken en woordmerk in kleur, daarna in zwart-wit."
+        },
+        "strates": {
+          "name": "Strates",
+          "desc": "Kleurbanden op elkaar gestapeld als lagen.",
+          "shot": "Website van een minifestival",
+          "logoAlt": "Logo van Strates: drie gestapelde kleurbanden en het woord “Transversale” in pruim.",
+          "shotAlt": "Mock-up van Strates: startpagina van een minifestival, de foto in een organische vorm en een pruimkleurige band."
+        }
+      }
+    },
     "work": {
       "eyebrow": "Realisaties",
       "h2": "Wat we ontwierpen",

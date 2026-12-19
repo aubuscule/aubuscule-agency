@@ -4,6 +4,7 @@ import '@/components/design/design.css'
 import { DesignHero } from '@/components/design/DesignHero'
 import { DesignOffers } from '@/components/design/DesignOffers'
 import { DesignProcess } from '@/components/design/DesignProcess'
+import { DesignSheet } from '@/components/design/DesignSheet'
 import { DesignWork } from '@/components/design/DesignWork'
 import { Testimonials } from '@/components/design/Testimonials'
 import { DesignCollaborator } from '@/components/design/DesignCollaborator'
@@ -18,6 +19,7 @@ export default async function DesignPage({ params }: { params: Promise<{ locale:
         <DesignHero />
         <DesignOffers />
         <DesignProcess />
+        {SHOW_TRANSVERSALE && <DesignSheet />}
         <DesignWork showTransversale={SHOW_TRANSVERSALE} />
         <Testimonials />
         <DesignCollaborator />
