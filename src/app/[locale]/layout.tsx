@@ -5,8 +5,11 @@ import { ThemeProvider } from '@/components/shared/ThemeProvider'
 import { Nav } from '@/components/shared/Nav'
 import { Footer } from '@/components/shared/Footer'
 import { SITE_URL } from '@/lib/site'
-import { NextIntlClientProvider } from 'next-intl'
-import { getMessages, getTranslations } from 'next-intl/server'
+import { NextIntlClientProvider, hasLocale } from 'next-intl'
+import { notFound } from 'next/navigation'
+import { routing } from '@/i18n/routing'
+import { pickMessages } from '@/i18n/pick'
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
@@ -21,6 +24,13 @@ const jetbrainsMono = JetBrains_Mono({
   variable: '--font-jetbrains-mono',
   display: 'swap',
 })
+
+// Prerender every locale at build time: pages are served from the static
+// assets cache instead of being rendered per request (Workers free plan has a
+// 10 ms CPU limit, SSR of these pages exceeded it).
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }))
+}
 
 export async function generateMetadata({
   params,
@@ -48,7 +58,10 @@ export default async function LocaleLayout({
   params: Promise<{ locale: string }>
 }) {
   const { locale } = await params
+  if (!hasLocale(routing.locales, locale)) notFound()
+  setRequestLocale(locale)
   const messages = await getMessages()
+  const chromeMessages = pickMessages(messages, ['nav', 'footer'])
   const t = await getTranslations({ locale })
 
   return (
@@ -67,7 +80,7 @@ export default async function LocaleLayout({
         />
       </head>
       <body>
-        <NextIntlClientProvider messages={messages}>
+        <NextIntlClientProvider locale={locale} messages={chromeMessages}>
           <a href="#main-content" className="skip-link">
             {t('skipLink')}
           </a>

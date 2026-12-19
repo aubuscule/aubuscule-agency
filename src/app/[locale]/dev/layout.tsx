@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { getTranslations } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { SITE_URL } from '@/lib/site'
 
 export async function generateMetadata({
@@ -54,6 +54,7 @@ export default async function DevLayout({
   params: Promise<{ locale: string }>
 }) {
   const { locale } = await params
+  setRequestLocale(locale)
   const t = await getTranslations({ locale, namespace: 'dev.meta' })
 
   const jsonLd = {

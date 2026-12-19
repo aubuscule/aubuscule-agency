@@ -1,42 +1,42 @@
 {
   "": {
-    "hash": "c9c4ecb9a4d0cf5a91a5113a41abf5ab0da4d9606b6da867c3c62e98844cee7a",
+    "hash": "796a1f66babcc1855a9680a0911ae8fbfbf249af0a2d5b0480526d5b75dce901",
     "date": "2026-12-19"
   },
   "/agency": {
-    "hash": "115f25297618667661b1c3b57b8078b9ffd983ca2b5fcd7099c352fd07becb16",
+    "hash": "39eb2e2a96f65269e3f4c86b2fdbbb11aba59e59946c3b22761110415737e954",
     "date": "2026-12-19"
   },
   "/products": {
-    "hash": "99c9cfd93b894a642a4e2768843f2f00010998182274ac8d9210693c6bcb1c80",
+    "hash": "9754f786f457873468ab9b1254b113c3137bfee70aafcd1ab3820a804cdcf922",
     "date": "2026-12-19"
   },
   "/products/remplate": {
-    "hash": "a77f1bbb5f715c606678bb12dfb6266e66e75253c38cffc3a219f80653a35121",
-    "date": "2026-10-21"
+    "hash": "d9d1d5e53c8852b44d39bf09d30295090c676b5ba28639be037bfa7e63af4a77",
+    "date": "2026-12-19"
   },
   "/products/remplate/templates": {
-    "hash": "6390b18d4c4d44c77a0a69aebed40117e1a14a7ee07a540bba4599f69f2d15c7",
-    "date": "2026-10-21"
+    "hash": "105f138b2a610d327b57f417019ec1db4a1cdbad3881fb802daa2708b9f49a59",
+    "date": "2026-12-19"
   },
   "/products/remplate/faq": {
-    "hash": "1b32a31a0f1cf5754a5444203aef11da32d118c6b5d274323de72c2b72683568",
-    "date": "2026-10-21"
+    "hash": "13be46a119138f89475b4fb3e5d0879f8c6dd0051b96d0c3d047a3f2acbe95f8",
+    "date": "2026-12-19"
   },
   "/products/zones-tonales": {
-    "hash": "1ebad524dbe56c04992f5eee460dad886d78d0f99a487c04964bede8a765251b",
-    "date": "2026-10-21"
+    "hash": "5102d5e39e539a79cb0c9970dcf28abfa86fd52bbf4400f9ec8dd23583ff2f70",
+    "date": "2026-12-19"
   },
   "/dev": {
-    "hash": "b24ff932330a028be031d616e984d4f1a1b989ce3cbec1630fb1d0d41ed967cb",
+    "hash": "ae9639561a1cdc9a17011401c7e78d9dccd14d2086067af9a864a479d8ec5e54",
     "date": "2026-12-19"
   },
   "/epk": {
-    "hash": "bbaf65870317f9f5cb060fa5569864e792095105ba02dd05664d6ddc9defc01b",
+    "hash": "8d2dc2c81e48e68d23e3dd961fbb14ca5ef08434cf2bcfb29063ead1cfcc3401",
     "date": "2026-12-19"
   },
   "/automation-ai": {
-    "hash": "f2412b8df678a8457adafd30fe898398fac87218997488fe0775f630eaf3bea5",
+    "hash": "2dfcd5c03113e46550451e722cd2c9bfba9741fc71b995b7d36b24d2557e8bfc",
     "date": "2026-12-19"
   }
 }
