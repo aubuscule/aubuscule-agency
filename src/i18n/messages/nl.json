@@ -657,18 +657,20 @@
   },
   "forfaitIa": {
     "meta": {
-      "title": "AI-automatisering van de administratie voor dienstverlenende kmo’s",
-      "description": "Ik automatiseer wat uw team met de hand overtypt: e-mails, fiches, offertes. Voor dienstverlenende kmo’s van 20 tot 200 mensen in België. Een gratis gesprek, daarna een vaste prijs per automatisering."
+      "title": "AI-automatisering van de administratie voor kmo’s",
+      "description": "Ik automatiseer wat uw team met de hand overtypt: e-mails, fiches, offertes. Voor kmo’s van 20 tot 200 mensen in België. Een gratis gesprek, daarna een vaste prijs per automatisering."
     },
     "cta": "Plan een gesprek van 20 minuten",
     "hero": {
       "kicker": "Forfait IA, door Boris Rorsvort",
-      "h1": "AI-automatisering van de administratie voor dienstverlenende kmo’s",
+      "h1": "AI-automatisering van de administratie voor kmo’s",
       "lead": "E-mails gesorteerd, contactfiches aangevuld, offertes ingevuld: wat uw team met de hand overtypt, laat ik over aan een automatisering die op uw eigen tools aansluit. Een vaste prijs per automatisering, zonder verplicht abonnement.",
       "honest": "Zie ik tijdens het gesprek geen winst, dan zeg ik het u en stoppen we daar.",
-      "photoAlt": "Boris Rorsvort in een donker jasje, in een kantoor",
-      "floatLabel": "Draait al",
-      "floatText": "Twee van deze automatiseringen draaien al elke dag, bij mij en bij AF Booking (Fabrice Alleman)."
+      "illustrationAlt": "Illustratie: een studiopatchpaneel waarop één kabel van een ingang naar meerdere uitgangen loopt, boven een module met zes schakelaars waarvan er twee aan staan.",
+      "referral": {
+        "label": "Draait al",
+        "cite": "Fabrice Alleman, AF Booking"
+      }
     },
     "tasks": {
       "h2": "Enkele voorbeelden van wat ik automatiseer.",
@@ -708,8 +710,8 @@
       "bio": "Ik ben muzikant en ik boek concerten: zalen, contracten, herinneringen en heel veel mails. Die administratie heb ik eerst voor mezelf geautomatiseerd, en pas daarna aan kmo’s aangeboden."
     },
     "steps": {
-      "h2": "Stappen en prijzen",
-      "intro": "Alle prijzen zijn exclusief btw. Na elke stap beslist u of we verdergaan.",
+      "h2": "Stappen",
+      "intro": "Na elke stap beslist u of we verdergaan. De prijs van het pakket staat in het schriftelijke voorstel.",
       "items": {
         "call": {
           "title": "Een gesprek van 20 minuten",
@@ -723,12 +725,10 @@
         },
         "build": {
           "title": "De bouw",
-          "price": "Vanaf € 2.000 excl. btw",
           "text": "Een vaste prijs per automatisering: ik bouw ze, sluit ze aan op uw tools en toon het team hoe het ermee werkt."
         },
         "care": {
           "title": "Het onderhoud",
-          "price": "Vanaf € 150 per maand excl. btw",
           "text": "Optioneel, alleen als u ervoor kiest: ik houd de automatisering in het oog en pas ze aan als een tool verandert."
         }
       }
@@ -738,7 +738,7 @@
       "items": {
         "who": {
           "q": "Voor wie?",
-          "a": "Dienstverlenende kmo’s van 20 tot 200 mensen in België, eerst de evenementensector. Heeft uw team deze taken al geautomatiseerd, dan is dit wellicht niets voor u."
+          "a": "Kmo’s van 20 tot 200 mensen in België, eerst de evenementensector. Heeft uw team deze taken al geautomatiseerd, dan is dit wellicht niets voor u."
         },
         "price": {
           "q": "En als een tool na het project verandert?",

@@ -657,18 +657,20 @@
   },
   "forfaitIa": {
     "meta": {
-      "title": "AI automation for the admin of service businesses",
-      "description": "I automate what your team retypes by hand: emails, records, quotes. For service businesses of 20 to 200 people in Belgium. A free call, then one fixed price per automation."
+      "title": "AI automation for the admin of SMEs",
+      "description": "I automate what your team retypes by hand: emails, records, quotes. For SMEs of 20 to 200 people in Belgium. A free call, then one fixed price per automation."
     },
     "cta": "Book a 20-minute call",
     "hero": {
       "kicker": "Forfait IA, by Boris Rorsvort",
-      "h1": "AI automation for the admin of service businesses",
+      "h1": "AI automation for the admin of SMEs",
       "lead": "Emails sorted, contact records filled in, quotes completed: whatever your team retypes by hand, I hand it to an automation connected to the tools you already use. One fixed price per automation, no forced subscription.",
       "honest": "If I don’t see a gain during the call, I’ll tell you, and we stop there.",
-      "photoAlt": "Boris Rorsvort in a dark jacket, in an office",
-      "floatLabel": "Already running",
-      "floatText": "Two of these automations already run every day, for me and at AF Booking (Fabrice Alleman)."
+      "illustrationAlt": "Illustration: a studio patch bay where one cable runs from an input to several outputs, above a module of six switches, two of them on.",
+      "referral": {
+        "label": "Already running",
+        "cite": "Fabrice Alleman, AF Booking"
+      }
     },
     "tasks": {
       "h2": "A few examples of what I automate.",
@@ -708,8 +710,8 @@
       "bio": "I’m a musician and I book gigs: venues, contracts, follow-ups and a lot of email. I automated that admin for myself first, before offering it to small businesses."
     },
     "steps": {
-      "h2": "Steps and prices",
-      "intro": "All prices exclude VAT. After each step, you decide whether we go on.",
+      "h2": "Steps",
+      "intro": "After each step, you decide whether we go on. The price of the package is in the written proposal.",
       "items": {
         "call": {
           "title": "A 20-minute call",
@@ -723,12 +725,10 @@
         },
         "build": {
           "title": "The build",
-          "price": "From €2,000 excl. VAT",
           "text": "One fixed price per automation: I build it, connect it to your tools and show the team how to use it."
         },
         "care": {
           "title": "Upkeep",
-          "price": "From €150 a month excl. VAT",
           "text": "Optional, only if you choose it: I keep an eye on the automation and adapt it when a tool changes."
         }
       }
@@ -738,7 +738,7 @@
       "items": {
         "who": {
           "q": "Who is it for?",
-          "a": "Service businesses of 20 to 200 people in Belgium, events companies first. If your team has already automated these tasks, it’s probably not for you."
+          "a": "SMEs of 20 to 200 people in Belgium, events companies first. If your team has already automated these tasks, it’s probably not for you."
         },
         "price": {
           "q": "What if a tool changes after the project?",
