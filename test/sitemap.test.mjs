@@ -22,19 +22,16 @@ import {
 
 const REPO_ROOT = fileURLToPath(new URL('..', import.meta.url));
 
-test('sitemapRoutes: all 11 routes are automatically derived with page, files, and namespaces', () => {
+test('sitemapRoutes: all 8 routes are automatically derived with page, files, and namespaces', () => {
   const expectedPaths = [
     '',
-    '/agency',
-    '/products',
+    '/dev',
+    '/design',
+    '/automation-ai',
     '/products/remplate',
     '/products/remplate/templates',
     '/products/remplate/faq',
     '/products/zones-tonales',
-    '/dev',
-    '/design',
-    '/epk',
-    '/automation-ai',
   ];
 
   const derived = deriveSitemapRoutes({ rootDir: REPO_ROOT });
@@ -86,14 +83,11 @@ test('migration safety: committed sitemap-dates.json keeps every route, never ea
 
   const expectedDates = {
     '': '2026-10-22',
-    '/agency': '2026-10-24',
-    '/products': '2026-10-24',
     '/products/remplate': '2026-10-21',
     '/products/remplate/templates': '2026-10-21',
     '/products/remplate/faq': '2026-10-21',
     '/products/zones-tonales': '2026-10-21',
     '/dev': '2026-10-24',
-    '/epk': '2026-10-24',
   };
 
   for (const [routePath, expectedDate] of Object.entries(expectedDates)) {
@@ -751,7 +745,7 @@ test('CLI: node scripts/sitemap-stamp.mjs --check exits with code 0 when clean',
     ['scripts/sitemap-stamp.mjs', '--check'],
     { cwd: REPO_ROOT, encoding: 'utf8' }
   );
-  assert.match(stdout, /All 11 sitemap paths are up to date/);
+  assert.match(stdout, /All 8 sitemap paths are up to date/);
 });
 
 test('simplicity: sitemap-routes.mjs does not import typescript compiler API', () => {

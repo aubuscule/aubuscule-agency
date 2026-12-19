@@ -4,20 +4,15 @@
     "siteTitle": "Aubuscule",
     "homeTitle": "Aubuscule · Logiciel sur mesure, identité visuelle, automatisation IA",
     "siteDescription": "Logiciel sur mesure, identité visuelle et automatisation IA : on développe vos applications, on dessine votre image et on automatise l’admin de votre équipe, depuis Bruxelles.",
-    "agencyTitle": "Aubuscule, Artisans numériques pour artistes",
-    "agencyDescription": "Aubuscule accompagne les artistes, digital, audio, vidéo et administratif. Musiciens, plasticiens, performeurs : deux artisans au service de votre projet.",
-    "agencyOgDescription": "Accompagnement digital, audio, vidéo et administratif pour musiciens, plasticiens et artistes.",
     "ogImageAlt": "Aubuscule"
   },
   "nav": {
     "ariaLabel": "Navigation principale",
-    "agency": "Agence",
     "blog": "Blog",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
     "themeLight": "Activer le mode clair",
     "themeDark": "Activer le mode sombre",
-    "products": "Produits",
     "dev": "Développement",
     "contact": "Contact",
     "contactCta": "Parler de votre projet",
@@ -52,175 +47,6 @@
       }
     }
   },
-  "hero": {
-    "eyebrow": "Musiciens · Plasticiens · Artistes",
-    "h1": "Concentrez-vous sur votre art. On fait le reste.",
-    "strong": "digital, audio, vidéo",
-    "sub": "Aubuscule accompagne les artistes sur quatre fronts, <bold>digital, audio, vidéo et administratif</bold>.",
-    "ctaServices": "Découvrir les services",
-    "ctaContact": "Nous écrire"
-  },
-  "services": {
-    "eyebrow": "Prestations · 01—04",
-    "h2": "Quatre domaines, une équipe",
-    "lead": "Chaque prestation se prend à la carte ou en accompagnement global. Tout est pensé pour rester léger et réutilisable.",
-    "categories": {
-      "digital": {
-        "num": "01",
-        "name": "Digital",
-        "desc": "Le socle en ligne de l'artiste : site, EPK, plateformes et image.",
-        "items": {
-          "onepage": {
-            "name": "One-page web",
-            "detail": "Site vitrine léger, rapide, à votre image."
-          },
-          "epk": {
-            "name": "EPK numérique",
-            "detail": "Dossier de presse en ligne, prêt à partager."
-          },
-          "calendrier": {
-            "name": "Calendrier synchronisé",
-            "detail": "Agenda du site relié à un Google Sheet."
-          },
-          "mises_a_jour": {
-            "name": "Mises à jour",
-            "detail": "Site, EPK et réseaux tenus à jour."
-          },
-          "comm_av": {
-            "name": "Communication audiovisuelle",
-            "detail": "Déclinaisons visuelles et fil éditorial."
-          },
-          "mini_seance": {
-            "name": "Mini-séance portrait",
-            "detail": "Shooting court, cadré pour vos besoins."
-          },
-          "photos_live": {
-            "name": "Photos live",
-            "detail": "Captation photo de vos concerts."
-          },
-          "retouche": {
-            "name": "Tri + retouche",
-            "detail": "Sélection et retouche de votre existant."
-          },
-          "pack_photo": {
-            "name": "Pack photo « réseaux »",
-            "detail": "Format pensé pour Instagram & co."
-          }
-        }
-      },
-      "audio": {
-        "num": "02",
-        "name": "Audio",
-        "desc": "Du studio à la diffusion : enregistrement, mix, mastering, création.",
-        "items": {
-          "mix_master": {
-            "name": "Mixage / Mastering",
-            "detail": "Au titre, prêt pour la diffusion."
-          },
-          "prod_radio": {
-            "name": "Production titre « radio »",
-            "detail": "Production calibrée format radio."
-          },
-          "studio_mp": {
-            "name": "Journée studio multipiste",
-            "detail": "Session d'enregistrement multipiste."
-          },
-          "compo": {
-            "name": "Création musicale sur mesure",
-            "detail": "Composition originale, sans IA."
-          },
-          "setup_scene": {
-            "name": "Setup informatique scénique",
-            "detail": "Configuration de votre rig de scène."
-          }
-        }
-      },
-      "videos": {
-        "num": "03",
-        "name": "Vidéos",
-        "desc": "L'image en mouvement : montage réseaux, clip, captation live.",
-        "items": {
-          "montage_rs": {
-            "name": "Montage vidéo RS",
-            "detail": "Formats réseaux, monté sur FCPX."
-          },
-          "clip": {
-            "name": "Réalisation clip",
-            "detail": "Clip réalisé sur FCPX / Motion."
-          },
-          "captation_live": {
-            "name": "Captation live acoustique",
-            "detail": "Ambiance + vidéo, prise en live."
-          }
-        }
-      },
-      "admin": {
-        "num": "04",
-        "name": "Admin",
-        "desc": "Tout ce qui vous vole votre temps de création :",
-        "items": {
-          "setup_plateformes": {
-            "name": "Setup plateformes",
-            "detail": "Spotify, Apple, YouTube, réseaux configurés."
-          },
-          "fiche_tech": {
-            "name": "Fiche technique + plan de scène",
-            "detail": "Rider et plan de scène clairs."
-          },
-          "droits": {
-            "name": "Droits admin",
-            "detail": "Gestion des droits, en perso ou via label."
-          },
-          "distrib": {
-            "name": "Distribution numérique",
-            "detail": "Mise en ligne sur les plateformes."
-          },
-          "auto": {
-            "name": "Automatisation sur mesure",
-            "detail": "Workflows et scripts entre vos outils."
-          },
-          "sync": {
-            "name": "Synchronisation de données",
-            "detail": "Feuilles, formulaires, plateformes reliés."
-          },
-          "notifs": {
-            "name": "Notifications & rapports auto",
-            "detail": "Alertes, résumés et envois programmés."
-          }
-        }
-      }
-    }
-  },
-  "team": {
-    "eyebrow": "L'équipe",
-    "h2": "Les visages derrière Aubuscule",
-    "lead": "Deux personnes, des compétences complémentaires. Pas d'intermédiaire : vous parlez directement à ceux qui font.",
-    "specialties": "Spécialités",
-    "members": {
-      "boris": {
-        "alt": "Boris Rorsvort, artisan numérique et photographe",
-        "role": "Artisan numérique · Photo",
-        "bio": "Musicien, artisan numérique et photographe. Il façonne le web, l'image et l'automatisation autour de l'artiste, du site à l'EPK jusqu'aux réseaux.",
-        "tags": [
-          "Web",
-          "Design",
-          "Photo",
-          "Automatisation"
-        ]
-      },
-      "eric": {
-        "alt": "Éric, musicien, compositeur et ingénieur du son",
-        "role": "Musicien · Composition · Son",
-        "bio": "Musicien et compositeur avant tout, ingénieur du son de formation. L'enregistrement, la vidéo et le clip n'ont pas de secrets pour lui, de la prise au mastering.",
-        "tags": [
-          "Enregistrement",
-          "Mix / Master",
-          "Vidéo",
-          "Clip"
-        ]
-      }
-    }
-  },
   "testimonials": {
     "eyebrow": "La parole aux artistes",
     "h2": "Ce qu'ils en disent",
@@ -231,38 +57,6 @@
       "david": "Réalisateur (animation)",
       "rakel": "Accordéoniste, compositrice",
       "fabrice": "Saxophoniste, compositeur"
-    }
-  },
-  "contact": {
-    "eyebrow": "Contact",
-    "h2": "Parlons de votre projet",
-    "lead": "Dites-nous où vous en êtes. On répond vite, sans jargon.",
-    "emailLabel": "Email",
-    "instagramLabel": "Instagram",
-    "callLabel": "Appel",
-    "callValue": "Réserver un appel",
-    "mailtoSubject": "Demande d'information - Aubuscule",
-    "mailtoBody": "Bonjour,\n\nVoici où j'en suis :\n\n\nCe dont j'ai besoin :\n\n"
-  },
-  "form": {
-    "labelName": "Nom",
-    "placeholderName": "Votre nom d'artiste",
-    "labelEmail": "Email",
-    "placeholderEmail": "vous@exemple.com",
-    "labelType": "Type de projet",
-    "labelMessage": "Votre projet",
-    "placeholderMessage": "En quelques mots, où vous en êtes et ce dont vous avez besoin.",
-    "notice": "Réponse sous 48 h ouvrées.",
-    "noticeError": "Erreur lors de l'envoi. Réessayez ou écrivez-nous directement.",
-    "submit": "Envoyer la demande",
-    "successTitle": "Votre client mail vient de s'ouvrir.",
-    "successSub": "Vérifiez l'envoi, on revient sous 48 h ouvrées.",
-    "typeOptions": {
-      "digital": "Digital, web, EPK, plateformes",
-      "audio": "Audio, studio, mix, création",
-      "video": "Vidéo, montage, clip, captation",
-      "admin": "Admin, technique, droits, distribution",
-      "global": "Accompagnement global"
     }
   },
   "remplate": {
@@ -449,25 +243,6 @@
       "mailtoSubject": "Support Remplate",
       "mailtoBody": "Bonjour,\n\nJ'ai besoin d'aide avec Remplate.\n\nCe que je faisais :\n\n\nCe qui s'est passé :\n\n\nMon appareil (reMarkable 2 / Paper Pure / Paper Pro / Paper Pro Move) :\nVersion de macOS :\n\n\nMerci !"
     }
-  },
-  "products": {
-    "heroTitle": "Nos produits",
-    "heroLead": "Prix fixe, pas d’abonnement, pas de compte.",
-    "cardLearnMore": "En savoir plus",
-    "cardBuy": "Acheter",
-    "cardTagDesktop": "Ordinateur",
-    "ctaTitle": "Une idée d’application ?",
-    "ctaText": "Si vous avez un besoin qu’un outil pourrait combler, dites-le nous. On étudie chaque proposition.",
-    "ctaButton": "Nous écrire",
-    "ctaCall": "Réserver un appel",
-    "listHeading": "Liste",
-    "cardDesc": "Gérez vos templates reMarkable. Sans ligne de commande, sans risque.",
-    "ztCardTitle": "Zones Tonales",
-    "ztCardDesc": "Couvrez 99% de l’harmonie musicale occidentale en un seul PDF.",
-    "ztCardTag": "PDF",
-    "abCardDesc": "Lisez votre bibliothèque MobileSheets sur un bureau Linux. Lecture seule, pages instantanées, pédalier pris en charge.",
-    "abCardTag": "Linux",
-    "abCardBuy": "Obtenir sur Gumroad"
   },
   "zonesTonales": {
     "meta": {
@@ -878,116 +653,6 @@
       "h2": "Un logo à dessiner, un dossier de presse à envoyer ?",
       "text": "Dites-nous ce qu’on vous a demandé et pour quand. On en parle en appel, et on vous dit ce qui manque.",
       "emailLabel": "Écrivez-nous directement"
-    }
-  },
-  "epk": {
-    "meta": {
-      "title": "Site d’une page + EPK pour musiciens",
-      "description": "Un site d’une page et un dossier de presse numérique pour musiciens, construits autour de votre musique. Voyez l’exemple en ligne, le prix et ce qui est inclus.",
-      "ogDescription": "Un site d’une page et un EPK numérique pour musiciens. Voyez un exemple en ligne."
-    },
-    "hero": {
-      "eyebrow": "Pour les musiciens qui ont une échéance",
-      "h1": "On vous a demandé votre dossier de presse. Qu’envoyez-vous ?",
-      "sub": "Un programmateur, un festival ou une salle vient de vous demander vos documents, et ce que vous avez n’est pas assez bon pour être envoyé. Nous rédigeons et assemblons votre dossier de presse sur une seule page avec un seul lien, pour que votre réponse soit quelque chose dont vous êtes fier.",
-      "ctaPrimary": "Obtenir le mien",
-      "ctaExample": "Voir l’exemple en ligne"
-    },
-    "proof": {
-      "eyebrow": "La preuve",
-      "h2": "Shale, quartet folk bruxellois",
-      "lead": "Voici le dossier que nous avons réalisé pour Shale. Il est en ligne, ouvrez-le et jugez par vous-même.",
-      "imageAlt": "Page d’accueil du dossier de presse de Shale : Celtic traditional and beyond, avec les boutons écouter, dossier média et booking.",
-      "link": "Ouvrir l’EPK de Shale"
-    },
-    "included": {
-      "eyebrow": "Ce qui est inclus",
-      "h2": "Ce qu’un programmateur s’attend à trouver",
-      "lead": "Vous nous envoyez vos textes, photos et liens. Plusieurs de ces éléments sont déjà des services proposés par Aubuscule (sélection et retouche de photos, photos live, fiche technique et plan de scène). Cette offre les réunit.",
-      "items": {
-        "bio": {
-          "title": "Bio",
-          "text": "Deux à trois paragraphes, à la troisième personne."
-        },
-        "photos": {
-          "title": "Photos de presse",
-          "text": "Trois à cinq photos haute résolution, sélectionnées et retouchées : au moins un portrait et une photo live, en paysage, portrait et carré."
-        },
-        "listen": {
-          "title": "De la musique à écouter tout de suite",
-          "text": "Liens ou lecteurs de streaming : Spotify, Apple Music, Bandcamp."
-        },
-        "video": {
-          "title": "Une ou deux vidéos",
-          "text": "Choisies avec soin, dont un extrait live."
-        },
-        "press": {
-          "title": "Presse et moments marquants",
-          "text": "Citations, radio, articles, salles où vous avez joué."
-        },
-        "dates": {
-          "title": "Dates et salles passées",
-          "text": "Rendues visibles, pour qu’un organisateur voie que vous attirez du public."
-        },
-        "calendar": {
-          "title": "Calendrier synchronisé",
-          "text": "Agenda du site relié à un Google Sheet. Les programmateurs cherchent dates et salles, et vous les mettez à jour vous-même, pour que la page ne vieillisse pas."
-        },
-        "contact": {
-          "title": "Bloc contact",
-          "text": "Artiste, manager, label."
-        },
-        "pack": {
-          "title": "Pack à télécharger",
-          "text": "Photos et logo que les organisateurs peuvent récupérer pour leurs affiches."
-        },
-        "rider": {
-          "title": "Fiche technique et plan de scène",
-          "text": "Prêts à envoyer à l’ingénieur son de la salle."
-        }
-      }
-    },
-    "offer": {
-      "eyebrow": "Prix et délai",
-      "h2": "Une offre, un prix",
-      "priceLabel": "Prix",
-      "price": "600 €",
-      "turnaroundLabel": "Délai",
-      "turnaround": "Deux semaines à partir de la réception de vos contenus",
-      "guarantee": "Si ce n’est pas mieux que ce que vous avez aujourd’hui, vous ne payez rien."
-    },
-    "cta": {
-      "eyebrow": "Prochaine étape",
-      "h2": "Envoyez-nous un message",
-      "lead": "Dites-nous qui vous êtes, ce qu’on vous a demandé et pour quand.",
-      "button": "Nous écrire",
-      "subject": "Site d’une page + EPK",
-      "body": "Bonjour,\n\nJe voudrais un site d’une page et un EPK.\n\nMon nom ou mon groupe :\nMes liens actuels :\n",
-      "notice": "Rien à payer si vous n’êtes pas convaincu"
-    },
-    "why": {
-      "eyebrow": "Pourquoi pas un modèle",
-      "h2": "Le modèle est gratuit. Le jugement ne l’est pas.",
-      "lead": "Ce que nous vendons, c’est le travail éditorial, fait pour vous.",
-      "items": {
-        "bio": {
-          "title": "Une bio qui se lit bien",
-          "text": "Écrite à la troisième personne, pour qu’un programmateur puisse en reprendre une phrase."
-        },
-        "photos": {
-          "title": "Quatre photos, pas quatre cents",
-          "text": "Nous choisissons celles qui montrent qui vous êtes, et laissons le reste de côté."
-        },
-        "video": {
-          "title": "Les soixante bonnes secondes",
-          "text": "Nous retenons le moment live qui vaut la peine d’être montré, car les programmateurs regardent la scène."
-        },
-        "screen": {
-          "title": "Pensé pour dix secondes",
-          "text": "Les programmateurs trient des centaines de dossiers par jour. Nous écrivons le vôtre pour qu’il tienne à un coup d’œil."
-        }
-      },
-      "honest": "Il existe des outils de dossier de presse bon marché, et certains sont bons. Si vous aimez écrire votre bio et trier vos photos, utilisez-en un. Ceci s’adresse au musicien qui préfère jouer, et veut que quelqu’un avec un regard d’éditeur décide de ce que le programmateur voit en premier."
     }
   },
   "forfaitIa": {

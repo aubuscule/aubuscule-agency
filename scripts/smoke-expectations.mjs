@@ -18,12 +18,12 @@ const menu = {
 export const expectations = [
   // Socle : pages existantes
   ...['/fr', '/en', '/nl'].map((p) => ok(p)),
-  ...['/fr/agency', '/fr/dev', '/fr/design', '/fr/epk', '/fr/automation-ai', '/fr/products/remplate'].map((p) => ok(p)),
+  ...['/fr/dev', '/fr/design', '/fr/automation-ai', '/fr/products/remplate'].map((p) => ok(p)),
   { path: '/', status: [301, 307, 308], location: '/fr' },
 
   // Lot 1 : menu à trois piliers et Contact, visible partout (accueil compris)
   ...['fr', 'en', 'nl'].flatMap((l) =>
-    ['', '/dev', '/design', '/agency', '/automation-ai', '/products/remplate'].map((p) =>
+    ['', '/dev', '/design', '/automation-ai', '/products/remplate'].map((p) =>
       ok(`/${l}${p}`, {
         label: 'menu',
         contains: [...menu[l], BOOKING, `href="/${l}/dev"`, `href="/${l}/automation-ai"`],
@@ -149,6 +149,69 @@ expectations.push(
     }),
   ),
   ...['/fr', '/fr/dev', '/en/automation-ai'].map((p) =>
-    ok(p, { label: 'lien Design', contains: [`href="/${p.split('/')[1]}/design"`], notMatch: /href="\/(fr|en|nl)\/agency"/ }),
+    ok(p, { label: 'lien Design', contains: [`href="/${p.split('/')[1]}/design"`], notMatch: /href="\/(fr|en|nl)\/(agency|epk|products)"/ }),
+  ),
+)
+
+// Lot 5 : redirections permanentes (308 ou 301), une seule étape jusqu'à un 200
+const moved = [301, 308]
+const hop = (path, location) => ({ path, status: moved, location, follow: true, label: 'redirection' })
+expectations.push(
+  ...['fr', 'en', 'nl'].flatMap((l) => [
+    hop(`/${l}/agency`, `/${l}/design`),
+    hop(`/${l}/epk`, `/${l}/design`),
+    hop(`/${l}/products`, `/${l}/dev`),
+  ]),
+  hop('/fr/agency/x', '/fr/design'),
+  hop('/agency', '/fr/design'),
+  hop('/epk', '/fr/design'),
+  hop('/products', '/fr/dev'),
+  hop('/portfolio', '/fr/dev'),
+  hop('/nl/portfolio/x', '/nl/dev'),
+  hop('/realisations', '/fr/dev'),
+  hop('/en/realisations', '/en/dev'),
+  hop('/apps', '/fr/dev'),
+  hop('/nl/apps', '/nl/dev'),
+  hop('/nl/apps/autre', '/nl/dev'),
+  hop('/apps/remplate', '/fr/products/remplate'),
+  hop('/apps/remplate/templates', '/fr/products/remplate/templates'),
+  hop('/apps/zones-tonales', '/fr/products/zones-tonales'),
+  hop('/nl/apps/remplate/faq', '/nl/products/remplate/faq'),
+  hop('/en/apps/zones-tonales', '/en/products/zones-tonales'),
+  hop('/remplate', '/fr/products/remplate'),
+  hop('/zones-tonales', '/fr/products/zones-tonales'),
+  hop('/en/remplate/faq', '/en/products/remplate/faq'),
+  hop('/products/remplate', '/fr/products/remplate'),
+  { path: '/shop', status: moved, location: 'https://aubuscule.gumroad.com', label: 'redirection' },
+  // Pages produit : aucune redirection, 200 direct
+  ...['/fr/products/remplate', '/en/products/zones-tonales', '/nl/products/remplate/templates', '/fr/products/remplate/faq'].map((p) => ok(p, { label: 'produit sans redirection' })),
+  ...['fr', 'en', 'nl'].flatMap((l) => ['/products/remplate', '/products/remplate/templates', '/products/remplate/faq', '/products/zones-tonales'].map((p) => ok(`/${l}${p}`, { label: 'produit sans redirection' }))),
+  { path: '/fr/products/inconnu', status: 404, label: 'produit inconnu' },
+)
+
+// Lot 5 : sitemap final, 8 chemins × 3 langues
+expectations.push(
+  ok('/sitemap.xml', {
+    label: 'sitemap',
+    contains: ['/nl/design', '/fr/automation-ai', '/en/products/zones-tonales', 'hreflang="x-default"'],
+    notMatch: [/\/(agency|epk|products)<\/loc>/],
+    count: [{ pattern: /<loc>/g, n: 24 }],
+  }),
+)
+
+// Lot 5 : titres et descriptions SEO par pilier
+const seo = {
+  fr: { dev: 'Logiciel sur mesure et applications', design: 'Identité visuelle, logo et site web' },
+  en: { dev: 'Custom software and apps', design: 'Visual identity, logo and website' },
+  nl: { dev: 'Software op maat en apps', design: 'Visuele identiteit, logo en website' },
+}
+expectations.push(
+  ...['fr', 'en', 'nl'].flatMap((l) =>
+    ['dev', 'design'].map((k) =>
+      ok(`/${l}/${k}`, { label: 'SEO', match: [new RegExp(`<title>${seo[l][k]}`), /<meta name="description" content="[^"]{60,}"/], notMatch: /studio audio|audio\/video studio/i }),
+    ),
+  ),
+  ...['fr', 'en', 'nl'].map((l) =>
+    ok(`/${l}`, { label: 'SEO accueil', match: /<meta name="description" content="[^"]*(?:automatisation IA|AI automation|AI-automatisering)/i }),
   ),
 )
