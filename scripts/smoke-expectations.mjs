@@ -76,3 +76,27 @@ expectations.push(
   ok('/en', { label: 'devise', match: /class="footer-tagline">We don’t deliver projects\. [^<]*automate the rest and hand over the keys\.</ }),
   ok('/nl', { label: 'devise', match: /class="footer-tagline">We leveren geen projecten op\. [^<]*automatiseren de rest en geven de sleutels door\.</ }),
 )
+
+// Lot 3 : page /dev au « je », réalisations reliées, Contact unique, JSON-LD par langue
+expectations.push(
+  ...['fr', 'en', 'nl'].map((l) =>
+    ok(`/${l}/dev`, {
+      label: '/dev',
+      contains: [
+        'https://aubuscule.gumroad.com/l/aubuscores',
+        'https://detour.aubuscule.com',
+        `href="/${l}/products/remplate"`,
+        `href="/${l}/products/zones-tonales"`,
+        `rel="canonical" href="https://www.aubuscule.com/${l}/dev"`,
+        'hrefLang="fr" href="https://www.aubuscule.com/fr/dev"',
+        '"provider":{"@id":"https://www.aubuscule.com/#organization"}',
+      ],
+      // Rendered HTML only: no mailto form, no EPK card, no cloud hosting claim.
+      notMatch: [/<form/, /href="https:\/\/epk\.aubuscule\.com/, /High-Performance Cloud Hosting/],
+      count: [{ pattern: /class="dev-project-card"/g, n: 5 }],
+    }),
+  ),
+  ok('/fr/dev', { label: '/dev fr', contains: ['<title>Logiciel sur mesure et applications', 'Parler de votre projet', '"name":"Développement sur mesure"'] }),
+  ok('/en/dev', { label: '/dev en', contains: ['<title>Custom software and apps', 'Talk about your project', '"name":"Custom development"'] }),
+  ok('/nl/dev', { label: '/dev nl', contains: ['<title>Software op maat en apps', 'Vertel over uw project', '"name":"Ontwikkeling op maat"'] }),
+)
