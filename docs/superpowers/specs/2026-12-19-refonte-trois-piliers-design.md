@@ -52,6 +52,7 @@ Toutes les routes restent sous `/{locale}/…` avec `fr`, `en` et `nl` (`localeP
 
 - La colonne Naviguer reprend les trois piliers.
 - La colonne Contact garde `contact@aubuscule.com` et le bouton « Parler de votre projet ».
+- Elle garde aussi Instagram `@aubuscule_agency` (`https://www.instagram.com/aubuscule_agency/`) et ajoute un lien LinkedIn vers le profil de Boris. L'URL probable est `https://www.linkedin.com/in/borisrorsvort/` (trouvée dans les notes de Boris) : Boris la confirme avant la mise en production du lot 1. Elle est stockée dans la constante `LINKEDIN_URL` de `src/lib/site.ts`.
 - La ligne « Musiciens · Plasticiens · Artistes » disparaît.
 - Le pied de page s'affiche aussi sur l'accueil.
 
@@ -102,7 +103,8 @@ Les fiches réutilisent `dev.showcase.items` (num, type, résumé, tags). La fic
    - un EPK, celui de Shale (`https://epk.aubuscule.com/shale/`) ;
    - le lien vers `https://epk.aubuscule.com`.
 4. **Témoignages** : les témoignages existants de `/agency`, avec leurs photos dans `public/img/`.
-5. **Appel à l'action** : le bouton Contact.
+5. **Collaborateur** : Éric est cité comme collaborateur sur l'audio-vidéo (enregistrement, mix et master, vidéo, clip), avec sa photo `/img/eric.jpg` et un texte court repris de `team.members.eric`. Le texte de la page reste au « je » ; Éric est présenté à la troisième personne (« je travaille avec Éric… »).
+6. **Appel à l'action** : le bouton Contact.
 
 Les catégories « admin » de `/agency` (distribution, droits, fiche technique) ne sont pas reprises telles quelles. Leur partie automatisation relève de `/automation-ai`.
 
@@ -171,7 +173,7 @@ L'ordre des règles compte : la règle exacte `/:locale/products` vient avant to
 - **JSON-LD** :
   - accueil : `WebSite` et `Organization` (Aubuscule, avec Boris Rorsvort en `founder`) ;
   - `/dev` et `/design` : un `ProfessionalService` chacun, dont le `provider` renvoie à l'Organization ;
-  - le JSON-LD `Organization` de `/agency` (2 employés, Boris et Éric) part avec la page ;
+  - le JSON-LD `Organization` de `/agency` (2 employés, Boris et Éric) part avec la page ; sur `/design`, Éric figure comme `Person` dans un champ `employee` ou `contributor` du `ProfessionalService` ;
   - le `ProfessionalService` de `/dev` est réécrit, avec le nom « Développement sur mesure ».
 - **Brouillons de blog** : `/blog/[slug]` passe en `robots: { index: false }`, comme `/blog`.
 - **Liens internes** : `/automation-ai` et le contenu repris de `/epk` deviennent accessibles depuis le menu ou depuis `/design`. Il ne reste aucune page indexable sans lien interne.
@@ -197,7 +199,7 @@ L'ordre des règles compte : la règle exacte `/:locale/products` vient avant to
 - **Perte de trafic produit** : les recherches sur Remplate (« modèles reMarkable gratuits », IP reMarkable) et les ventes Gumroad passent par des pages qui ne bougent pas. Il faut vérifier au lot 5 qu'aucune règle de redirection ne les capture (section 5).
 - **Liens d'achat cassés** : tous les liens Gumroad et Remplate sont contrôlés (statut 200) avant la mise en ligne.
 - **Textes oubliés dans une langue** : à chaque lot, une clé ajoutée ou modifiée en fr l'est aussi en en et nl. Le même jeu de clés dans les trois JSON est vérifié par un script ou par un `jq` comparatif.
-- **Contenus à ne pas perdre** : témoignages et photos, fiches de réalisations, exemple Shale, preuve AF Booking (Fabrice Alleman) de `/automation-ai`, liens `epk.aubuscule.com` et `detour.aubuscule.com`.
+- **Contenus à ne pas perdre** : témoignages et photos, présentation d'Éric, fiches de réalisations, exemple Shale, preuve AF Booking (Fabrice Alleman) de `/automation-ai`, liens `epk.aubuscule.com` et `detour.aubuscule.com`.
 - **Transversale publié trop tôt** : couvert par l'interrupteur de la section 8.
 - **Phase intermédiaire** : entre deux lots, le menu ne doit jamais pointer vers une page absente (voir le découpage).
 
@@ -238,8 +240,6 @@ Chaque lot fait l'objet de sa propre PR, avec captures d'écran dans la descript
 ## 12. Questions ouvertes
 
 1. **E-Ink Planner** : quel lien sur la fiche ? Il n'existe pas d'adresse publique aujourd'hui (le lien actuel est `#contact`). Faut-il le remplacer par le bouton Contact, ou faut-il une page dédiée ?
-2. **Éric** : avec une voix au « je », que deviennent la section équipe de `/agency` et la mention d'Éric ? Faut-il le retirer, le citer comme collaborateur sur l'audio-vidéo, ou autre chose ?
-3. **Instagram** : faut-il garder `@aubuscule_agency` dans le pied de page, et ajouter un lien LinkedIn ?
-4. **Transversale** : quels visuels et quel texte, et quand l'identité sera-t-elle choisie par Nola et Laurence ?
-5. **Branding Aubuscule** : quelles images montrer (marque éclipse, carte de visite, tokens) ? Les fichiers existent-ils déjà ?
-6. **Image de partage** : faut-il une image Open Graph par pilier, ou garder l'unique `/img/og-image.png` ?
+2. **Transversale** : quels visuels et quel texte, et quand l'identité sera-t-elle choisie par Nola et Laurence ?
+3. **Branding Aubuscule** : quelles images montrer (marque éclipse, carte de visite, tokens) ? Les fichiers existent-ils déjà ?
+4. **Image de partage** : faut-il une image Open Graph par pilier, ou garder l'unique `/img/og-image.png` ?
