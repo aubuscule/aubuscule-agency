@@ -1,0 +1,23 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+
+const LOCALES = ['fr', 'en', 'nl']
+
+export function load(locale) {
+  const url = new URL(`../src/i18n/messages/${locale}.json`, import.meta.url)
+  return JSON.parse(fs.readFileSync(url, 'utf8'))
+}
+
+// Flattens an object into dotted key paths. Arrays and primitives are leaves.
+export function flattenKeys(obj, prefix = '') {
+  if (obj === null || typeof obj !== 'object' || Array.isArray(obj)) return [prefix]
+  return Object.entries(obj).flatMap(([k, v]) => flattenKeys(v, prefix ? `${prefix}.${k}` : k))
+}
+
+test('i18n: fr, en et nl ont exactement les mêmes clés', () => {
+  const [fr, en, nl] = LOCALES.map(load).map((m) => flattenKeys(m))
+  assert.deepEqual(en.filter((k) => !fr.includes(k)), [], 'clés en absentes de fr')
+  assert.deepEqual(nl.filter((k) => !fr.includes(k)), [], 'clés nl absentes de fr')
+  assert.deepEqual(fr.filter((k) => !en.includes(k) || !nl.includes(k)), [], 'clés fr absentes de en ou nl')
+})
