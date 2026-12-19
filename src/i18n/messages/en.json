@@ -11,7 +11,6 @@
   },
   "nav": {
     "ariaLabel": "Main navigation",
-    "home": "Home",
     "agency": "Agency",
     "blog": "Blog",
     "openMenu": "Open menu",
@@ -30,8 +29,7 @@
     "ariaLabel": "Secondary navigation",
     "colNavigate": "Navigate",
     "colContact": "Contact",
-    "bookCall": "Book a quick call",
-    "artists": "Musicians · Visual artists · Performers"
+    "linkedin": "LinkedIn"
   },
   "home": {
     "subtitle": "We build websites, custom apps and automation, and run a full audio/video studio, for businesses, creators, artists, or anyone who'd rather focus on their actual work.",

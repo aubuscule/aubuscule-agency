@@ -11,7 +11,6 @@
   },
   "nav": {
     "ariaLabel": "Hoofdnavigatie",
-    "home": "Home",
     "agency": "Bureau",
     "blog": "Blog",
     "openMenu": "Menu openen",
@@ -30,8 +29,7 @@
     "ariaLabel": "Secundaire navigatie",
     "colNavigate": "Navigeren",
     "colContact": "Contact",
-    "bookCall": "Plan een gesprek",
-    "artists": "Muzikanten · Beeldende kunstenaars · Performers"
+    "linkedin": "LinkedIn"
   },
   "home": {
     "subtitle": "We bouwen websites, apps op maat en automatiseringen, en runnen een volledig audio/videostudio, voor bedrijven, makers, artiesten, of iedereen die liever focust op zijn echte werk.",

@@ -41,4 +41,14 @@ export const expectations = [
     label: 'onglet actif',
     count: [{ pattern: activeLink('/en/automation-ai'), n: 2 }],
   }),
+
+  // Lot 1 : pied de page (accueil compris)
+  ...['/fr', '/en/dev', '/nl/automation-ai'].map((p) =>
+    ok(p, {
+      label: 'pied de page',
+      contains: ['contact@aubuscule.com', '@aubuscule_agency', 'https://www.instagram.com/aubuscule_agency/', 'https://www.linkedin.com/in/borisrorsvort/'],
+      // All messages ship in the RSC payload, so look for the rendered footer line only.
+      notMatch: /class="footer-copy">(Musiciens|Musicians|Muzikanten)/,
+    }),
+  ),
 ]
