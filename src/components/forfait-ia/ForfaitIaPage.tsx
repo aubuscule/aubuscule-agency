@@ -1,9 +1,12 @@
 import { useTranslations } from 'next-intl'
 import { BOOKING_URL } from '@/lib/site'
 import { KitScripts } from './KitScripts'
+import { HeroRack } from './HeroRack'
 
 const TASK_KEYS = ['mail', 'base', 'prospects', 'docs', 'sync', 'reply'] as const
 const STEP_KEYS = ['call', 'offer', 'build', 'care'] as const
+// Only the two free steps show a line here: the price of the package lives in the written proposal.
+const PRICED: readonly string[] = ['call', 'offer']
 const NEXT_KEYS = ['reply', 'call', 'honest'] as const
 // Interface glyphs (kit icons, Lucide, ISC) fetched into public/assets/icons by icons.mjs
 const ICON: Record<string, string> = {
@@ -15,6 +18,9 @@ function Icon({ name, className }: { name: string; className: string }) {
   // eslint-disable-next-line @next/next/no-img-element
   return <img className={className} src={`/assets/icons/ui-${name}.svg`} alt="" width={28} height={28} />
 }
+// Verbatim quote already published on /design (components/design/Testimonials.tsx), same wording in every language.
+const REFERRAL_QUOTE =
+  '«\u00A0Aubuscule a conçu un système de booking sur Notion et IA d\'une efficacité redoutable, parfaitement adapté aux réalités des musiciens professionnels.\u00A0»'
 const FAQ_KEYS = ['who', 'price', 'data', 'tools'] as const
 
 // Before the first paint: the tasteskill motion layer (hero entrance, hover) and the
@@ -44,6 +50,7 @@ function diagramSpec(t: T) {
 
 export function ForfaitIaPage() {
   const t = useTranslations('forfaitIa')
+  const tt = useTranslations('testimonials')
 
   return (
     <>
@@ -71,26 +78,34 @@ export function ForfaitIaPage() {
               <p className="fia-honest">{t('hero.honest')}</p>
             </div>
             <div className="hero__media fia-hero__media">
-              <figure className="fia-photo" data-moment="picture-develops">
-                <img src="/img/boris.jpeg" alt={t('hero.photoAlt')} width={800} height={800} fetchPriority="high" />
+              <figure className="fia-rack">
+                <HeroRack label={t('hero.illustrationAlt')} />
               </figure>
-              <div className="fia-float">
-                <span className="fia-float__label">{t('hero.floatLabel')}</span>
-                <p className="fia-float__text">{t('hero.floatText')}</p>
-              </div>
+              <figure className="fia-referral">
+                <p className="fia-referral__label">{t('hero.referral.label')}</p>
+                <blockquote lang="fr" className="fia-referral__quote">
+                  <p>{REFERRAL_QUOTE}</p>
+                </blockquote>
+                <figcaption className="fia-referral__cite">
+                  <cite>{t('hero.referral.cite')}</cite>
+                  <span>{tt('roles.fabrice')}</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
         </section>
 
-        <section className="fia-band" id="taches" aria-labelledby="fia-tasks-heading">
+        <section className="fia-section fia-tasks-section" id="taches" aria-labelledby="fia-tasks-heading">
           <div className="wrap fia-wrap">
-            <h2 id="fia-tasks-heading" className="fia-h2">
-              {t('tasks.h2')} <span className="muted">{t('tasks.h2Muted')}</span>
-            </h2>
+            <div className="fia-head">
+              <h2 id="fia-tasks-heading" className="fia-h2">
+                {t('tasks.h2')} <span className="muted">{t('tasks.h2Muted')}</span>
+              </h2>
+            </div>
             <ul className="fia-tasks" role="list">
               {TASK_KEYS.map((key) => (
-                <li key={key} className="fia-task">
-                  <Icon name={ICON[key]} className="fia-ic fia-ic--band" />
+                <li key={key} className="card fia-task">
+                  <Icon name={ICON[key]} className="fia-ic" />
                   <h3 className="fia-task__title">{t(`tasks.items.${key}.title`)}</h3>
                   <p className="fia-task__text">{t(`tasks.items.${key}.text`)}</p>
                 </li>
@@ -100,16 +115,18 @@ export function ForfaitIaPage() {
         </section>
 
         <section className="fia-section fia-statement" data-moment="word-highlight" aria-labelledby="fia-statement-heading">
-          <div className="wrap fia-wrap fia-split">
-            <div>
-              <h2 id="fia-statement-heading" className="fia-h2">
-                {t('statement.h2')}
-              </h2>
-              <p className="mo-wh__text fia-statement__text">
-                {t('statement.before')}{' '}
-                <strong>{t('statement.strong')}</strong>
-                {t('statement.after')}
-              </p>
+          <div className="wrap fia-wrap">
+            <div className="fia-statement__grid fia-split">
+              <div>
+                <h2 id="fia-statement-heading" className="fia-h2">
+                  {t('statement.h2')}
+                </h2>
+                <p className="mo-wh__text fia-statement__text">
+                  {t('statement.before')}{' '}
+                  <strong>{t('statement.strong')}</strong>
+                  {t('statement.after')}
+                </p>
+              </div>
               <p className="fia-statement__bio">{t('statement.bio')}</p>
             </div>
             <div className="panel fia-diagram">
@@ -133,7 +150,7 @@ export function ForfaitIaPage() {
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <h3 className="fia-step__title">{t(`steps.items.${key}.title`)}</h3>
-                  <p className="fia-step__price">{t(`steps.items.${key}.price`)}</p>
+                  {PRICED.includes(key) && <p className="fia-step__price">{t(`steps.items.${key}.price`)}</p>}
                   <p className="fia-step__text">{t(`steps.items.${key}.text`)}</p>
                 </li>
               ))}
@@ -147,21 +164,24 @@ export function ForfaitIaPage() {
         </section>
 
         <section className="fia-section" id="questions" aria-labelledby="fia-faq-heading">
-          <div className="wrap fia-wrap">
+          <div className="wrap fia-wrap fia-split fia-faq-split">
             <h2 id="fia-faq-heading" className="fia-h2">
               {t('faq.h2')}
             </h2>
-            <dl className="fia-faq">
+            <div className="fia-faq">
               {FAQ_KEYS.map((key) => (
-                <div key={key} className="fia-faq__item">
-                  <dt className="fia-faq__q">
+                <details key={key} className="fia-faq__item">
+                  <summary className="fia-faq__q">
                     <Icon name={ICON[key]} className="fia-ic" />
-                    {t(`faq.items.${key}.q`)}
-                  </dt>
-                  <dd className="fia-faq__a">{t(`faq.items.${key}.a`)}</dd>
-                </div>
+                    <span>{t(`faq.items.${key}.q`)}</span>
+                    <svg className="fia-faq__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                  </summary>
+                  <p className="fia-faq__a">{t(`faq.items.${key}.a`)}</p>
+                </details>
               ))}
-            </dl>
+            </div>
           </div>
         </section>
 

@@ -19,10 +19,6 @@ html:has(main.fia) {
   --fia-nav: 62px;
   --fia-edge: 120px;
   --fia-screen: 100svh;
-  /* the band is the site accent, its text the accent's own foreground (12:1 light, 7.4:1 dark) */
-  --fia-band: var(--accent);
-  --fia-band-ink: var(--accent-fg);
-  --fia-band-soft: color-mix(in srgb, var(--accent-fg) 84%, var(--accent));
   background: var(--bg);
 }
 
@@ -76,7 +72,6 @@ html:has(main.fia) .footer-bottom {
     inset: 0 0 auto 0;
   }
   main.fia .fia-hero,
-  main.fia .fia-band,
   main.fia .fia-section {
     box-sizing: border-box;
     height: 100vh;
@@ -190,39 +185,62 @@ html:has(main.fia) .footer-bottom {
   position: relative;
 }
 
-.fia-photo {
+/* hero illustration: two rack units drawn in the site's accent ink, then the referral */
+.fia-rack {
   margin: 0;
-  height: min(716px, calc(var(--fia-screen) - 2 * var(--sp-12)));
-  min-height: 420px;
-  border-radius: 3px;
-  overflow: hidden;
-  background: var(--surface-dark);
+  color: var(--accent-fg);
 }
-
-.fia-photo > img {
+.rk {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 30%;
+  height: auto;
 }
-
-.fia-float {
-  position: absolute;
-  left: var(--sp-6);
-  bottom: var(--sp-6);
-  z-index: 2;
-  width: min(300px, calc(100% - 2 * var(--sp-6)));
-  padding: var(--sp-4) var(--sp-5);
+.rk-panel { fill: var(--accent); }
+.rk-ear { fill: color-mix(in srgb, var(--accent-fg) 10%, var(--accent)); }
+.rk-line { fill: none; stroke: var(--accent-fg); stroke-width: 1.4; stroke-opacity: 0.7; }
+.rk-jack { fill: none; stroke: var(--accent-fg); stroke-width: 1.6; }
+.rk-hole { fill: color-mix(in srgb, #000 28%, var(--accent)); }
+.rk-rule { stroke: var(--accent-fg); stroke-opacity: 0.35; stroke-width: 1; stroke-dasharray: 2 5; }
+.rk-txt { fill: var(--accent-fg); font: 500 11px/1 var(--font-jetbrains-mono), 'JetBrains Mono', monospace; letter-spacing: 0.18em; }
+.rk-cable { fill: none; stroke: var(--accent-fg); stroke-width: 5; stroke-linecap: round; }
+.rk-plug { fill: var(--accent-fg); }
+.rk-slot { fill: color-mix(in srgb, #000 28%, var(--accent)); stroke: var(--accent-fg); stroke-opacity: 0.5; stroke-width: 1.2; }
+.rk-lever { fill: color-mix(in srgb, var(--accent-fg) 40%, var(--accent)); }
+.rk-lever--on { fill: var(--accent-fg); }
+.rk-led { fill: none; stroke: var(--accent-fg); stroke-opacity: 0.6; stroke-width: 1.4; }
+.rk-led--on { fill: var(--accent-fg); stroke-opacity: 1; }
+.fia-referral {
+  position: relative;
+  margin: var(--sp-5) 0 0;
+  padding: var(--sp-5) var(--sp-6);
   background: var(--surface);
   border: 1px solid var(--hairline);
   border-radius: 3px;
   display: flex;
   flex-direction: column;
-  gap: var(--sp-1_5);
+  gap: var(--sp-2_5);
 }
-
-.fia-float__label {
+.fia-referral__quote {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--ink);
+}
+.fia-referral__cite {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-1) var(--sp-3);
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.fia-referral__cite cite {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--ink);
+}
+.fia-referral__label {
   display: inline-flex;
   align-items: center;
   gap: var(--sp-2);
@@ -230,8 +248,7 @@ html:has(main.fia) .footer-bottom {
   font-size: 13px;
   color: var(--ink-mute);
 }
-
-.fia-float__label::before {
+.fia-referral__label::before {
   content: '';
   width: 8px;
   height: 8px;
@@ -239,93 +256,48 @@ html:has(main.fia) .footer-bottom {
   background: var(--accent);
   animation: fia-breathe 2.4s ease-in-out infinite;
 }
-
-.fia-float__text {
-  font-size: 16px;
-  line-height: 1.4;
-  font-weight: 500;
-  color: var(--ink);
-}
-
 @keyframes fia-breathe {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.35; }
 }
-
-/* ---- The six tasks: the one flat ink-blue band ------------------------- */
-
-.fia-band {
-  min-height: var(--fia-screen);
-  display: flex;
-  align-items: center;
-  padding: var(--sp-20) 0;
-  background: var(--fia-band);
-  color: var(--fia-band-ink);
+/* ---- The six tasks: the site's card grid (as /dev principles) ---------- */
+.fia-head {
+  margin-bottom: var(--sp-10);
 }
-
-
-.fia-band .fia-h2 {
-  color: var(--fia-band-ink);
-  max-width: 30ch;
-}
-
-.fia-band .fia-h2 .muted {
-  color: var(--fia-band-soft);
-}
-
 .fia-tasks {
   list-style: none;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: var(--sp-16);
-  margin-top: var(--sp-8);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-6);
 }
-
 .fia-task {
   display: flex;
   flex-direction: column;
-  gap: var(--sp-2);
-  padding: var(--sp-5) 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.32);
+  gap: var(--sp-3_5);
+  padding: var(--sp-7);
 }
-
 .fia-task__title {
-  font-size: clamp(24px, 2.3vw, 34px);
-  font-weight: 500;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
-  color: var(--fia-band-ink);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  color: var(--ink);
 }
-
 .fia-task__text {
-  max-width: 46ch;
-  font-size: 17px;
-  line-height: 1.5;
-  color: var(--fia-band-ink);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-soft);
 }
-
-/* ---- Icons (kit glyphs, drawn in ink; white on the band) ---------------- */
-
+/* ---- Icons (kit glyphs, drawn in ink) ----------------------------------- */
 .fia-ic {
   display: block;
   flex: none;
   width: 28px;
   height: 28px;
 }
-
-.fia-ic--band {
-  filter: invert(1);
-  margin-bottom: var(--sp-1);
-}
-
-html[data-theme='dark'] .fia-ic:not(.fia-ic--band) {
+html[data-theme='dark'] .fia-ic {
   filter: invert(1);
 }
-
-html[data-theme='dark'] .fia-ic--band {
-  filter: none;
-}
-
 .fia-faq__q {
   display: flex;
   align-items: center;
@@ -368,34 +340,34 @@ html[data-theme='dark'] .fia-ic--band {
 }
 
 
-.fia-band + .fia-section {
-  border-top: 0;
-}
 
-/* statement (moment: word-highlight) */
-.fia-statement__text {
-  max-width: 22ch;
-  margin-top: var(--sp-8);
-  font-size: clamp(26px, 3vw, 44px);
+/* statement (moment: word-highlight): one sentence, set at h2 scale, then the diagram full width */
+main.fia .fia-statement {
+  height: auto;
+  min-height: var(--fia-screen);
+}
+.fia-statement__grid {
+  align-items: end;
+}
+main.fia .fia-statement__text {
+  max-width: 28ch;
+  margin-top: var(--sp-6);
+  font-size: clamp(20px, 2vw, 28px);
   font-weight: 500;
-  letter-spacing: -0.03em;
-  line-height: 1.08;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
   color: var(--ink);
 }
-
 .fia-statement__text strong {
   font-weight: inherit;
   color: var(--accent-text);
 }
-
 .fia-statement__bio {
   max-width: 52ch;
-  margin-top: var(--sp-12);
-  font-size: 22px;
+  font-size: 18px;
   line-height: 1.55;
   color: var(--ink-soft);
 }
-
 /* steps and prices: four cards in a row, one number, one title, one price each */
 
 .fia-pricing__intro {
@@ -434,14 +406,17 @@ html[data-theme='dark'] .fia-ic--band {
 }
 
 .fia-diagram {
-  display: flex;
-  align-items: center;
+  margin-top: var(--sp-10);
   border: 1px solid var(--hairline);
   border-radius: 3px;
   background: var(--surface);
-  padding: var(--sp-6);
+  /* the kit's .panel lays the diagram out absolutely inside this height */
+  --p-h: 380px;
 }
-
+/* the spec sits in a script tag: never let it show as text if the diagram has not mounted */
+.fia-diagram .dg > script {
+  display: none;
+}
 .fia-step__n {
   font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 13px;
@@ -472,36 +447,66 @@ html[data-theme='dark'] .fia-ic--band {
   color: var(--ink);
 }
 
-/* questions */
-.fia-faq {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: var(--sp-16);
-  row-gap: var(--sp-10);
-  margin-top: var(--sp-14);
+/* questions: an accordion on <details>, as the site's FAQ (hairlines, chevron) */
+.fia-faq-split > :first-child {
+  grid-column: 1 / span 5;
+  padding-right: 0;
 }
-
+.fia-faq-split > :last-child {
+  grid-column: 6 / -1;
+}
+.fia-faq {
+  border-bottom: 1px solid var(--hairline);
+}
 .fia-faq__item {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-2_5);
-  padding-top: var(--sp-5);
   border-top: 1px solid var(--hairline);
 }
-
 .fia-faq__q {
-  font-size: clamp(22px, 2.3vw, 30px);
-  font-weight: 500;
-  color: var(--ink);
-}
-
-.fia-faq__a {
-  max-width: 48ch;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: var(--sp-5) var(--sp-1);
+  list-style: none;
+  cursor: pointer;
   font-size: 19px;
-  line-height: 1.55;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  transition: color 0.15s;
+}
+.fia-faq__q::-webkit-details-marker {
+  display: none;
+}
+.fia-faq__q > span {
+  flex: 1;
+}
+.fia-faq__q:hover {
+  color: var(--accent-text);
+}
+.fia-faq__q:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+.fia-faq__chevron {
+  flex: none;
+  color: var(--ink-mute);
+  transition: transform 0.2s;
+}
+.fia-faq__item[open] .fia-faq__chevron {
+  transform: rotate(180deg);
+}
+.fia-faq__a {
+  max-width: 56ch;
+  padding: 0 var(--sp-1) var(--sp-6) calc(28px + var(--sp-4) + var(--sp-1));
+  font-size: 17px;
+  line-height: 1.6;
   color: var(--ink-soft);
 }
-
+@media (prefers-reduced-motion: reduce) {
+  .fia-faq__chevron {
+    transition: none;
+  }
+}
 /* contact */
 
 .fia-contact__text {
@@ -520,7 +525,7 @@ html[data-theme='dark'] .fia-ic--band {
 /* ---- Motion preference ------------------------------------------------ */
 
 @media (prefers-reduced-motion: reduce) {
-  .fia-float__label::before {
+  .fia-referral__label::before {
     animation: none;
   }
 }
@@ -543,10 +548,15 @@ html[data-theme='dark'] .fia-ic--band {
     grid-column: 1;
     padding-right: 0;
   }
-  .fia-photo {
-    height: auto;
-    min-height: 0;
-    aspect-ratio: 4 / 3;
+  .fia-rack {
+    max-width: 520px;
+  }
+  .fia-tasks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fia-faq-split > :first-child,
+  .fia-faq-split > :last-child {
+    grid-column: 1;
   }
 }
 
@@ -557,16 +567,14 @@ html[data-theme='dark'] .fia-ic--band {
   .fia-hero {
     padding: var(--sp-8) 0 var(--sp-12);
   }
-  .fia-band,
   .fia-section {
     padding: var(--sp-16) 0;
   }
-  .fia-tasks,
-  .fia-faq {
+  .fia-tasks {
     grid-template-columns: 1fr;
   }
-  .fia-faq {
-    row-gap: var(--sp-6);
+  .fia-faq__a {
+    padding-left: var(--sp-1);
   }
   .fia-lead {
     font-size: 18px;
@@ -583,10 +591,6 @@ html[data-theme='dark'] .fia-ic--band {
   .fia-hero {
     padding: var(--sp-6) 0 var(--sp-8);
   }
-  .fia-photo {
-    aspect-ratio: 16 / 9;
-  }
-  .fia-band,
   .fia-section {
     padding: var(--sp-12) 0;
   }
@@ -614,13 +618,5 @@ html[data-theme='dark'] .fia-ic--band {
   /* the nav floats over the page: keep a focused or linked element clear of it */
   html:has(main.fia) {
     scroll-padding-top: calc(var(--fia-nav) + var(--sp-6));
-  }
-  .fia-diagram {
-    --p-h: 520px;
-    align-items: stretch;
-  }
-  .fia-diagram > .dg {
-    width: 100%;
-    min-height: 470px;
   }
 }

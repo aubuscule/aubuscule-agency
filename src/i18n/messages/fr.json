@@ -612,18 +612,20 @@
   },
   "forfaitIa": {
     "meta": {
-      "title": "Automatisation IA de l’admin pour PME de service",
-      "description": "J’automatise ce que votre équipe retape à la main : e-mails, fiches, devis. Pour les PME de service de 20 à 200 personnes en Belgique francophone. Appel offert, puis un forfait par automatisation."
+      "title": "Automatisation IA de l’admin pour PME",
+      "description": "J’automatise ce que votre équipe retape à la main : e-mails, fiches, devis. Pour les PME de 20 à 200 personnes en Belgique francophone. Appel offert, puis un forfait par automatisation."
     },
     "cta": "Réserver un appel de 20 minutes",
     "hero": {
       "kicker": "Forfait IA, par Boris Rorsvort",
-      "h1": "Automatisation IA de l’admin pour PME de service",
+      "h1": "Automatisation IA de l’admin pour PME",
       "lead": "Vos e-mails triés, vos fiches complétées, vos devis remplis : ce que votre équipe retape à la main, je le confie à une automatisation branchée sur vos outils. Un forfait fixe par automatisation, sans abonnement imposé.",
       "honest": "Si je ne vois pas de gain pendant l’appel, je vous le dis et on s’arrête là.",
-      "photoAlt": "Boris Rorsvort, en veste sombre, dans un bureau",
-      "floatLabel": "Déjà en place",
-      "floatText": "Deux de ces automatisations tournent déjà chaque jour, chez moi et chez AF Booking (Fabrice Alleman)."
+      "illustrationAlt": "Illustration : un panneau de brassage de studio, où un câble relie une entrée à plusieurs sorties, au-dessus d’un module de six interrupteurs dont deux sont allumés.",
+      "referral": {
+        "label": "Déjà en place",
+        "cite": "Fabrice Alleman, AF Booking"
+      }
     },
     "tasks": {
       "h2": "Quelques exemples de ce que j’automatise.",
@@ -663,8 +665,8 @@
       "bio": "Je suis musicien et je booke des concerts : des lieux, des contrats, des relances et beaucoup de mails. J’ai d’abord automatisé cet admin-là, avant de le proposer à des PME."
     },
     "steps": {
-      "h2": "Les étapes et les prix",
-      "intro": "Tous les prix sont hors TVA. Après chaque étape, c’est vous qui décidez de la suite.",
+      "h2": "Les étapes",
+      "intro": "Après chaque étape, c’est vous qui décidez de la suite. Le prix du forfait figure dans la proposition écrite.",
       "items": {
         "call": {
           "title": "Un appel de 20 minutes",
@@ -678,12 +680,10 @@
         },
         "build": {
           "title": "La construction",
-          "price": "À partir de 2 000 € HTVA",
           "text": "Un forfait fixe par automatisation : je la construis, je la branche sur vos outils et je montre à l’équipe comment s’en servir."
         },
         "care": {
           "title": "L’entretien",
-          "price": "À partir de 150 € HTVA par mois",
           "text": "En option, seulement si vous le choisissez : je surveille l’automatisation et je l’adapte quand un outil change."
         }
       }
@@ -693,7 +693,7 @@
       "items": {
         "who": {
           "q": "Pour qui ?",
-          "a": "Les PME de service de 20 à 200 personnes en Belgique francophone, l’événementiel d’abord. Si votre équipe a déjà automatisé ces tâches, ce n’est sûrement pas pour vous."
+          "a": "Les PME de 20 à 200 personnes en Belgique francophone, l’événementiel d’abord. Si votre équipe a déjà automatisé ces tâches, ce n’est sûrement pas pour vous."
         },
         "price": {
           "q": "Et si un outil change après le projet ?",
