@@ -1,14 +1,14 @@
 {
   "": {
-    "hash": "796a1f66babcc1855a9680a0911ae8fbfbf249af0a2d5b0480526d5b75dce901",
+    "hash": "1296f68ee770e06aa0dc94d5ac14405ebb4ff28aef4d7bd4717635f562187a66",
     "date": "2026-12-19"
   },
   "/agency": {
-    "hash": "39eb2e2a96f65269e3f4c86b2fdbbb11aba59e59946c3b22761110415737e954",
+    "hash": "de2b3fb9f1b7acb49c32a31721fd074a8cbff93fbb12b7124cdc868939604baf",
     "date": "2026-12-19"
   },
   "/products": {
-    "hash": "9754f786f457873468ab9b1254b113c3137bfee70aafcd1ab3820a804cdcf922",
+    "hash": "64b85a9e8b804dc3524cae65bdc78d140450843439df185463cb3f1970bde732",
     "date": "2026-12-19"
   },
   "/products/remplate": {
@@ -28,15 +28,15 @@
     "date": "2026-12-19"
   },
   "/dev": {
-    "hash": "ae9639561a1cdc9a17011401c7e78d9dccd14d2086067af9a864a479d8ec5e54",
+    "hash": "54870610d79de825403931161b40114c220c91c4ed59a099bd393d5110e92c83",
     "date": "2026-12-19"
   },
   "/epk": {
-    "hash": "8d2dc2c81e48e68d23e3dd961fbb14ca5ef08434cf2bcfb29063ead1cfcc3401",
+    "hash": "dd6ccbc75005550c900afd8e764a8bfe432445d5c7aa4e21651e12577e1ca09c",
     "date": "2026-12-19"
   },
   "/automation-ai": {
-    "hash": "2dfcd5c03113e46550451e722cd2c9bfba9741fc71b995b7d36b24d2557e8bfc",
+    "hash": "1a2227b5ae28b11f37ac658c5a04175f3496c2568a5d018a47ef66214aac2451",
     "date": "2026-12-19"
   }
 }
