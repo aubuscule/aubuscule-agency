@@ -73,10 +73,9 @@ function EpksVisual() {
   )
 }
 
-export function DesignWork({ showTransversale }: { showTransversale: boolean }) {
+export function DesignWork() {
   const t = useTranslations('design.work')
-  // Transversale stays out of the rendered page until its owners approve it (SHOW_TRANSVERSALE).
-  const keys: WorkKey[] = showTransversale ? ['branding', 'transversale', 'shale', 'justTwoLads', 'epks'] : ['branding', 'shale', 'justTwoLads', 'epks']
+  const keys: WorkKey[] = ['branding', 'transversale', 'shale', 'justTwoLads', 'epks']
 
   return (
     <section className="dev-section" id="realisations" aria-labelledby="design-work-heading">

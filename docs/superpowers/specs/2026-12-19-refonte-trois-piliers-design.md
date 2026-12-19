@@ -99,7 +99,7 @@ Les fiches réutilisent `dev.showcase.items` (num, type, résumé, tags). La fic
    - **Audio-vidéo avec les EPKs** : reprend les catégories audio et vidéo de `services` et l'offre EPK de `/epk`.
 3. **Réalisations** :
    - le branding Aubuscule (marque éclipse, tokens) ;
-   - le travail récent pour Transversale, derrière un interrupteur (section 8) ;
+   - le travail récent pour Transversale, ;
    - un EPK, celui de Shale (`https://epk.aubuscule.com/shale/`) ;
    - le lien vers `https://epk.aubuscule.com`.
 4. **Témoignages** : les témoignages existants de `/agency`, avec leurs photos dans `public/img/`.
@@ -190,9 +190,7 @@ L'ordre des règles compte : la règle exacte `/:locale/products` vient avant to
 
 ## 8. Transversale
 
-- Le bloc Transversale de `/design` est codé et visible en préproduction et en local.
-- En production, il est masqué par un interrupteur dans le code (une constante dans `src/lib/site.ts`, désactivée par défaut). Il n'apparaît ni dans la page, ni dans le JSON-LD, ni dans les images.
-- Pour l'activer, il faut deux accords : celui de Boris, puis celui de Nola et Laurence, qui valident le contenu une fois leur identité choisie.
+- Le bloc Transversale de `/design` est toujours affiché : Boris a l'accord de Nola et Laurence, et l’interrupteur a été retiré du code.
 
 ## 9. Risques
 
@@ -200,7 +198,7 @@ L'ordre des règles compte : la règle exacte `/:locale/products` vient avant to
 - **Liens d'achat cassés** : tous les liens Gumroad et Remplate sont contrôlés (statut 200) avant la mise en ligne.
 - **Textes oubliés dans une langue** : à chaque lot, une clé ajoutée ou modifiée en fr l'est aussi en en et nl. Le même jeu de clés dans les trois JSON est vérifié par un script ou par un `jq` comparatif.
 - **Contenus à ne pas perdre** : témoignages et photos, présentation d'Éric, fiches de réalisations, exemple Shale, preuve AF Booking (Fabrice Alleman) de `/automation-ai`, liens `epk.aubuscule.com` et `detour.aubuscule.com`.
-- **Transversale publié trop tôt** : couvert par l'interrupteur de la section 8.
+- **Transversale publié trop tôt** : accords de Nola et Laurence obtenus (section 8).
 - **Phase intermédiaire** : entre deux lots, le menu ne doit jamais pointer vers une page absente (voir le découpage).
 
 ## 10. Critères de réussite
@@ -213,7 +211,7 @@ L'ordre des règles compte : la règle exacte `/:locale/products` vient avant to
 6. `sitemap.xml` liste 8 chemins × 3 langues, avec hreflang, et `npm run sitemap:check` passe.
 7. `/blog/[slug]` renvoie `noindex`.
 8. Chaque page pilier a un titre, une description et une canonique propres dans les trois langues.
-9. Le bloc Transversale est absent du build de production tant que l'interrupteur est désactivé.
+9. Le bloc Transversale est affiché sur `/design`.
 10. `DESIGN.md` indique l'accent de `tokens.css`. `CLAUDE.md` décrit l'architecture réelle : routes `[locale]`, next-intl, dossiers de composants, `src/styles/`, Cloudflare.
 11. Un aperçu (préproduction ou `npm run preview`) a été montré à Boris et validé avant la mise en production.
 
@@ -231,7 +229,7 @@ Chaque lot fait l'objet de sa propre PR, avec captures d'écran dans la descript
    - Réécriture au « je », façon de travailler, réalisations avec liens, titre, description et JSON-LD.
    - `/products` reste en ligne jusqu'au lot 5, mais n'est plus relié par le menu.
 4. **`/design`.**
-   - Nouvelle page : trois offres, réalisations, témoignages, Transversale derrière l'interrupteur.
+   - Nouvelle page : trois offres, réalisations, témoignages, Transversale.
    - Le menu et le bloc d'accueil passent de `/agency` à `/design`.
 5. **Redirections et SEO.**
    - Redirections de la section 5, puis retrait des pages `/agency`, `/epk` et `/products` et de leurs composants devenus inutiles.

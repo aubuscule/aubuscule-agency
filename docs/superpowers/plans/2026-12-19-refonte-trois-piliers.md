@@ -32,7 +32,7 @@
   - l'accent vient de `src/styles/tokens.css` (`#3c296d` en clair, `#bb9af7` en sombre) ;
   - pas d'emoji ;
   - aucun dégradé, sauf la marque animée et le fond étoilé de l'accueil.
-- **Transversale :** visible seulement si `NEXT_PUBLIC_SHOW_TRANSVERSALE === '1'`. La valeur par défaut est désactivée, et la production n'active jamais cette variable sans l'OK de Boris, de Nola et de Laurence.
+- **Transversale :** toujours affichée sur `/design` (accord de Boris, Nola et Laurence).
 - **Liens externes à conserver :**
   - `https://aubuscule.gumroad.com/l/aubuscores`
   - `https://detour.aubuscule.com`
@@ -64,7 +64,7 @@
 | `test/i18n.test.mjs` | Parité des clés fr, en et nl, et règles de contenu | 1, puis complété à chaque lot |
 | `scripts/smoke-routes.mjs` | Fumée HTTP : statut, `location`, contenu attendu ou interdit | 1 |
 | `scripts/smoke-expectations.mjs` | Attentes par URL, complétées à chaque lot | 1 à 5 |
-| `src/lib/site.ts` | `BOOKING_URL`, `LINKEDIN_URL`, `INSTAGRAM_URL`, `SHOW_TRANSVERSALE` | 1, 4 |
+| `src/lib/site.ts` | `BOOKING_URL`, `LINKEDIN_URL`, `INSTAGRAM_URL`, `l’interrupteur Transversale` | 1, 4 |
 | `src/components/shared/ContactButton.tsx` | Le bouton Contact unique | 1 |
 | `src/components/shared/Nav.tsx`, `src/styles/nav.css` | Menu à trois piliers et Contact | 1, 4 |
 | `src/components/shared/Footer.tsx`, `src/styles/footer.css` | Pied de page | 1, 4 |
@@ -766,7 +766,7 @@ git commit -am "content(design): textes de la page Design en fr, en, nl"
 - Modify: `scripts/smoke-expectations.mjs`
 
 **Interfaces:**
-- Consumes : `ContactButton`, `@id` de l'Organization, les clés de la Task 4.1, `SHOW_TRANSVERSALE` (Task 4.3).
+- Consumes : `ContactButton`, `@id` de l'Organization, les clés de la Task 4.1, `l’interrupteur Transversale` (Task 4.3).
 - Produces : `export function DesignWork({ showTransversale }: { showTransversale: boolean }): JSX.Element`.
   - La carte branding affiche `<Mark idPrefix="dw" />` : pas de fichier image à fournir.
   - La carte Shale renvoie vers `https://epk.aubuscule.com/shale/` et la carte EPKs vers `https://epk.aubuscule.com`. Les deux s'ouvrent dans un nouvel onglet.
@@ -798,7 +798,7 @@ Captures `tmp/lot4-design-*.png` (ordinateur clair et sombre, 390 px). Vérifier
 git commit -am "feat(design): page Design, offres, réalisations, Éric"
 ```
 
-### Task 4.3 : interrupteur Transversale
+### Task 4.3 : interrupteur Transversale (retiré ensuite : Transversale s'affiche toujours)
 
 **Files:**
 - Modify: `src/lib/site.ts`
@@ -806,7 +806,7 @@ git commit -am "feat(design): page Design, offres, réalisations, Éric"
 - Modify: `scripts/smoke-expectations.mjs`
 
 **Interfaces:**
-- Produces : `export const SHOW_TRANSVERSALE = process.env.NEXT_PUBLIC_SHOW_TRANSVERSALE === '1'`.
+- Produces : `export const l’interrupteur Transversale = process.env.l’ancienne variable d’interrupteur === '1'`.
 
 - [ ] **Step 1 : attente de fumée par défaut**
 
@@ -814,7 +814,7 @@ git commit -am "feat(design): page Design, offres, réalisations, Éric"
 
 - [ ] **Step 2 : passer la constante à `DesignWork`**
 
-Passer `showTransversale={SHOW_TRANSVERSALE}`. La carte et toute mention de Transversale dans le JSON-LD sont absentes quand la valeur est `false`.
+Passer `showTransversale={l’interrupteur Transversale}`. La carte et toute mention de Transversale dans le JSON-LD sont absentes quand la valeur est `false`.
 
 - [ ] **Step 3 : build par défaut, start, smoke**
 
@@ -822,17 +822,17 @@ Attendu : PASS (Transversale absent).
 
 - [ ] **Step 4 : build avec la variable activée**
 
-Run : `NEXT_PUBLIC_SHOW_TRANSVERSALE=1 npm run build && npm start`, puis `curl -s localhost:3000/fr/design | grep -c Transversale`
+Run : `npm run build && npm start`, puis `curl -s localhost:3000/fr/design | grep -c Transversale`
 
 Attendu : `1` ou plus. Rebuilder ensuite sans la variable.
 
 - [ ] **Step 5 : commit**
 
 ```bash
-git commit -am "feat(design): Transversale derrière NEXT_PUBLIC_SHOW_TRANSVERSALE"
+git commit -am "feat(design): Transversale derrière l’ancienne variable d’interrupteur"
 ```
 
-Note pour Boris : l'aperçu par PR est construit sans la variable. Pour voir Transversale dans un aperçu, il faut ajouter `NEXT_PUBLIC_SHOW_TRANSVERSALE: '1'` à l'étape de build de `pr-preview.yml`. Ce changement demande un jeton avec le droit `workflow`, donc Boris le fait lui-même. Sinon, on le montre en local.
+Note pour Boris : l'aperçu par PR est construit sans la variable. Pour voir Transversale dans un aperçu, il faut ajouter `l’ancienne variable d’interrupteur: '1'` à l'étape de build de `pr-preview.yml`. Ce changement demande un jeton avec le droit `workflow`, donc Boris le fait lui-même. Sinon, on le montre en local.
 
 ### Task 4.4 : brancher `/design` partout et sitemap
 
