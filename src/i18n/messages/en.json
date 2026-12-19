@@ -3,7 +3,7 @@
   "meta": {
     "siteTitle": "Aubuscule",
     "homeTitle": "Aubuscule · Custom software, visual identity, AI automation",
-    "siteDescription": "Custom software, visual identity and AI automation: I build your apps, design your image and automate your team’s admin, from Brussels.",
+    "siteDescription": "Custom software, visual identity and AI automation: we build your apps, design your image and automate your team’s admin, from Brussels.",
     "agencyTitle": "Aubuscule, Digital Artisans for Artists",
     "agencyDescription": "Aubuscule supports artists, digital, audio, video and administrative. Musicians, visual artists, performers: two artisans at the service of your project.",
     "agencyOgDescription": "Digital, audio, video and administrative support for musicians, visual artists and performers.",
@@ -32,8 +32,8 @@
     "linkedin": "LinkedIn"
   },
   "home": {
-    "subtitle": "I build custom software, design visual identities and automate the admin your team keeps retyping by hand.",
-    "pillarsSectionLabel": "What I do",
+    "subtitle": "We design your visual identity, bring your software ideas to life and automate your tedious tasks.",
+    "pillarsSectionLabel": "What we do",
     "pillars": {
       "dev": {
         "label": "Development",

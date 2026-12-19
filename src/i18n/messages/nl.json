@@ -3,7 +3,7 @@
   "meta": {
     "siteTitle": "Aubuscule",
     "homeTitle": "Aubuscule · Software op maat, visuele identiteit, AI-automatisering",
-    "siteDescription": "Software op maat, visuele identiteit en AI-automatisering: ik bouw uw apps, ontwerp uw beeld en automatiseer de administratie van uw team, vanuit Brussel.",
+    "siteDescription": "Software op maat, visuele identiteit en AI-automatisering: wij bouwen uw apps, ontwerpen uw beeld en automatiseren de administratie van uw team, vanuit Brussel.",
     "agencyTitle": "Aubuscule, Digitale Ambachtslieden voor Artiesten",
     "agencyDescription": "Aubuscule begeleidt artiesten, digitaal, audio, video en administratief. Muzikanten, beeldende kunstenaars, performers: twee ambachtslieden ten dienste van uw project.",
     "agencyOgDescription": "Digitale, audio-, video- en administratieve begeleiding voor muzikanten, beeldende kunstenaars en artiesten.",
@@ -32,8 +32,8 @@
     "linkedin": "LinkedIn"
   },
   "home": {
-    "subtitle": "Ik bouw software op maat, ontwerp visuele identiteiten en automatiseer de administratie die uw team met de hand overtypt.",
-    "pillarsSectionLabel": "Wat ik doe",
+    "subtitle": "Wij ontwerpen uw visuele identiteit, geven uw softwareideeën vorm en automatiseren uw saaie taken.",
+    "pillarsSectionLabel": "Wat wij doen",
     "pillars": {
       "dev": {
         "label": "Ontwikkeling",

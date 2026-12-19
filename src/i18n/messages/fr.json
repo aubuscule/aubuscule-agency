@@ -3,7 +3,7 @@
   "meta": {
     "siteTitle": "Aubuscule",
     "homeTitle": "Aubuscule · Logiciel sur mesure, identité visuelle, automatisation IA",
-    "siteDescription": "Logiciel sur mesure, identité visuelle et automatisation IA : je développe vos applications, je dessine votre image et j’automatise l’admin de votre équipe, depuis Bruxelles.",
+    "siteDescription": "Logiciel sur mesure, identité visuelle et automatisation IA : on développe vos applications, on dessine votre image et on automatise l’admin de votre équipe, depuis Bruxelles.",
     "agencyTitle": "Aubuscule, Artisans numériques pour artistes",
     "agencyDescription": "Aubuscule accompagne les artistes, digital, audio, vidéo et administratif. Musiciens, plasticiens, performeurs : deux artisans au service de votre projet.",
     "agencyOgDescription": "Accompagnement digital, audio, vidéo et administratif pour musiciens, plasticiens et artistes.",
@@ -32,13 +32,13 @@
     "linkedin": "LinkedIn"
   },
   "home": {
-    "subtitle": "Je développe des logiciels sur mesure, je dessine des identités visuelles et j’automatise l’admin que votre équipe retape à la main.",
-    "pillarsSectionLabel": "Ce que je fais",
+    "subtitle": "On conçoit et dessine votre identité graphique, on donne vie à vos idées de logiciel et on automatise vos tâches ingrates.",
+    "pillarsSectionLabel": "Ce qu’on fait",
     "pillars": {
       "dev": {
         "label": "Développement",
         "title": "Logiciels et apps sur mesure",
-        "desc": "Applications Windows, macOS, Linux et web, passerelles entre vos outils. Je vous remets le code et les clés."
+        "desc": "Applications Windows, macOS, Linux et web, passerelles entre vos outils. On vous remet le code et les clés."
       },
       "design": {
         "label": "Design",
