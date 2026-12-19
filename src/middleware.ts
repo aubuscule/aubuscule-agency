@@ -4,14 +4,12 @@ import { routing } from './i18n/routing'
 export default createMiddleware(routing)
 
 export const config = {
-  // Match only internationalized pathnames
+  // Match only unlocalized pathnames that need locale detection/redirect.
+  // Localized routes (/fr, /en, /nl and subpaths) are prerendered with
+  // setRequestLocale(locale) and served straight from static assets — skipping
+  // next-intl middleware on them avoids per-request CPU overhead and removes
+  // Set-Cookie: NEXT_LOCALE (which also prevents shared/edge HTTP caching).
   matcher: [
-    // Match all pathnames except for:
-    // - API routes (/api)
-    // - Static files under public/ or build outputs (_next)
-    // - Specific static assets like icon.svg, robots.txt, sitemap.xml
-    '/((?!api|_next|icon\\.svg|robots\\.txt|sitemap\\.xml|.*\\..*).*)',
-    // Match folders
-    '/(fr|en|nl)/:path*',
+    '/((?!api|_next|fr(?:/|$)|en(?:/|$)|nl(?:/|$)|icon\\.svg|robots\\.txt|sitemap\\.xml|.*\\..*).*)',
   ],
 }

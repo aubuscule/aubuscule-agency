@@ -1,22 +1,8 @@
 import type { NextConfig } from 'next'
 import createNextIntlPlugin from 'next-intl/plugin'
+import { securityHeaders } from './src/lib/security-headers.mjs'
 
 const withNextIntl = createNextIntlPlugin()
-
-const securityHeaders = [
-  { key: 'X-Frame-Options', value: 'DENY' },
-  { key: 'X-Content-Type-Options', value: 'nosniff' },
-  { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-  {
-    key: 'Content-Security-Policy',
-    value:
-      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; form-action 'self' mailto:; frame-ancestors 'none'",
-  },
-  {
-    key: 'Strict-Transport-Security',
-    value: 'max-age=63072000; includeSubDomains; preload',
-  },
-]
 
 // Single-domain, path-based routing (aubuscule.com/agency, /products, …) — pure Next
 // routing, no host inspection. Old subdomains 301 to these paths via Cloudflare
@@ -30,7 +16,7 @@ const nextConfig: NextConfig = {
   // (tracked in TODO.md, Epic 1) — it requires paid zone config, not code.
   images: { unoptimized: true },
   async headers() {
-    return [{ source: '/:path*', headers: securityHeaders }]
+    return [{ source: '/:path*', headers: [...securityHeaders] }]
   },
   async redirects() {
     return [

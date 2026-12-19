@@ -8,6 +8,7 @@ import { SITE_URL } from '@/lib/site'
 import { NextIntlClientProvider, hasLocale } from 'next-intl'
 import { notFound } from 'next/navigation'
 import { routing } from '@/i18n/routing'
+import { pickMessages } from '@/i18n/pick'
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
 
 const spaceGrotesk = Space_Grotesk({
@@ -60,6 +61,7 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound()
   setRequestLocale(locale)
   const messages = await getMessages()
+  const chromeMessages = pickMessages(messages, ['nav', 'footer'])
   const t = await getTranslations({ locale })
 
   return (
@@ -78,7 +80,7 @@ export default async function LocaleLayout({
         />
       </head>
       <body>
-        <NextIntlClientProvider messages={messages}>
+        <NextIntlClientProvider locale={locale} messages={chromeMessages}>
           <a href="#main-content" className="skip-link">
             {t('skipLink')}
           </a>

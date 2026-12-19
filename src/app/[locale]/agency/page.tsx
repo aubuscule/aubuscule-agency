@@ -1,4 +1,6 @@
-import { setRequestLocale } from 'next-intl/server'
+import { NextIntlClientProvider } from 'next-intl'
+import { getMessages, setRequestLocale } from 'next-intl/server'
+import { pickMessages } from '@/i18n/pick'
 import '@/components/agency/agency.css'
 import { Hero } from '@/components/agency/Hero'
 import { Services } from '@/components/agency/Services'
@@ -7,7 +9,9 @@ import { Testimonials } from '@/components/agency/Testimonials'
 import { Contact } from '@/components/agency/Contact'
 
 export default async function AgencyHome({ params }: { params: Promise<{ locale: string }> }) {
-  setRequestLocale((await params).locale)
+  const { locale } = await params
+  setRequestLocale(locale)
+  const messages = await getMessages()
   return (
     <main id="main-content">
       <div className="wrap">
@@ -15,7 +19,9 @@ export default async function AgencyHome({ params }: { params: Promise<{ locale:
         <Services />
         <Team />
         <Testimonials />
-        <Contact />
+        <NextIntlClientProvider locale={locale} messages={pickMessages(messages, ['form'])}>
+          <Contact />
+        </NextIntlClientProvider>
       </div>
     </main>
   )

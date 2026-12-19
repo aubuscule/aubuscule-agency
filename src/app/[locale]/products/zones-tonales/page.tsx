@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { NextIntlClientProvider } from "next-intl";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
+import { pickMessages } from "@/i18n/pick";
 import { ZonesTonalesPage } from "@/components/products/ZonesTonalesPage";
 
 export async function generateMetadata({
@@ -40,11 +42,15 @@ export async function generateMetadata({
 }
 
 export default async function ZonesTonalesRoute({ params }: { params: Promise<{ locale: string }> }) {
-  setRequestLocale((await params).locale)
+  const { locale } = await params
+  setRequestLocale(locale)
+  const messages = await getMessages()
   return (
     <main id="main-content">
       <div className="wrap">
-        <ZonesTonalesPage />
+        <NextIntlClientProvider locale={locale} messages={pickMessages(messages, ['zonesTonales'])}>
+          <ZonesTonalesPage />
+        </NextIntlClientProvider>
       </div>
     </main>
   );
