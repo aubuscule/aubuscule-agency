@@ -40,6 +40,12 @@ export async function generateMetadata({
   }
 }
 
+const SERVICE_NAME: Record<string, string> = {
+  fr: 'Développement sur mesure',
+  en: 'Custom development',
+  nl: 'Ontwikkeling op maat',
+}
+
 export default async function DevLayout({
   children,
   params,
@@ -48,15 +54,14 @@ export default async function DevLayout({
   params: Promise<{ locale: string }>
 }) {
   const { locale } = await params
+  const t = await getTranslations({ locale, namespace: 'dev.meta' })
 
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    name: 'Aubuscule — Ingénierie logicielle & Automatisation',
-    description:
-      locale === 'fr'
-        ? 'Conception logicielle sur mesure, intégration de systèmes et automatisation de processus métier.'
-        : 'Custom software engineering, system integration, and workflow automation.',
+    '@id': `${SITE_URL}/${locale}/dev#service`,
+    name: SERVICE_NAME[locale] ?? SERVICE_NAME.fr,
+    description: t('description'),
     url: `${SITE_URL}/${locale}/dev`,
     image: `${SITE_URL}/img/og-image.png`,
     priceRange: '€€',
@@ -65,13 +70,13 @@ export default async function DevLayout({
       addressLocality: 'Bruxelles',
       addressCountry: 'BE',
     },
+    provider: { '@id': `${SITE_URL}/#organization` },
     knowsAbout: [
       'Custom Software Development',
       'Workflow Automation',
       'Systems Integration',
       'Desktop Applications (Windows, macOS, Linux)',
       'Web Platforms & APIs',
-      'High-Performance Cloud Hosting',
     ],
   }
 

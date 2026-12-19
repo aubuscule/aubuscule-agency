@@ -1,5 +1,5 @@
 import { useTranslations } from 'next-intl'
-import { BOOKING_URL } from '@/lib/site'
+import { ContactButton } from '@/components/shared/ContactButton'
 import { Mark } from '@/components/shared/Mark'
 
 export function DevHero() {
@@ -23,9 +23,7 @@ export function DevHero() {
           <a href="#realisations" className="btn-primary">
             {t('hero.ctaShowcase')}
           </a>
-          <a href={BOOKING_URL} className="btn-secondary" target="_blank" rel="noopener noreferrer">
-            {t('hero.ctaCall')}
-          </a>
+          <ContactButton variant="secondary" />
         </div>
       </div>
       <div className="dev-hero-visual" aria-hidden="true">
