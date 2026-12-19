@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
-import { SITE_URL } from '@/lib/site'
+import { INSTAGRAM_URL, LINKEDIN_URL, SITE_URL } from '@/lib/site'
 import '@/components/hub/hub.css'
 import { HubHome } from '@/components/hub/HubHome'
 
@@ -46,20 +46,41 @@ export default async function HubPage({ params }: { params: Promise<{ locale: st
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: 'meta' })
 
-  const websiteJsonLd = {
+  // One @graph: the Organization is referenced by @id from the /dev and /design pillars.
+  const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: 'Aubuscule',
-    url: `${SITE_URL}/${locale}`,
-    description: t('siteDescription'),
-    inLanguage: locale === 'fr' ? 'fr-BE' : locale === 'nl' ? 'nl-BE' : 'en-US',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${SITE_URL}/#website`,
+        name: 'Aubuscule',
+        url: `${SITE_URL}/${locale}`,
+        description: t('siteDescription'),
+        inLanguage: locale === 'fr' ? 'fr-BE' : locale === 'nl' ? 'nl-BE' : 'en-US',
+        publisher: { '@id': `${SITE_URL}/#organization` },
+      },
+      {
+        '@type': 'Organization',
+        '@id': `${SITE_URL}/#organization`,
+        name: 'Aubuscule',
+        url: SITE_URL,
+        logo: `${SITE_URL}/icon.svg`,
+        founder: { '@type': 'Person', name: 'Boris Rorsvort' },
+        sameAs: [INSTAGRAM_URL, LINKEDIN_URL],
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Bruxelles',
+          addressCountry: 'BE',
+        },
+      },
+    ],
   }
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <HubHome />
     </>

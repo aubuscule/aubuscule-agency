@@ -55,3 +55,24 @@ export const expectations = [
   // Lot 1 : brouillons de blog hors index
   ...['fr', 'en', 'nl'].map((l) => ok(`/${l}/blog/nimporte-quoi`, { label: 'noindex', match: /<meta name="robots" content="noindex/ })),
 ]
+
+// Lot 2 : accueil à trois blocs et JSON-LD de marque
+expectations.push(
+  ...['fr', 'en', 'nl'].map((l) =>
+    ok(`/${l}`, {
+      label: 'accueil',
+      contains: [`href="/${l}/dev"`, `href="/${l}/agency"`, `href="/${l}/automation-ai"`, 'Automation', '"@type":"Organization"', '"@id":"https://www.aubuscule.com/#organization"', '"founder"', 'linkedin.com/in/borisrorsvort', 'icon.svg'],
+      notMatch: [/class="hub-card-title">(Logiciels|Software)</, /Services aux artistes|Services for artists|Diensten voor artiesten/, /<title>[^<]*[Ss]tudio/],
+      count: [{ pattern: /class="hub-card"/g, n: 3 }],
+    }),
+  ),
+  ok('/nl', { label: 'accueil nl', contains: ['Ontwikkeling', 'Software en apps op maat'] }),
+  ok('/icon.svg', { label: 'logo JSON-LD' }),
+)
+
+// Devise du pied de page (version A, validée par Boris)
+expectations.push(
+  ok('/fr', { label: 'devise', match: /class="footer-tagline">On ne livre pas des projets\. [^<]*on automatise le reste, on transmet les clés\.</ }),
+  ok('/en', { label: 'devise', match: /class="footer-tagline">We don’t deliver projects\. [^<]*automate the rest and hand over the keys\.</ }),
+  ok('/nl', { label: 'devise', match: /class="footer-tagline">We leveren geen projecten op\. [^<]*automatiseren de rest en geven de sleutels door\.</ }),
+)

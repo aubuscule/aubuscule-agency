@@ -2,8 +2,8 @@
   "skipLink": "Aller au contenu principal",
   "meta": {
     "siteTitle": "Aubuscule",
-    "homeTitle": "Aubuscule, Sites web, Apps sur mesure & Studio Audio/Vidéo",
-    "siteDescription": "Sites web, apps sur mesure, automatisation et studio audio/vidéo, pour les entreprises, créateurs, artistes et tous ceux qui préfèrent se concentrer sur leur vrai travail.",
+    "homeTitle": "Aubuscule · Logiciel sur mesure, identité visuelle, automatisation IA",
+    "siteDescription": "Logiciel sur mesure, identité visuelle et automatisation IA : on développe vos applications, on dessine votre image et on automatise l’admin de votre équipe, depuis Bruxelles.",
     "agencyTitle": "Aubuscule, Artisans numériques pour artistes",
     "agencyDescription": "Aubuscule accompagne les artistes, digital, audio, vidéo et administratif. Musiciens, plasticiens, performeurs : deux artisans au service de votre projet.",
     "agencyOgDescription": "Accompagnement digital, audio, vidéo et administratif pour musiciens, plasticiens et artistes.",
@@ -25,30 +25,30 @@
     "automation": "Automation"
   },
   "footer": {
-    "tagline": "On ne livre pas des projets. On éclaire un besoin, on construit une solution, on transmet les clés.",
+    "tagline": "On ne livre pas des projets. On éclaire un besoin, on construit une solution, on automatise le reste, on transmet les clés.",
     "ariaLabel": "Navigation secondaire",
     "colNavigate": "Naviguer",
     "colContact": "Contact",
     "linkedin": "LinkedIn"
   },
   "home": {
-    "subtitle": "On crée des sites web, des apps sur mesure et des automatisations, et on tient un studio audio/vidéo complet, pour les entreprises, créateurs, artistes, ou quiconque préfère se concentrer sur son vrai travail.",
-    "cardsSectionLabel": "Sections",
-    "cards": {
-      "agency": {
-        "label": "Agence",
-        "title": "Services aux artistes",
-        "desc": "Site, EPK, photo, enregistrement, mix, clip, captation live, distribution, automatisation, quatre domaines, une équipe."
-      },
-      "products": {
-        "label": "Produits",
-        "title": "Logiciels",
-        "desc": "Des logiciels sur mesure qui vous rendent la vie plus facile."
-      },
+    "subtitle": "On conçoit et dessine votre identité graphique, on donne vie à vos idées de logiciel et on automatise vos tâches ingrates.",
+    "pillarsSectionLabel": "Ce qu’on fait",
+    "pillars": {
       "dev": {
-        "label": "Ingénierie",
-        "title": "Sur-mesure & Automatisation",
-        "desc": "Logiciels spécialisés, intégration de systèmes et automatisation de processus sans dette superflue."
+        "label": "Développement",
+        "title": "Logiciels et apps sur mesure",
+        "desc": "Applications Windows, macOS, Linux et web, passerelles entre vos outils. On vous remet le code et les clés."
+      },
+      "design": {
+        "label": "Design",
+        "title": "Identité, logo, site, audio-vidéo",
+        "desc": "Un logo, un site d’une page, un EPK ou un clip : tout ce que les gens voient de votre projet."
+      },
+      "automation": {
+        "label": "Automation",
+        "title": "Automatisez ce qui vous prend du temps",
+        "desc": "E-mails triés, fiches complétées, devis remplis. Un prix fixe par automatisation, sans abonnement imposé."
       }
     }
   },
