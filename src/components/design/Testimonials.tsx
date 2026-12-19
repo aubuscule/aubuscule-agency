@@ -50,10 +50,10 @@ export function Testimonials() {
   const t = useTranslations('testimonials')
 
   return (
-    <section className="section" id="temoignages" aria-labelledby="testimonials-heading">
-      <div className="section-header section-header-sm">
+    <section className="dev-section" id="temoignages" aria-labelledby="testimonials-heading">
+      <div className="dev-section-header">
         <p className="eyebrow">{t('eyebrow')}</p>
-        <h2 className="section-h2" id="testimonials-heading">{t('h2')}</h2>
+        <h2 className="dev-section-h2" id="testimonials-heading">{t('h2')}</h2>
       </div>
       <ul className="testimonials-grid" role="list">
         {testimonials.map(item => (
