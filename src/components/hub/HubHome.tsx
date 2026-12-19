@@ -6,26 +6,12 @@ import { useTranslations } from 'next-intl'
 import { Mark } from '@/components/shared/Mark'
 import { Starfield } from './Starfield'
 
-interface HubCard {
-  key: string
-  href: string
-  external?: boolean
-}
-
-const cards: HubCard[] = [
-  {
-    key: 'agency',
-    href: '/agency',
-  },
-  {
-    key: 'products',
-    href: '/products',
-  },
-  {
-    key: 'dev',
-    href: '/dev',
-  },
-]
+// Each block leads to its pillar page. Design points to /agency until /design ships (lot 4).
+const pillars = [
+  { key: 'dev', href: '/dev' },
+  { key: 'design', href: '/agency' },
+  { key: 'automation', href: '/automation-ai' },
+] as const
 
 export function HubHome() {
   const t = useTranslations('home')
@@ -58,17 +44,12 @@ export function HubHome() {
         <h1 className="hub-h1" id="hub-heading">Aubuscule</h1>
         <p className="hub-sub">{t('subtitle')}</p>
 
-        <section className="hub-cards" aria-label={t('cardsSectionLabel')}>
-          {cards.map((card) => (
-            <Link
-              key={card.href}
-              href={card.href}
-              className="hub-card"
-              {...(card.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-            >
-              <span className="label hub-card-label">{t(`cards.${card.key}.label`)}</span>
-              <span className="hub-card-title">{t(`cards.${card.key}.title`)}</span>
-              <span className="hub-card-desc">{t(`cards.${card.key}.desc`)}</span>
+        <section className="hub-cards" aria-label={t('pillarsSectionLabel')}>
+          {pillars.map((pillar) => (
+            <Link key={pillar.key} href={pillar.href} className="hub-card">
+              <span className="label hub-card-label">{t(`pillars.${pillar.key}.label`)}</span>
+              <span className="hub-card-title">{t(`pillars.${pillar.key}.title`)}</span>
+              <span className="hub-card-desc">{t(`pillars.${pillar.key}.desc`)}</span>
             </Link>
           ))}
         </section>

@@ -55,3 +55,17 @@ export const expectations = [
   // Lot 1 : brouillons de blog hors index
   ...['fr', 'en', 'nl'].map((l) => ok(`/${l}/blog/nimporte-quoi`, { label: 'noindex', match: /<meta name="robots" content="noindex/ })),
 ]
+
+// Lot 2 : accueil à trois blocs et JSON-LD de marque
+expectations.push(
+  ...['fr', 'en', 'nl'].map((l) =>
+    ok(`/${l}`, {
+      label: 'accueil',
+      contains: [`href="/${l}/dev"`, `href="/${l}/agency"`, `href="/${l}/automation-ai"`, 'Automation', '"@type":"Organization"', '"@id":"https://www.aubuscule.com/#organization"', '"founder"', 'linkedin.com/in/borisrorsvort', 'icon.svg'],
+      notMatch: [/class="hub-card-title">(Logiciels|Software)</, /Services aux artistes|Services for artists|Diensten voor artiesten/, /<title>[^<]*[Ss]tudio/],
+      count: [{ pattern: /class="hub-card"/g, n: 3 }],
+    }),
+  ),
+  ok('/nl', { label: 'accueil nl', contains: ['Ontwikkeling', 'Software en apps op maat'] }),
+  ok('/icon.svg', { label: 'logo JSON-LD' }),
+)
