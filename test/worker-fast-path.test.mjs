@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import worker, { isDirectHtmlRequest } from '../worker.mjs'
+import worker, { isDirectHtmlRequest, legacyRedirectTarget } from '../worker.mjs'
 import { securityHeaders } from '../src/lib/security-headers.mjs'
 
 test('isDirectHtmlRequest: matches localized HTML GET/HEAD routes only', () => {
@@ -70,4 +70,22 @@ test('worker.fetch: returns empty body for HEAD on prerendered HTML', async () =
   const res = await worker.fetch(new Request('https://www.aubuscule.com/en', { method: 'HEAD' }), env, {})
   assert.equal(res.status, 200)
   assert.equal(await res.text(), '')
+})
+
+test('legacyRedirectTarget: retired indexed pages go to their pillar, product pages are left alone', () => {
+  assert.equal(legacyRedirectTarget('/fr/agency'), '/fr/design')
+  assert.equal(legacyRedirectTarget('/en/agency/x'), '/en/design')
+  assert.equal(legacyRedirectTarget('/nl/epk'), '/nl/design')
+  assert.equal(legacyRedirectTarget('/fr/products'), '/fr/dev')
+  assert.equal(legacyRedirectTarget('/en/products'), '/en/dev')
+  for (const p of ['/fr/products/remplate', '/en/products/zones-tonales', '/nl/products/remplate/faq', '/fr/products/inconnu', '/fr/dev', '/fr/agencyx', '/agency', '/de/agency']) {
+    assert.equal(legacyRedirectTarget(p), null, p)
+  }
+})
+
+test('worker.fetch: redirects retired pages without touching ASSETS or OpenNext', async () => {
+  const env = { ASSETS: { async fetch() { throw new Error('ASSETS must not be called') } } }
+  const res = await worker.fetch(new Request('https://www.aubuscule.com/nl/epk'), env, {})
+  assert.equal(res.status, 308)
+  assert.equal(res.headers.get('location'), '/nl/design')
 })
