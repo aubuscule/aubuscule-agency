@@ -188,6 +188,7 @@ No Level 2 (modals, dropdowns) defined yet. Separation is handled by hairline bo
 - Buttons at `border-radius: 2px` (not rounded pill)
 - `border-radius: 3px` on cards only
 - Use `--accent` (`#3c296d` light, `#bb9af7` dark) for primary actions and the mark ink
+- Write copy in the first person plural ("on" / "we" / "wij"); only `/automation-ai` keeps the singular ("je" / "I" / "ik")
 
 **Don't:**
 - No gradient backgrounds, gradient text, or glow effects. Two exceptions, on the home page only: the animated gradient ink of the eclipse mark and the starfield background

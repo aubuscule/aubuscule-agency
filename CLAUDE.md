@@ -22,13 +22,13 @@ Route inputs, components, and i18n namespaces are derived automatically from cod
 
 Next.js 16 app (App Router, TypeScript), next-intl 4. Source in `src/`. Deployed as SSR on Cloudflare Workers via `@opennextjs/cloudflare` (`wrangler.jsonc`, `npm run preview` / `npm run deploy`). Each pull request gets its own preview worker (`.github/workflows/pr-preview.yml` → `https://pr-<n>-aubuscule.workers.dev`).
 
-The site is being reorganised around three pillars (Développement `/dev`, Design `/design`, Automation `/automation-ai`): see `docs/superpowers/specs/2026-12-19-refonte-trois-piliers-design.md` and the batch plan in `docs/superpowers/plans/2026-12-19-refonte-trois-piliers.md`.
+The site is organised around three pillars (Développement `/dev`, Design `/design`, Automation `/automation-ai`): see `docs/superpowers/specs/2026-12-19-refonte-trois-piliers-design.md` and the batch plan in `docs/superpowers/plans/2026-12-19-refonte-trois-piliers.md`.
 
 - **Routing:** every page lives under `src/app/[locale]/` with locales `fr` (default), `en`, `nl` and `localePrefix: 'always'` (`src/i18n/config.ts`, `routing.ts`, `src/middleware.ts`). `/` redirects to `/fr`. Redirects for legacy paths are in `next.config.ts`.
-- **Pages:** home hub (`[locale]/page.tsx`), `dev`, `automation-ai` (Forfait IA, do not change its copy or prices without Boris), `products/remplate` (+ `templates`, `faq`), `products/zones-tonales`, and, until the redesign removes them, `agency`, `epk`, `products`. `blog` and `blog/[slug]` are noindex drafts.
+- **Pages:** home hub (`[locale]/page.tsx`), `dev`, `automation-ai` (Forfait IA, do not change its copy or prices without Boris), `products/remplate` (+ `templates`, `faq`), `products/zones-tonales`, `design`. `/agency`, `/epk` and `/products` are gone: they redirect permanently (308) to `/design` and `/dev` via `next.config.ts` redirects, with a fast path in `worker.mjs` for the localized ones. `/products/[slug]` is a 404 shell. `blog` and `blog/[slug]` are noindex drafts.
 - **Layouts:** `src/app/layout.tsx` (pass-through) and `src/app/[locale]/layout.tsx` (fonts via `next/font/google`, `<html lang>`, theme bootstrap script, `NextIntlClientProvider`, Nav, Footer, skip link). Route layouts carry `generateMetadata` (title, description, canonical, hreflang alternates) and JSON-LD.
 - **Copy:** all user-facing text is in `src/i18n/messages/{fr,en,nl}.json`, one namespace per page or component. Every key exists in all three files.
-- **Components:** `src/components/shared/` (Nav, Footer, ContactButton, Logo, Mark, Select, ThemeProvider, ThemeToggle) and one folder per section (`hub`, `dev`, `agency`, `epk`, `forfait-ia`, `products`), each with its own CSS file imported by its page.
+- **Components:** `src/components/shared/` (Nav, Footer, ContactButton, Logo, Mark, Select, ThemeProvider, ThemeToggle) and one folder per section (`hub`, `dev`, `design`, `forfait-ia`, `products`), each with its own CSS file imported by its page.
 - **Contact:** `ContactButton` is the single call to action ("Parler de votre projet"), linking to `BOOKING_URL` (cal.com). Site-wide constants (`SITE_URL`, `BOOKING_URL`, `INSTAGRAM_URL`, `LINKEDIN_URL`) are in `src/lib/site.ts`.
 - **Styles:** `src/app/globals.css` imports `src/styles/` (`tokens.css`, `reset.css`, `shared.css`, `nav.css`, `footer.css`, `responsive.css`). Global CSS only, no CSS Modules. Light and dark themes via `[data-theme]`.
 - **Navigation:** `Nav.tsx` (`'use client'`) exports `navLinks` and `isNavActive`; product pages count as the Développement pillar. Below 480 px the links move to a fixed bottom tab bar.
@@ -45,7 +45,7 @@ See `DESIGN.md` for the full token reference. Hard rules:
 - `border-radius: 2px` on buttons, `3px` on cards — never pill-shaped
 - `box-shadow: 0 1px 3px rgba(0,0,0,.07)` max — no heavier shadows
 - No gradients (except the home page mark and starfield), no emoji in UI, no coloured accents other than `--accent`
-- Copy is written in the first person singular ("je" / "I" / "ik") and kept in fr, en and nl
+- Copy is written in the first person plural ("on" / "we" / "wij"), kept in fr, en and nl. The one exception is `/automation-ai` (Forfait IA), which stays in the first person singular ("je" / "I" / "ik")
 
 ## Screenshots
 

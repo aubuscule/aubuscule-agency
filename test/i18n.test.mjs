@@ -68,8 +68,12 @@ test('i18n: /design', () => {
     assert.doesNotMatch(JSON.stringify(d), /The Two Lads/, l)
     assert.deepEqual(Object.keys(d.sheet.routes), ['trait', 'gaffer', 'placeLibre', 'strates'], l)
     assert.equal(d.collaborator.name, 'Éric', l)
-    // L'offre une page reprend le prix de /epk sans le changer.
-    assert.equal(d.offers.site.price, load(l).epk.offer.price, l)
+    // L'offre une page garde le prix de l'ancienne page /epk.
+    assert.equal(d.offers.site.price, '600 €', l)
+    // Les anciens namespaces d'/agency, /epk et /products sont retirés.
+    for (const k of ['hero', 'services', 'team', 'contact', 'form', 'epk', 'products']) assert.equal(load(l)[k], undefined, `${l}.${k}`)
+    assert.equal(load(l).nav.agency, undefined, l)
+    assert.equal(load(l).meta.agencyTitle, undefined, l)
     // Voix : « on » / « we » / « wij », comme l'accueil et /dev (décision de Boris).
     assert.doesNotMatch(JSON.stringify(d), { fr: /\b([Jj]e|[Mm]oi)\b|\b[Jj]’|-moi\b/, en: /\b(I|me|my|My)\b|\bI’/, nl: /\b([Ii]k|mij|me|mijn|Mijn)\b/ }[l], l)
   }
