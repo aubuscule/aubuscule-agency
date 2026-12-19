@@ -1,3 +1,4 @@
+import { setRequestLocale } from 'next-intl/server'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 
@@ -22,7 +23,8 @@ export async function generateMetadata({
 }
 
 export default async function ProductDetail({ params }: { params: Promise<{ locale: string; slug: string }> }) {
-  const { slug } = await params
+  const { locale, slug } = await params
+  setRequestLocale(locale)
 
   if (slug === 'remplate') {
     notFound()

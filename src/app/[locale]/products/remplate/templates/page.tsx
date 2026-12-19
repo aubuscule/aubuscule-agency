@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
-import { getTranslations } from 'next-intl/server'
+import { NextIntlClientProvider } from 'next-intl'
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
+import { pickMessages } from '@/i18n/pick'
 import { RemplateTemplates } from '@/components/products/RemplateTemplates'
 
 export async function generateMetadata({
@@ -43,6 +45,13 @@ export async function generateMetadata({
   }
 }
 
-export default async function TemplatesRoute() {
-  return <RemplateTemplates />
+export default async function TemplatesRoute({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params
+  setRequestLocale(locale)
+  const messages = await getMessages()
+  return (
+    <NextIntlClientProvider locale={locale} messages={pickMessages(messages, ['remplate.templates'])}>
+      <RemplateTemplates />
+    </NextIntlClientProvider>
+  )
 }

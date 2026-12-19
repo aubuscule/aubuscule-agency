@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
-import { getTranslations } from 'next-intl/server'
+import { NextIntlClientProvider } from 'next-intl'
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
+import { pickMessages } from '@/i18n/pick'
 import { INSTAGRAM_URL, LINKEDIN_URL, SITE_URL } from '@/lib/site'
 import '@/components/hub/hub.css'
 import { HubHome } from '@/components/hub/HubHome'
@@ -44,7 +46,11 @@ export async function generateMetadata({
 
 export default async function HubPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
-  const t = await getTranslations({ locale, namespace: 'meta' })
+  setRequestLocale(locale)
+  const [messages, t] = await Promise.all([
+    getMessages(),
+    getTranslations({ locale, namespace: 'meta' }),
+  ])
 
   // One @graph: the Organization is referenced by @id from the /dev and /design pillars.
   const jsonLd = {
@@ -82,7 +88,9 @@ export default async function HubPage({ params }: { params: Promise<{ locale: st
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <HubHome />
+      <NextIntlClientProvider locale={locale} messages={pickMessages(messages, ['home', 'nav'])}>
+        <HubHome />
+      </NextIntlClientProvider>
     </>
   )
 }

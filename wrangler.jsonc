@@ -1,9 +1,14 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "aubuscule",
-  "main": ".open-next/worker.js",
+  "main": "worker.mjs",
   "compatibility_date": "2025-09-01",
   "compatibility_flags": ["nodejs_compat"],
+  // Ships the prerendered pages into the static assets cache on every deploy
+  // (see scripts/populate-static-cache.mjs and open-next.config.ts).
+  "build": {
+    "command": "node scripts/populate-static-cache.mjs"
+  },
   "assets": {
     "binding": "ASSETS",
     "directory": ".open-next/assets"
