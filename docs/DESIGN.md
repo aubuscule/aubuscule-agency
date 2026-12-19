@@ -14,7 +14,7 @@ Refonte du 18/12/2026 (skills `antialgorithm` puis `design-taste-frontend`). La 
 
 1. **Le portrait et les cartes (la direction sûre, dite comme telle).** Une photo de Boris dans un en-tête partagé en deux, avec une petite carte posée dessus. Les six tâches en six cartes, puis les étapes, la FAQ et le formulaire. Elle est propre et lisible, mais la structure est celle de toutes les pages de service. Écartée comme direction principale ; on garde son en-tête, distribué par le kit.
 2. **La feuille de route d'événement.** La page composée comme un conducteur de production d'événement : colonnes en mono, heures, qui fait quoi, les tâches qui disparaissent barrées. Le cadre vient bien du métier du client, mais il oblige à inventer des heures et des lignes, et un gérant lit une feuille de route pour travailler, pas pour choisir un prestataire. Écartée : trop de détails inventés, trop de lecture.
-3. **Les exemples en grand, sur une bande pleine à l'accent de la marque (retenue).** La page tient sur ce que le gérant vient chercher : la liste de ce qui peut disparaître. Les six tâches sont posées en gros, blanc sur une bande pleine `#3c296d` (l'accent du site), deux colonnes de trois, chacune avec une phrase. C'est la seule bande de couleur de la page. Autour : une vraie photo de Boris (la personne qui fera le travail), la phrase « Une info saisie une fois ne devrait plus jamais être retapée » qui s'allume mot à mot, puis trois étapes, les questions et le formulaire, une section par écran. Raison, tirée du projet : le gérant ne sait pas ce que l'IA peut faire chez lui (obstacle 1 de OFFER.md), et six noms de tâches lisibles de loin y répondent avant tout le reste.
+3. **Les exemples en grand, sur une bande pleine à l'accent de la marque (retenue).** La page tient sur ce que le gérant vient chercher : la liste de ce qui peut disparaître. Les six tâches sont posées en gros, blanc sur une bande pleine `#3c296d` (l'accent du site), deux colonnes de trois, chacune avec une phrase. C'est la seule bande de couleur de la page. Autour : une vraie photo de Boris (la personne qui fera le travail), la phrase « Une info saisie une fois ne devrait plus jamais être retapée » qui s'allume mot à mot, puis les étapes et les prix, les questions et le contact (lien cal.com), une section par écran. Raison, tirée du projet : le gérant ne sait pas ce que l'IA peut faire chez lui (obstacle 1 de OFFER.md), et six noms de tâches lisibles de loin y répondent avant tout le reste.
 
 ### Ce que le kit a distribué
 
@@ -32,7 +32,7 @@ La bande est dans l'accent du site, sans nuance inventée : le blanc sur `#3c296
 
 - **Familles** : Space Grotesk et JetBrains Mono (étiquette d'en-tête, numéros d'étapes, carte « Déjà en place »). Déjà chargées par le site : zéro octet ajouté.
 - **Échelle (1440 px)** : titre 72 px ; titres de section `clamp(34px, 5.4vw, 80px)` limités à la taille du titre par le kit ; phrase de Boris `clamp(30px, 4.4vw, 64px)` ; noms des tâches `clamp(24px, 2.3vw, 34px)` ; étapes et questions 22 à 32 px ; corps 17 à 22 px.
-- **Typographie française** : passée au skill `typography` (fr) : espaces fines insécables avant `: ? !`, apostrophes courbes, « 24 h » et « 45 minutes » insécables.
+- **Typographie française** : passée au skill `typography` (fr) : espaces fines insécables avant `: ? !`, apostrophes courbes, « 24 h » et « 20 minutes » insécables.
 
 ## Tokens
 
@@ -46,13 +46,13 @@ Ceux du site (`src/styles/tokens.css`), sans surcharge de couleur. Le fichier de
 
 | Component | Decision | Status |
 |---|---|---|
-| Bouton principal | Bouton plein du site, un seul libellé : « Demander un appel de 45 minutes » (en-tête et formulaire). | fait |
+| Bouton principal | Bouton plein du site, un seul libellé : « Réserver un appel de 20 minutes », vers l'agenda cal.com (`BOOKING_URL`), dans l'en-tête, sous les prix et dans le contact. | fait |
 | En-tête | Texte à gauche, photo de Boris à droite (moment `picture-develops`), carte « Déjà en place » avec un fait vrai. | fait |
 | Exemples d'automatisation | Bande à l'accent du site, deux colonnes, une icône d'interface (Lucide, via `icons.mjs`) par exemple. Titre « Quelques exemples… » : la liste n'est pas fermée. | fait |
 | Phrase de Boris | Titre de section, la phrase qui s'allume mot à mot (`word-highlight`) et la bio à gauche ; le schéma fixe du kit à droite. | fait |
 | Étapes et prix | Quatre cartes numérotées 01 à 04 avec leur prix hors TVA (structure inspirée de la page de prix d'AIS Agency, textes à nous) ; l'entretien optionnel en carte à filet pointillé ; un bouton sous les cartes. | fait |
 | Questions | Liste de définitions en 2×2, une icône par question. | fait |
-| Contact | Texte, trois engagements avec icône, formulaire (validation par champ, message d'erreur lié, focus sur le premier champ en erreur, ouverture de la messagerie, adresse de secours). | fait |
+| Contact | Texte et bouton vers cal.com à gauche ; à droite une carte avec trois engagements (créneau choisi, 20 minutes avec Boris, droit de dire non). Plus de formulaire (19/12). | fait |
 | Navigation et pied de page | Ceux du site, recolorés et alignés sur le conteneur de la page. | fait |
 
 ## UX Audit Findings
@@ -78,4 +78,3 @@ Contrôle `design-taste-frontend` dans Chrome, 1 440 × 900 et 390 × 844, puis 
 | Photo qui se développe | À l'entrée dans l'écran, une fois | Image finale si mouvement réduit | fait |
 | Phrase qui s'allume | Au défilement, mot à mot | Texte allumé d'emblée si mouvement réduit | fait |
 | Point de la carte « Déjà en place » | Respiration lente, en boucle | Arrêtée si mouvement réduit | fait |
-| Envoi du formulaire | Clic ; champs vérifiés ; erreurs sous les champs ; la messagerie s'ouvre et une confirmation s'affiche | Adresse de secours affichée | fait |

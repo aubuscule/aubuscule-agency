@@ -1,5 +1,7 @@
 # Website
 
+> **19/12 : le premier appel passe de 45 à 20 minutes, et le formulaire est remplacé par le lien cal.com** (décisions de Boris ; elles remplacent la règle 8D « pas de lien d'agenda seul ») ; les briefs historiques plus bas gardent l'ancienne durée.
+>
 > **Refonte du 18/12.** Les textes en ligne sont ceux de `src/i18n/messages/fr.json` (espace `forfaitIa`), réécrits à partir de `docs/OFFER.md`. Les briefs plus bas décrivent la version du 16/12 et servent d'historique.
 >
 > - **Quoi** : « Automatisation IA de l'admin pour PME de service ». Six tâches nommées (tri des e-mails, enrichissement de base de données, recherche et prospection, création automatique de documents, synchronisation de données, répondeur automatique), au forfait, sans abonnement.

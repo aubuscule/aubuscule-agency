@@ -1,5 +1,5 @@
 import { useTranslations } from 'next-intl'
-import { CallRequestForm } from './CallRequestForm'
+import { BOOKING_URL } from '@/lib/site'
 import { KitScripts } from './KitScripts'
 
 const TASK_KEYS = ['mail', 'base', 'prospects', 'docs', 'sync', 'reply'] as const
@@ -10,7 +10,7 @@ const ICON: Record<string, string> = {
   mail: 'mail', base: 'database', prospects: 'search', docs: 'file-text', sync: 'refresh-cw', reply: 'message-square',
   who: 'users', price: 'refresh-cw', data: 'lock', tools: 'wrench',
 }
-const NEXT_ICON: Record<string, string> = { reply: 'clock', call: 'phone', honest: 'circle-check' }
+const NEXT_ICON: Record<string, string> = { reply: 'calendar', call: 'phone', honest: 'circle-check' }
 function Icon({ name, className }: { name: string; className: string }) {
   // eslint-disable-next-line @next/next/no-img-element
   return <img className={className} src={`/assets/icons/ui-${name}.svg`} alt="" width={28} height={28} />
@@ -64,7 +64,7 @@ export function ForfaitIaPage() {
               </h1>
               <p className="hero__lead fia-lead">{t('hero.lead')}</p>
               <div className="btn-row fia-hero__actions">
-                <a href="#contact" className="btn btn--primary">
+                <a href={BOOKING_URL} className="btn btn--primary" target="_blank" rel="noopener noreferrer">
                   {t('cta')}
                 </a>
               </div>
@@ -139,7 +139,7 @@ export function ForfaitIaPage() {
               ))}
             </ol>
             <div className="btn-row fia-pricing__cta">
-              <a className="btn btn--primary" href="#contact">
+              <a className="btn btn--primary" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
                 {t('cta')}
               </a>
             </div>
@@ -172,16 +172,20 @@ export function ForfaitIaPage() {
                 {t('contact.h2')}
               </h2>
               <p className="fia-contact__lead">{t('contact.lead')}</p>
-              <ul className="fia-next" role="list">
-                {NEXT_KEYS.map((key) => (
-                  <li key={key} className="fia-next__item">
-                    <Icon name={NEXT_ICON[key]} className="fia-ic" />
-                    <span>{t(`contact.next.${key}`)}</span>
-                  </li>
-                ))}
-              </ul>
+              <div className="btn-row">
+                <a className="btn btn--primary" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+                  {t('cta')}
+                </a>
+              </div>
             </div>
-            <CallRequestForm submitLabel={t('cta')} />
+            <ul className="fia-next" role="list">
+              {NEXT_KEYS.map((key) => (
+                <li key={key} className="fia-next__item">
+                  <Icon name={NEXT_ICON[key]} className="fia-ic" />
+                  <span>{t(`contact.next.${key}`)}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       </main>

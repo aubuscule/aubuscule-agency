@@ -870,7 +870,7 @@
       "title": "Forfait IA : automatisation de l’admin pour PME de service",
       "description": "J’automatise ce que votre équipe retape à la main : e-mails, fiches, devis. Pour les PME de service de 20 à 200 personnes en Belgique francophone. Appel offert, puis un forfait par automatisation."
     },
-    "cta": "Demander un appel de 45 minutes",
+    "cta": "Réserver un appel de 20 minutes",
     "hero": {
       "kicker": "Forfait IA, par Boris Rorsvort",
       "h1": "Automatisation IA de l’admin pour PME de service",
@@ -922,7 +922,7 @@
       "intro": "Tous les prix sont hors TVA. Après chaque étape, c’est vous qui décidez de la suite.",
       "items": {
         "call": {
-          "title": "Un appel de 45 minutes",
+          "title": "Un appel de 20 minutes",
           "price": "Offert",
           "text": "Vous me montrez ce que l’équipe retape, et je vous dis ce qui peut disparaître."
         },
@@ -965,35 +965,13 @@
       }
     },
     "contact": {
-      "h2": "Un appel de 45 minutes avec moi",
-      "lead": "Pour que l’appel serve, notez d’ici là les trois tâches que votre équipe retape le plus souvent.",
+      "h2": "Un appel de 20 minutes avec moi",
+      "lead": "Choisissez un créneau dans mon agenda. Pour que l’appel serve, notez d’ici là les trois tâches que votre équipe retape le plus souvent.",
       "next": {
-        "reply": "Une réponse sous 24 h ouvrables, avec deux créneaux en matinée",
-        "call": "Un appel de 45 minutes, avec moi",
+        "reply": "Vous choisissez le créneau qui vous arrange",
+        "call": "Un appel de 20 minutes, avec moi",
         "honest": "Si je ne vois pas de gain, je vous le dis et on s’arrête là"
       }
-    },
-    "form": {
-      "labelName": "Prénom et nom",
-      "labelCompany": "Entreprise",
-      "labelEmail": "Adresse professionnelle",
-      "labelSize": "Taille de l’équipe",
-      "sizeOptions": {
-        "lt20": "Moins de 20 personnes",
-        "20to50": "20 à 50 personnes",
-        "50to200": "50 à 200 personnes",
-        "gt200": "Plus de 200 personnes"
-      },
-      "labelRetype": "Ce que votre équipe retape le plus (facultatif)",
-      "errorName": "Écrivez votre prénom et votre nom.",
-      "errorCompany": "Écrivez le nom de votre entreprise.",
-      "errorEmail": "Écrivez une adresse e-mail complète, par exemple prenom@entreprise.be.",
-      "errorSize": "Choisissez la taille de votre équipe.",
-      "mailSubject": "Forfait IA : demande d’appel de {name}",
-      "successTitle": "Votre demande d’appel est prête dans votre messagerie.",
-      "successSub": "Il reste à l’envoyer. Je réponds sous 24 h ouvrables avec deux créneaux en matinée.",
-      "successFallback": "Rien ne s’est ouvert ? Écrivez-moi à",
-      "statusErrors": "{count, plural, one {# champ à compléter.} other {# champs à compléter.}}"
     },
     "diagram": {
       "alt": "Une automatisation au centre, reliée aux outils de l’équipe : e-mails, tableur, base de contacts, devis, planning et factures.",

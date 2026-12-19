@@ -9,7 +9,7 @@ Ce que Boris a fixé et que l'offre ne discute pas :
 - un projet ponctuel, un forfait par automatisation ; les prix sont affichés par étape, hors TVA, en « à partir de » (19/12, sur le modèle de structure de la page de prix d'AIS Agency) ; jamais un prix à la journée ; un entretien mensuel seulement en option ; le délai n'est pas mis en avant ;
 - pas de garantie de remboursement ; la seule réassurance est le droit de dire non : « si je ne vois pas de gain pendant l'appel, je vous le dis et on s'arrête là » ;
 - données : les modèles et l'hébergement sont choisis au cas par cas avec le client ;
-- un seul geste : demander un appel de 45 minutes, réponse sous 24 h ouvrables.
+- un seul geste : réserver un appel de 20 minutes dans l'agenda cal.com (`BOOKING_URL`), sans formulaire (décision de Boris du 19/12 : 20 minutes au lieu de 45, cal.com au lieu du formulaire).
 
 ## 1. La foule affamée
 
@@ -30,8 +30,8 @@ Valeur = (résultat rêvé × probabilité perçue) / (délai × effort et sacri
 |---|---|---|---|
 | Résultat rêvé | 5 | Dit dans les mots du gérant : « plus personne chez nous ne retape une info qu'on a déjà ». L'équipe passe ses heures sur les clients et les événements, pas sur la ressaisie. Pas de chiffre : aucun n'est mesuré. | 7 |
 | Probabilité perçue | 2 | Deux des exemples tournent déjà chaque jour, chez Boris et chez AF Booking (Fabrice Alleman). Six exemples nommés et concrets. Les prix affichés. Le droit de dire non pendant l'appel. Pas de témoignage ni de garantie (refusés ou inexistants). | 5 |
-| Délai | 5 | Non mis en avant (décision de Boris). Le premier pas est court : un appel de 45 minutes, une réponse sous 24 h ouvrables. | 6 |
-| Effort et sacrifice | 4 | Fait pour vous : je branche l'automatisation sur les outils que l'équipe utilise déjà. Le gérant donne 45 minutes et un accès ; l'équipe n'apprend pas de nouvel outil. Pas d'abonnement imposé ensuite. | 8 |
+| Délai | 5 | Non mis en avant (décision de Boris). Le premier pas est court : un appel de 20 minutes, réservé directement dans l'agenda. | 6 |
+| Effort et sacrifice | 4 | Fait pour vous : je branche l'automatisation sur les outils que l'équipe utilise déjà. Le gérant donne 20 minutes et un accès ; l'équipe n'apprend pas de nouvel outil. Pas d'abonnement imposé ensuite. | 8 |
 
 Le levier le plus faible est la probabilité perçue. Ce qui le monte sans rien inventer : les six exemples nommés, les deux qui tournent avec un nom derrière (AF Booking), les prix affichés, le droit de dire non, et une photo de la personne qui fera le travail.
 
@@ -40,7 +40,7 @@ Le levier le plus faible est la probabilité perçue. Ce qui le monte sans rien 
 | # | Obstacle (dans ses mots) | Réponse | Véhicule |
 |---|---|---|---|
 | 1 | « Je ne sais pas ce que l'IA peut faire chez nous. » | Six exemples nommés, dans les mots du métier, et l'appel part de leur propre admin. | La page, puis l'appel |
-| 2 | « Je ne sais pas par où commencer. » | Pendant l'appel, on choisit ensemble ce qui fait gagner le plus, dans la liste ou non. | Appel de 45 minutes |
+| 2 | « Je ne sais pas par où commencer. » | Pendant l'appel, on choisit ensemble ce qui fait gagner le plus, dans la liste ou non. | Appel de 20 minutes |
 | 3 | « Ça va encore prendre du temps à mon équipe. » | C'est fait pour vous : je le construis et je le branche. | Fait pour vous |
 | 4 | « Je ne veux pas changer d'outils. » | Je branche sur les outils que vous avez déjà. | Fait pour vous |
 | 5 | « Et nos données ? » | Les modèles et l'hébergement se choisissent au cas par cas, avec vous. | Décision dans l'appel |
@@ -54,14 +54,14 @@ Le levier le plus faible est la probabilité perçue. Ce qui le monte sans rien 
 
 | Élément | Valeur pour le gérant | Coût pour Boris | Décision |
 |---|---|---|---|
-| Appel de 45 minutes, où on choisit le cas | Haute | Bas | Garder, c'est le seul geste |
+| Appel de 20 minutes, où on choisit le cas | Haute | Bas | Garder, c'est le seul geste |
 | Construction au forfait d'une automatisation (un des exemples ou autre chose) | Haute | Moyen | Garder, c'est l'offre |
 | Proposition écrite offerte après l'appel | Haute | Bas | Empiler, étape 02 de la section prix |
 | Prix affichés par étape, hors TVA | Haute | Nul | Empiler (19/12) |
 | Branché sur les outils existants | Haute | Bas | Empiler, dit partout |
 | Choix des modèles et de l'hébergement avec le client | Haute | Bas | Empiler |
 | Droit de dire non pendant l'appel | Haute | Nul | Empiler, à côté du bouton |
-| Réponse sous 24 h ouvrables | Moyenne | Bas | Empiler, sous le formulaire |
+| Créneau choisi directement dans l'agenda (cal.com) | Moyenne | Bas | Empiler, à la place du formulaire (19/12) |
 | Garantie de remboursement | Haute | Haut | Couper (refusée par Boris) |
 | Entretien mensuel | Moyenne | Moyen | Garder en option seulement, « seulement si vous le choisissez » (proposé le 19/12, à valider par Boris) |
 | Délai de livraison mis en avant | Moyenne | Risque | Couper (décision de Boris) |
@@ -89,7 +89,7 @@ Structure reprise de la page de prix d'AIS Agency : des étapes numérotées, un
 
 | Étape | Prix proposé | Contenu |
 |---|---|---|
-| 01 Appel de 45 minutes | Offert | Ce que l'équipe retape ; si je ne vois pas de gain, on s'arrête là. |
+| 01 Appel de 20 minutes | Offert | Ce que l'équipe retape ; si je ne vois pas de gain, on s'arrête là. |
 | 02 Proposition écrite | Offerte | Ce que je construis, sur quels outils, modèles et hébergement, et le prix du forfait. |
 | 03 Construction | À partir de 2 000 € HTVA, par automatisation | Construite, branchée sur les outils existants, montrée à l'équipe. |
 | 04 Entretien (option) | À partir de 150 € HTVA par mois | Seulement si le client le choisit : surveiller l'automatisation et l'adapter quand un outil change. Sans lui, une adaptation se fait sur devis. |
@@ -102,7 +102,7 @@ Structure reprise de la page de prix d'AIS Agency : des étapes numérotées, un
 2. Je construis et je branche sur vos outils une automatisation de votre admin, par exemple le tri des e-mails, l'enrichissement de base de données, la recherche de prospects, la création de documents, la synchronisation de données ou un répondeur automatique ; on part de ce qui vous fait perdre du temps.
 3. Appel et proposition écrite offerts, puis un forfait fixe par automatisation à partir de 2 000 € HTVA, sans abonnement imposé ; entretien en option ; modèles et hébergement choisis avec vous.
 4. Deux de ces automatisations tournent déjà chaque jour, chez moi et chez AF Booking (Fabrice Alleman).
-5. On commence par un appel de 45 minutes : si je ne vois pas de gain, je vous le dis et on s'arrête là.
+5. On commence par un appel de 20 minutes : si je ne vois pas de gain, je vous le dis et on s'arrête là.
 
 ## 8. Diagnostic (les 7 questions du skill)
 
