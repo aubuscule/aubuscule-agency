@@ -57,3 +57,19 @@ test('i18n: /dev réalisations et méta', () => {
   assert.equal(load('en').dev.meta.title, 'Custom software and apps')
   assert.equal(load('nl').dev.meta.title, 'Software op maat en apps')
 })
+
+test('i18n: /design', () => {
+  for (const l of LOCALES) {
+    const d = load(l).design
+    assert.deepEqual(Object.keys(d.offers).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['identity', 'site', 'av'], l)
+    assert.deepEqual(Object.keys(d.work).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['branding', 'transversale', 'shale', 'epks'], l)
+    assert.equal(d.collaborator.name, 'Éric', l)
+    // L'offre une page reprend le prix de /epk sans le changer.
+    assert.equal(d.offers.site.price, load(l).epk.offer.price, l)
+    // Voix : « on » / « we » / « wij », comme l'accueil et /dev (décision de Boris).
+    assert.doesNotMatch(JSON.stringify(d), { fr: /\b([Jj]e|[Mm]oi)\b|\b[Jj]’|-moi\b/, en: /\b(I|me|my|My)\b|\bI’/, nl: /\b([Ii]k|mij|me|mijn|Mijn)\b/ }[l], l)
+  }
+  assert.equal(load('fr').design.meta.title, 'Identité visuelle, logo et site web')
+  assert.equal(load('en').design.meta.title, 'Visual identity, logo and website')
+  assert.equal(load('nl').design.meta.title, 'Visuele identiteit, logo en website')
+})

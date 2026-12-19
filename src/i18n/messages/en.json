@@ -694,6 +694,118 @@
       "githubLabel": "GitHub organisation"
     }
   },
+  "design": {
+    "meta": {
+      "title": "Visual identity, logo and website",
+      "description": "Visual identity, logo, one-page website and EPK, video and audio: we design how your project looks and sounds, from Brussels.",
+      "ogDescription": "Logo, one-page site, EPK, music video and mix: what people see and hear of your project."
+    },
+    "hero": {
+      "eyebrow": "Identity, website, audio and video",
+      "h1": "We design what people see of your project before they meet you.",
+      "sub": "A logo, a one-page site, an EPK, a music video or a mix: <bold>we design how your project looks and sounds</bold>. We work mostly for musicians and artists, though not only.",
+      "ctaWork": "See the work"
+    },
+    "offers": {
+      "eyebrow": "Offers",
+      "h2": "From logo to master",
+      "lead": "Each offer works on its own or with the others.",
+      "identity": {
+        "num": "01",
+        "title": "Identity and logo",
+        "desc": "A mark and simple rules for using it: colours, typefaces, variants. It has to work small on an avatar and large on a poster.",
+        "items": [
+          "Logo and variants",
+          "Colours and typefaces",
+          "Business cards and stationery",
+          "Visuals for social media",
+          "Photos: portrait, live, selection and retouching"
+        ]
+      },
+      "site": {
+        "num": "02",
+        "title": "One-page site and EPK",
+        "desc": "One page, one link, everything a booker looks for: bio, photos, music, videos, dates, contact.",
+        "items": [
+          "Bio written in the third person",
+          "Press photos, selected and retouched",
+          "Spotify, Apple Music and Bandcamp players",
+          "Calendar linked to a Google Sheet you keep up to date",
+          "Downloadable press pack",
+          "Tech rider and stage plot"
+        ],
+        "priceLabel": "Price",
+        "price": "600 €",
+        "turnaroundLabel": "Turnaround",
+        "turnaround": "Two weeks from the day your materials arrive",
+        "guarantee": "If it is not better than what you have now, you do not pay."
+      },
+      "av": {
+        "num": "03",
+        "title": "Audio and video",
+        "desc": "The sound and images that go into the EPK, or come out of it: recording, mixing and mastering, music videos, live sessions. Éric handles them with us.",
+        "items": [
+          "Multitrack studio day",
+          "Mixing and mastering, per track",
+          "Custom music, no AI",
+          "Edits for social media",
+          "Music video direction",
+          "Acoustic live session"
+        ]
+      }
+    },
+    "work": {
+      "eyebrow": "Work",
+      "h2": "What we’ve designed",
+      "lead": "Our own brand first, and press pages you can open right now.",
+      "branding": {
+        "title": "Aubuscule",
+        "type": "Identity · Logo · Design tokens",
+        "summary": "The eclipse mark, the violet palette and the two typefaces of this site: we designed our own identity, and it holds from business card to dark mode.",
+        "linkText": "On this page, light and dark"
+      },
+      "transversale": {
+        "title": "Transversale",
+        "type": "Visual identity · In progress",
+        "summary": "We are currently designing Transversale’s visual identity.",
+        "linkText": "Visuals coming"
+      },
+      "shale": {
+        "title": "Shale",
+        "type": "One-page site · EPK",
+        "summary": "The press kit of a Brussels folk quartet: bio, photos, music, video and dates on a single page.",
+        "linkText": "Open Shale’s EPK",
+        "imageAlt": "Home page of Shale’s press kit: Celtic traditional and beyond, with listen, media kit and booking buttons."
+      },
+      "epks": {
+        "title": "Aubuscule EPKs",
+        "type": "Web platform",
+        "summary": "All our press pages for artists and musicians, hosted in one place and built to open instantly on a phone.",
+        "linkText": "Visit epk.aubuscule.com"
+      }
+    },
+    "collaborator": {
+      "eyebrow": "Collaborator",
+      "h2": "Sound and image, with Éric",
+      "name": "Éric",
+      "role": "Musician · Composition · Sound",
+      "bio": "We work with Éric on everything that gets recorded or filmed. A musician and composer first, trained as a sound engineer, he takes a track from tracking to mastering, and a music video from shoot to edit.",
+      "photoAlt": "Éric, musician, composer and sound engineer",
+      "specialties": "Specialties",
+      "tags": [
+        "Recording",
+        "Mix / Master",
+        "Video",
+        "Music video"
+      ]
+    },
+    "cta": {
+      "eyebrow": "Contact",
+      "h2": "A logo to draw, a press kit to send?",
+      "text": "Tell us what you’ve been asked for and by when. We’ll talk it through on a call and tell you what’s missing.",
+      "emailLabel": "Write to us directly"
+    }
+  },
   "epk": {
     "meta": {
       "title": "One-page website + EPK for musicians",
