@@ -868,21 +868,21 @@
   "forfaitIa": {
     "meta": {
       "title": "Forfait IA : automatisation de l’admin pour PME de service",
-      "description": "J’automatise ce que votre équipe retape à la main : e-mails, fiches, devis. Pour les PME de service de 20 à 200 personnes en Belgique francophone, au forfait."
+      "description": "J’automatise ce que votre équipe retape à la main : e-mails, fiches, devis. Pour les PME de service de 20 à 200 personnes en Belgique francophone. Appel offert, puis un forfait par automatisation."
     },
     "cta": "Demander un appel de 45 minutes",
     "hero": {
       "kicker": "Forfait IA, par Boris Rorsvort",
       "h1": "Automatisation IA de l’admin pour PME de service",
-      "lead": "Vos e-mails triés, vos fiches complétées, vos devis remplis : ce que votre équipe retape à la main, je le confie à une automatisation branchée sur vos outils. Au forfait, sans abonnement.",
+      "lead": "Vos e-mails triés, vos fiches complétées, vos devis remplis : ce que votre équipe retape à la main, je le confie à une automatisation branchée sur vos outils. Un forfait fixe par automatisation, sans abonnement imposé.",
       "honest": "Si je ne vois pas de gain pendant l’appel, je vous le dis et on s’arrête là.",
       "photoAlt": "Boris Rorsvort, en veste sombre, dans un bureau",
       "floatLabel": "Déjà en place",
-      "floatText": "Deux des six automatisations tournent chaque jour, chez moi et chez AF Booking."
+      "floatText": "Deux de ces automatisations tournent déjà chaque jour, chez moi et chez AF Booking (Fabrice Alleman)."
     },
     "tasks": {
-      "h2": "Six tâches que j’automatise.",
-      "h2Muted": "On choisit pendant l’appel celle qui fait gagner le plus.",
+      "h2": "Quelques exemples de ce que j’automatise.",
+      "h2Muted": "On part toujours de ce qui vous fait perdre du temps.",
       "items": {
         "mail": {
           "title": "Tri des e-mails",
@@ -918,19 +918,28 @@
       "bio": "Je suis musicien et je booke des concerts : des lieux, des contrats, des relances et beaucoup de mails. J’ai d’abord automatisé cet admin-là, avant de le proposer à des PME."
     },
     "steps": {
-      "h2": "Un projet en trois étapes",
+      "h2": "Les étapes et les prix",
+      "intro": "Tous les prix sont hors TVA. Après chaque étape, c’est vous qui décidez de la suite.",
       "items": {
         "call": {
           "title": "Un appel de 45 minutes",
+          "price": "Offert",
           "text": "Vous me montrez ce que l’équipe retape, et je vous dis ce qui peut disparaître."
         },
-        "price": {
-          "title": "Un forfait fixé avant de commencer",
-          "text": "On choisit ensemble la tâche à automatiser, les modèles d’IA et l’endroit où vos données sont hébergées."
+        "offer": {
+          "title": "Une proposition écrite",
+          "price": "Offerte",
+          "text": "Ce que je construis, sur quels outils, avec quels modèles d’IA et quel hébergement, et le prix du forfait."
         },
         "build": {
-          "title": "Une automatisation branchée sur vos outils",
-          "text": "Je la construis et je la branche sur ce que l’équipe utilise déjà. Pas d’abonnement ensuite."
+          "title": "La construction",
+          "price": "À partir de 2 000 € HTVA",
+          "text": "Un forfait fixe par automatisation : je la construis, je la branche sur vos outils et je montre à l’équipe comment s’en servir."
+        },
+        "care": {
+          "title": "L’entretien",
+          "price": "À partir de 150 € HTVA par mois",
+          "text": "En option, seulement si vous le choisissez : je surveille l’automatisation et je l’adapte quand un outil change."
         }
       }
     },
@@ -942,8 +951,8 @@
           "a": "Les PME de service de 20 à 200 personnes en Belgique francophone, l’événementiel d’abord. Si votre équipe a déjà automatisé ces tâches, ce n’est sûrement pas pour vous."
         },
         "price": {
-          "q": "Combien ça coûte ?",
-          "a": "Un forfait fixé après l’appel, selon ce qu’on automatise. Jamais à la journée, et pas d’abonnement."
+          "q": "Et si un outil change après le projet ?",
+          "a": "J’adapte l’automatisation sur devis, ou dans l’entretien si vous l’avez choisi. Sans entretien, vous ne payez rien chaque mois."
         },
         "data": {
           "q": "Et nos données ?",

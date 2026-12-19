@@ -8,13 +8,13 @@ Refonte du 18/12/2026 (skills `antialgorithm` puis `design-taste-frontend`). La 
 
 **Le choix par défaut, écarté :** un en-tête texte à gauche et une illustration abstraite à droite, trois ou six cartes en grille, une FAQ en accordéon, un formulaire ; ou l'« IA » en fond sombre avec halo. N'importe quelle agence IA pourrait signer cette page.
 
-**Règles qui ne bougent pas** (CLAUDE.md du dépôt) : Space Grotesk et JetBrains Mono seulement ; un seul accent, `#44579c` ; rayon 2 px sur les boutons et 3 px sur les cartes ; ombre `0 1px 3px` au plus ; ni dégradé, ni emoji. Le skill `design-taste-frontend` interdit le violet : la page reprend donc l'accent documenté `#44579c` (bleu encre) au lieu du violet de `tokens.css`, et le recolore sur toute la page, barre de navigation et pied de page compris.
+**Charte Aubuscule (revue le 19/12, retour de Boris).** La page reprend la charte du reste d'aubuscule.com telle qu'elle est codée dans `src/styles/tokens.css` et `shared.css` : fond `#e1e2e7`, encre violet ardoise `#3f3366`, titres en `--heading-ink` `#593c9d`, accent violet `#3c296d` (`#bb9af7` en sombre), Space Grotesk et JetBrains Mono, étiquettes mono en capitales espacées comme sur l'accueil, cartes blanches à filet. Le `#44579c` cité dans CLAUDE.md n'est utilisé nulle part dans le CSS du site : la version du 18/12 l'avait appliqué à toute la page (barre et pied de page compris), ce qui l'éloignait de la marque. Il est retiré. Règles du dépôt gardées : rayon 2 px sur les boutons et 3 px sur les cartes, ombre `0 1px 3px` au plus, ni dégradé ni emoji. Le skill `design-taste-frontend` déconseille le violet par défaut ; ici c'est la couleur de la marque existante, qui prime.
 
 ### Trois directions
 
 1. **Le portrait et les cartes (la direction sûre, dite comme telle).** Une photo de Boris dans un en-tête partagé en deux, avec une petite carte posée dessus. Les six tâches en six cartes, puis les étapes, la FAQ et le formulaire. Elle est propre et lisible, mais la structure est celle de toutes les pages de service. Écartée comme direction principale ; on garde son en-tête, distribué par le kit.
 2. **La feuille de route d'événement.** La page composée comme un conducteur de production d'événement : colonnes en mono, heures, qui fait quoi, les tâches qui disparaissent barrées. Le cadre vient bien du métier du client, mais il oblige à inventer des heures et des lignes, et un gérant lit une feuille de route pour travailler, pas pour choisir un prestataire. Écartée : trop de détails inventés, trop de lecture.
-3. **Six tâches en grand, sur bleu encre (retenue).** La page tient sur ce que le gérant vient chercher : la liste de ce qui peut disparaître. Les six tâches sont posées en gros, blanc sur une bande pleine bleu encre, deux colonnes de trois, chacune avec une phrase. C'est la seule bande de couleur de la page. Autour : une vraie photo de Boris (la personne qui fera le travail), la phrase « Une info saisie une fois ne devrait plus jamais être retapée » qui s'allume mot à mot, puis trois étapes, les questions et le formulaire, une section par écran. Raison, tirée du projet : le gérant ne sait pas ce que l'IA peut faire chez lui (obstacle 1 de OFFER.md), et six noms de tâches lisibles de loin y répondent avant tout le reste.
+3. **Les exemples en grand, sur une bande pleine à l'accent de la marque (retenue).** La page tient sur ce que le gérant vient chercher : la liste de ce qui peut disparaître. Les six tâches sont posées en gros, blanc sur une bande pleine `#3c296d` (l'accent du site), deux colonnes de trois, chacune avec une phrase. C'est la seule bande de couleur de la page. Autour : une vraie photo de Boris (la personne qui fera le travail), la phrase « Une info saisie une fois ne devrait plus jamais être retapée » qui s'allume mot à mot, puis trois étapes, les questions et le formulaire, une section par écran. Raison, tirée du projet : le gérant ne sait pas ce que l'IA peut faire chez lui (obstacle 1 de OFFER.md), et six noms de tâches lisibles de loin y répondent avant tout le reste.
 
 ### Ce que le kit a distribué
 
@@ -24,9 +24,9 @@ Refonte du 18/12/2026 (skills `antialgorithm` puis `design-taste-frontend`). La 
 - **Pièces :** navigation et pied de page du site (partagés, non distribués) ; boutons « tonal » non retenus, le bouton plein du site reste (règle du dépôt).
 - **Palette et polices :** non distribuées. Celles du dépôt priment (voir les règles plus haut).
 
-### Écart à noter pour Boris
+### Contraste de la bande
 
-La bande des six tâches est en `#3a4c8c`, une nuance plus sombre de l'accent `#44579c`. Le texte courant blanc sur `#44579c` ne fait que 6,8:1, sous le 7:1 que le kit demande pour le corps ; sur `#3a4c8c` il fait 8,1:1. Le bouton garde `#44579c`. Si la règle « un seul accent » doit rester stricte, on revient à `#44579c` en acceptant 6,8:1.
+La bande est dans l'accent du site, sans nuance inventée : le blanc sur `#3c296d` fait 12:1 (le `#1a1b26` sur `#bb9af7` en sombre, 7,4:1). L'écart du 18/12 (`#3a4c8c`) n'a plus lieu d'être. Le corps de texte de la page passe en `--ink` (8,6:1 sur le fond) au lieu de `--ink-soft` (5,7:1), seul changement de couleur limité à la page.
 
 ## Typography
 
@@ -36,13 +36,11 @@ La bande des six tâches est en `#3a4c8c`, une nuance plus sombre de l'accent `#
 
 ## Tokens
 
-Surcharge limitée à la page (`html:has(main.fia)` dans `forfait-ia.css`) :
+Ceux du site (`src/styles/tokens.css`), sans surcharge de couleur. Le fichier de la page n'ajoute que :
 
-- **Fond et encres** : fond `#eef0f3`, surface `#fff`, encre `#16181d`, `#3b4150` pour le corps, `#474e5f` pour le texte discret (7,3:1), `#4f5666` et `#555c6b` pour le pied de page.
-- **Accent** : `#44579c` (bouton, numéros, mot allumé, anneau de focus `--action`) ; bande `#3a4c8c` (voir plus haut).
-- **Conteneur** : un seul pour la barre, les sections et le pied de page : 1 200 px, marges de 120 px à 1 440, 48 px sous 1 024, 20 px sous 720.
-- **Grille** : les trois sections partagées (en-tête, étapes, contact) suivent 12 colonnes de 24 px de gouttière ; la colonne de droite part toujours de la 8e.
-- **Rythme** : sur ordinateur chaque section fait un écran et commence sur un écran entier (la barre flotte au-dessus de la page sur cette page seulement).
+- `--ink-soft: var(--ink)` dans `main.fia`, pour que le corps tienne 7:1 ;
+- les variables lues par les moments et le schéma du kit (`--font-display`, `--t-h2`, `--action: var(--accent)`) ;
+- la mise en page : un conteneur de 1 200 px (marges de 120 px à 1 440, 48 px sous 1 024, 20 px sous 720) pour la barre, les sections et le pied de page ; une grille de 12 colonnes pour les sections partagées ; une section par écran sur ordinateur, la barre flottant au-dessus.
 
 ## Components
 
@@ -50,16 +48,16 @@ Surcharge limitée à la page (`html:has(main.fia)` dans `forfait-ia.css`) :
 |---|---|---|
 | Bouton principal | Bouton plein du site, un seul libellé : « Demander un appel de 45 minutes » (en-tête et formulaire). | fait |
 | En-tête | Texte à gauche, photo de Boris à droite (moment `picture-develops`), carte « Déjà en place » avec un fait vrai. | fait |
-| Six tâches | Bande bleu encre, deux colonnes, une icône d'interface (Lucide, via `icons.mjs`) par tâche. | fait |
-| Phrase de Boris | Titre de section, puis la phrase qui s'allume mot à mot (`word-highlight`), puis la bio. | fait |
-| Étapes | Trois étapes à gauche ; à droite le schéma fixe du kit (moyeu « Automatisation » relié à e-mails, tableur, base de contacts, devis, planning, factures), sans animation comme le veut une page de service. | fait |
+| Exemples d'automatisation | Bande à l'accent du site, deux colonnes, une icône d'interface (Lucide, via `icons.mjs`) par exemple. Titre « Quelques exemples… » : la liste n'est pas fermée. | fait |
+| Phrase de Boris | Titre de section, la phrase qui s'allume mot à mot (`word-highlight`) et la bio à gauche ; le schéma fixe du kit à droite. | fait |
+| Étapes et prix | Quatre cartes numérotées 01 à 04 avec leur prix hors TVA (structure inspirée de la page de prix d'AIS Agency, textes à nous) ; l'entretien optionnel en carte à filet pointillé ; un bouton sous les cartes. | fait |
 | Questions | Liste de définitions en 2×2, une icône par question. | fait |
 | Contact | Texte, trois engagements avec icône, formulaire (validation par champ, message d'erreur lié, focus sur le premier champ en erreur, ouverture de la messagerie, adresse de secours). | fait |
 | Navigation et pied de page | Ceux du site, recolorés et alignés sur le conteneur de la page. | fait |
 
 ## UX Audit Findings
 
-Contrôle `design-taste-frontend` dans Chrome, 1 440 × 900 et 390 × 844, puis la porte de fin en 3 tours : **GATE: OPEN 20**, 2 dérogations.
+Contrôle `design-taste-frontend` dans Chrome, 1 440 × 900 et 390 × 844, puis la porte de fin en 3 tours : **GATE: OPEN 20**, 2 dérogations (18/12) ; après la remise à la charte et la section prix, **GATE: OPEN 23**, 3 dérogations (19/12 : les titres des exemples, la bande sans image, un seul bouton sous les cartes de prix).
 
 | Issue | Severity (0-4) | Fix | Status |
 |---|---|---|---|
@@ -69,6 +67,7 @@ Contrôle `design-taste-frontend` dans Chrome, 1 440 × 900 et 390 × 844, puis 
 | Bords de page différents entre barre, sections et pied de page | 2 | Un conteneur unique | corrigé |
 | Sections sans visuel (étapes, questions, contact) | 2 | Schéma, icônes | corrigé ; la bande des tâches est dérogée (direction typographique) |
 | Sélecteur de langue : options focusables invisibles ; bouton de thème sans `aria-expanded` ; lien « Ingénierie & Dev » sur deux lignes à 768 px ; liens du pied de page de 18 px de haut ; lien d'évitement hors écran à 320 px ; pied de page plus court qu'un écran | 2 | Chrome partagé de tout le site, hors de cette PR | reporté |
+| Pied de page du site : textes à 2 à 4,4:1 sur `#c4c8da` (visible ici depuis que la page ne le recolore plus) | 2 | Couleurs du pied de page de tout le site, à revoir dans `tokens.css` | reporté |
 | Sur téléphone, l'en-tête dépasse d'un peu l'écran et certaines sections font un peu plus d'un écran | 1 | À reprendre avec le chrome mobile (barre d'onglets fixe) | reporté |
 
 ## Microinteraction Inventory

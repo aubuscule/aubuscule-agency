@@ -3,12 +3,12 @@ import { CallRequestForm } from './CallRequestForm'
 import { KitScripts } from './KitScripts'
 
 const TASK_KEYS = ['mail', 'base', 'prospects', 'docs', 'sync', 'reply'] as const
-const STEP_KEYS = ['call', 'price', 'build'] as const
+const STEP_KEYS = ['call', 'offer', 'build', 'care'] as const
 const NEXT_KEYS = ['reply', 'call', 'honest'] as const
 // Interface glyphs (kit icons, Lucide, ISC) fetched into public/assets/icons by icons.mjs
 const ICON: Record<string, string> = {
   mail: 'mail', base: 'database', prospects: 'search', docs: 'file-text', sync: 'refresh-cw', reply: 'message-square',
-  who: 'users', price: 'receipt-euro', data: 'lock', tools: 'wrench',
+  who: 'users', price: 'refresh-cw', data: 'lock', tools: 'wrench',
 }
 const NEXT_ICON: Record<string, string> = { reply: 'clock', call: 'phone', honest: 'circle-check' }
 function Icon({ name, className }: { name: string; className: string }) {
@@ -100,43 +100,48 @@ export function ForfaitIaPage() {
         </section>
 
         <section className="fia-section fia-statement" data-moment="word-highlight" aria-labelledby="fia-statement-heading">
-          <div className="wrap fia-wrap">
-            <h2 id="fia-statement-heading" className="fia-h2">
-              {t('statement.h2')}
-            </h2>
-            <p className="mo-wh__text fia-statement__text">
-              {t('statement.before')}{' '}
-              <strong>{t('statement.strong')}</strong>
-              {t('statement.after')}
-            </p>
-            <p className="fia-statement__bio">{t('statement.bio')}</p>
-          </div>
-        </section>
-
-        <section className="fia-section" id="etapes" aria-labelledby="fia-steps-heading">
-          <div className="wrap fia-wrap fia-steps__grid fia-split">
+          <div className="wrap fia-wrap fia-split">
             <div>
-              <h2 id="fia-steps-heading" className="fia-h2">
-                {t('steps.h2')}
+              <h2 id="fia-statement-heading" className="fia-h2">
+                {t('statement.h2')}
               </h2>
-              <ol className="fia-steps" role="list">
-                {STEP_KEYS.map((key, i) => (
-                  <li key={key} className="fia-step">
-                    <span className="fia-step__n" aria-hidden="true">
-                      {i + 1}
-                    </span>
-                    <div className="fia-step__body">
-                      <h3 className="fia-step__title">{t(`steps.items.${key}.title`)}</h3>
-                      <p className="fia-step__text">{t(`steps.items.${key}.text`)}</p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
+              <p className="mo-wh__text fia-statement__text">
+                {t('statement.before')}{' '}
+                <strong>{t('statement.strong')}</strong>
+                {t('statement.after')}
+              </p>
+              <p className="fia-statement__bio">{t('statement.bio')}</p>
             </div>
             <div className="panel fia-diagram">
               <div className="dg" data-diagram="">
                 <script type="application/json" dangerouslySetInnerHTML={{ __html: JSON.stringify(diagramSpec(t)) }} />
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="fia-section fia-pricing" id="prix" aria-labelledby="fia-steps-heading">
+          <div className="wrap fia-wrap">
+            <h2 id="fia-steps-heading" className="fia-h2">
+              {t('steps.h2')}
+            </h2>
+            <p className="fia-pricing__intro">{t('steps.intro')}</p>
+            <ol className="fia-steps" role="list">
+              {STEP_KEYS.map((key, i) => (
+                <li key={key} className={`fia-step${key === 'care' ? ' fia-step--option' : ''}`}>
+                  <span className="fia-step__n" aria-hidden="true">
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+                  <h3 className="fia-step__title">{t(`steps.items.${key}.title`)}</h3>
+                  <p className="fia-step__price">{t(`steps.items.${key}.price`)}</p>
+                  <p className="fia-step__text">{t(`steps.items.${key}.text`)}</p>
+                </li>
+              ))}
+            </ol>
+            <div className="btn-row fia-pricing__cta">
+              <a className="btn btn--primary" href="#contact">
+                {t('cta')}
+              </a>
             </div>
           </div>
         </section>
