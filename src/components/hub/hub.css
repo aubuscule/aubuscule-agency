@@ -132,7 +132,7 @@
 }
 
 @media (max-width: 899px) {
-    .hub-hero { gap: var(--sp-5); padding: var(--sp-9) var(--sp-6) var(--sp-7); }
+  .hub-hero { gap: var(--sp-5); padding: var(--sp-9) var(--sp-6) var(--sp-7); }
   .hub-mark-svg { width: 72px; height: 72px; }
   .hub-h1 { font-size: 40px; }
   .hub-cards { max-width: 100%; padding: 0 var(--sp-6) var(--sp-9); }
@@ -144,7 +144,7 @@
 }
 
 @media (max-width: 479px) {
-    .hub-hero { padding: var(--sp-6) var(--sp-5) var(--sp-5); }
+  .hub-hero { padding: var(--sp-6) var(--sp-5) var(--sp-5); }
   .hub-h1 { font-size: 32px; }
   .hub-mark-svg { width: 56px; height: 56px; }
   .hub-cards { max-width: 100%; padding: 0; }
