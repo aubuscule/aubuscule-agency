@@ -19,9 +19,11 @@
     "themeLight": "Activeer lichte modus",
     "themeDark": "Activeer donkere modus",
     "products": "Producten",
-    "dev": "Engineering & Dev",
+    "dev": "Ontwikkeling",
     "contact": "Contact",
-    "contactCta": "Vertel over uw project"
+    "contactCta": "Vertel over uw project",
+    "design": "Design",
+    "automation": "Automation"
   },
   "footer": {
     "tagline": "We leveren geen projecten op. We verduidelijken een nood, bouwen een oplossing, geven de sleutels door.",

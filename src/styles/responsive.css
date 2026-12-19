@@ -13,6 +13,7 @@
 
   /* Swap top text links for the bottom tab bar */
   .nav-links { display: none; }
+  .nav-contact { display: none; }
   .tabbar { display: block; }
   /* Keep page content clear of the fixed bottom bar */
   body { padding-bottom: calc(58px + env(safe-area-inset-bottom)); }

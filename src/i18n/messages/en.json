@@ -19,9 +19,11 @@
     "themeLight": "Activate light mode",
     "themeDark": "Activate dark mode",
     "products": "Products",
-    "dev": "Engineering & Dev",
+    "dev": "Development",
     "contact": "Contact",
-    "contactCta": "Talk about your project"
+    "contactCta": "Talk about your project",
+    "design": "Design",
+    "automation": "Automation"
   },
   "footer": {
     "tagline": "We don't deliver projects. We clarify a need, build a solution, hand over the keys.",
