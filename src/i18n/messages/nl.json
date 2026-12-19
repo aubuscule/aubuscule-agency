@@ -506,134 +506,113 @@
   },
   "dev": {
     "meta": {
-      "title": "Software op maat & Automatisering",
-      "description": "Multiplatform applicaties, webtools en workflow-automatisering om uw dagelijkse werking te vereenvoudigen.",
-      "ogDescription": "Softwareontwikkeling op maat, multiplatform apps en procesautomatisering."
+      "title": "Software op maat en apps",
+      "description": "Ik ontwikkel software en apps op maat voor Windows, macOS, Linux en het web. Eén behoefte, één oplossing, de sleutels overgedragen.",
+      "ogDescription": "Software en apps op maat voor Windows, macOS, Linux en het web, en koppelingen tussen uw tools."
     },
     "hero": {
-      "eyebrow": "Software op maat & Automatisering",
-      "h1": "Nuttige software, gebouwd voor uw dagelijkse werk.",
-      "sub": "Wij bouwen <bold>applicaties voor Windows, macOS en Linux, webtools en gegevenskoppelingen</bold> om uw processen te stroomlijnen, zonder overbodige complexiteit.",
-      "ctaShowcase": "Bekijk projecten",
+      "eyebrow": "Ontwikkeling op maat",
+      "h1": "Ik schrijf de tools die niemand verkoopt.",
+      "sub": "Ik bouw <bold>apps voor Windows, macOS en Linux, webtools en datakoppelingen</bold> voor wanneer u meer tijd kwijt bent aan het omzeilen van software dan aan het werken ermee.",
+      "ctaShowcase": "Bekijk het werk",
       "ctaCall": "Plan een gesprek"
     },
-    "principles": {
-      "eyebrow": "Werkprincipes",
-      "h2": "Hoe we code benaderen",
-      "lead": "Enkele eenvoudige regels, gevormd door twintig jaar software-engineering en design.",
-      "items": {
-        "kiss": {
-          "num": "01",
-          "title": "KISS — Eerst eenvoudig houden",
-          "text": "De eenvoudigste oplossing is meestal de meest robuuste. We vermijden overbodige abstracties wanneer heldere functies volstaan."
-        },
-        "components": {
-          "num": "02",
-          "title": "Modulaire componenten",
-          "text": "Opsplitsen in kleine, onafhankelijke modules. Elk onderdeel heeft één duidelijke taak, waardoor code makkelijk te testen en aan te passen is zonder de rest te breken."
-        },
-        "noSurprises": {
-          "num": "03",
-          "title": "Geen verrassingen",
-          "text": "Leesbare code boven slimme trucjes. Als de implementatie bij de eerste lezing niet vanzelfsprekend is, moet ze herschreven worden."
-        },
-        "yagni": {
-          "num": "04",
-          "title": "YAGNI — Geen speculatie",
-          "text": "We bouwen niet voor hypothetische behoeften over zes maanden. We lossen het probleem van vandaag op en passen aan wanneer de vereisten evolueren."
-        },
-        "lean": {
-          "num": "05",
-          "title": "Korte iteraties",
-          "text": "Een werkende versie in enkele dagen wint het altijd van een lange theoretische specificatie. We testen snel in reële omstandigheden en verfijnen daarna."
-        },
-        "openSource": {
-          "num": "06",
-          "title": "Open & duurzame formaten",
-          "text": "Eenvoudige, stabiele bestandsformaten (SQLite, JSON, Markdown). U behoudt de volledige eigendom over uw code en data, zonder vendor lock-in."
-        }
-      }
-    },
     "domains": {
-      "eyebrow": "Diensten",
-      "h2": "Wat we bouwen",
-      "lead": "Gerichte softwareoplossingen wanneer standaardpakketten te rigide of niet afgestemd zijn op uw werkwijze.",
+      "eyebrow": "Vakmanschap",
+      "h2": "Wat ik bouw",
+      "lead": "Voor wanneer standaardsoftware te stroef is voor uw manier van werken.",
       "items": {
         "desktop": {
           "num": "01",
-          "title": "Multiplatform desktop-apps",
-          "desc": "Snelle desktopsoftware voor Windows, macOS en Linux. Start direct op, werkt offline en integreert naadloos met lokale bestanden of apparatuur."
+          "title": "Desktop-apps",
+          "desc": "Software voor Windows, macOS en Linux die meteen opstart, offline werkt en rechtstreeks met uw bestanden of apparatuur praat."
         },
         "web": {
           "num": "02",
-          "title": "Webapplicaties & interne tools op maat",
-          "desc": "Heldere, snelle interne tools en portals afgestemd op uw bedrijf, met snelle en betrouwbare hosting."
+          "title": "Webapps en tools",
+          "desc": "Snelle webinterfaces die u meteen onder de knie hebt, om uw bedrijfsgegevens te beheren. Hosting inbegrepen."
         },
         "automation": {
           "num": "03",
-          "title": "Workflow-automatisering",
-          "desc": "Koppelingen tussen uw bestaande tools (bestanden, databases, spreadsheets, API’s) om repetitief knip- en plakwerk te elimineren."
+          "title": "Automatiseringen",
+          "desc": "Koppelingen tussen uw tools (bestanden, databases, spreadsheets, API’s) zodat het knip- en plakwerk stopt."
         },
         "documents": {
           "num": "04",
           "title": "Documentgeneratie",
-          "desc": "Geautomatiseerde generatie van interactieve pdf’s, planningen of technische visualisaties rechtstreeks vanuit uw ruwe gegevens."
+          "desc": "Interactieve pdf’s, planningen, visualisaties of technische kaarten, gemaakt uit uw ruwe gegevens."
         }
       }
     },
-    "why": {
-      "eyebrow": "Waarom software op maat",
-      "h2": "Wat het verandert in de praktijk",
-      "lead": "Wanneer u meer tijd besteedt aan het omzeilen van softwarebeperkingen dan aan uw eigenlijke werk.",
-      "items": {
-        "fit": {
+    "process": {
+      "eyebrow": "Werkwijze",
+      "h2": "Eén behoefte, één oplossing, de sleutels overgedragen",
+      "lead": "Ik vertrek van wat u afremt, bouw de tool en geef u daarna de code en de gegevens. U hangt daarna niet van mij af.",
+      "steps": {
+        "s1": {
           "num": "01",
-          "title": "Afgestemd op uw workflow",
-          "text": "De software spreekt uw taal en volgt uw logica, in plaats van u in een keurslijf te dwingen."
+          "title": "De behoefte",
+          "text": "U toont mij wat vandaag vastloopt. Samen met u bepaal ik de kleinste versie die u echt helpt."
         },
-        "noRent": {
+        "s2": {
           "num": "02",
-          "title": "Geen abonnementskosten per gebruiker",
-          "text": "U betaalt de ontwikkeling eenmalig, zonder een steeds oplopende factuur bij elke nieuwe medewerker."
+          "title": "De oplossing",
+          "text": "Ik lever snel een eerste werkende versie, en u test die met uw echte gegevens."
         },
-        "time": {
+        "s3": {
           "num": "03",
-          "title": "Minder manuele taken",
-          "text": "Dagelijkse berekeningen, exports en overdrachten draaien betrouwbaar op de achtergrond zonder menselijke fouten."
+          "title": "De sleutels",
+          "text": "Ik installeer de tool, leg uit hoe hij werkt en geef u de volledige broncode."
+        }
+      }
+    },
+    "principles": {
+      "eyebrow": "Principes",
+      "h2": "Hoe ik code schrijf",
+      "lead": "Een paar regels uit twintig jaar ontwikkeling en design.",
+      "items": {
+        "kiss": {
+          "num": "01",
+          "title": "KISS: eerst eenvoudig",
+          "text": "De eenvoudigste oplossing is meestal de stevigste. Ik stapel geen lagen als een paar heldere functies volstaan."
         },
-        "control": {
+        "components": {
+          "num": "02",
+          "title": "Losse modules",
+          "text": "Ik deel de code op in kleine modules met elk één taak. U kunt er één testen of aanpassen zonder elders iets te breken."
+        },
+        "noSurprises": {
+          "num": "03",
+          "title": "Geen verrassingen",
+          "text": "Leesbare code boven slimme trucjes. Als een functie niet bij de eerste lezing duidelijk is, herschrijf ik ze."
+        },
+        "yagni": {
           "num": "04",
-          "title": "U behoudt de controle",
-          "text": "Geen plotse vendor-updates die de interface omgooien of functies schrappen waar u dagelijks op rekent."
+          "title": "YAGNI: niets op voorhand",
+          "text": "Ik bouw niet wat over zes maanden misschien nodig is. Ik los de behoefte van vandaag op en pas aan wanneer ze verandert."
+        },
+        "lean": {
+          "num": "05",
+          "title": "Korte stappen",
+          "text": "Een bruikbare eerste versie in een paar dagen is beter dan een lang lastenboek. Ik test snel in de praktijk en stuur dan bij."
+        },
+        "openSource": {
+          "num": "06",
+          "title": "Open formaten",
+          "text": "SQLite, JSON, Markdown: eenvoudige, stabiele formaten. U houdt de code en de gegevens, zonder abonnement dat u vasthoudt."
         }
       }
     },
     "showcase": {
       "eyebrow": "Realisaties",
-      "h2": "Productiesystemen & tools",
-      "lead": "Enkele voorbeelden van door Aubuscule gebouwde tools, ontstaan uit concrete noden.",
+      "h2": "Tools die in gebruik zijn",
+      "lead": "Ik heb ze ontworpen en gebouwd vanuit echte behoeften, op het podium, op een tablet of aan het bureau.",
       "items": {
-        "aubuscores": {
-          "num": "01",
-          "title": "Aubuscores",
-          "type": "Desktop App · Linux / Wayland",
-          "summary": "Desktop partituurbegeleider voor MobileSheets. Vloeiende rendering, podium-donkere modus en ondersteuning voor bluetooth-pedalen.",
-          "tags": [
-            "Rust",
-            "Tauri",
-            "TypeScript",
-            "SQLite",
-            "Wayland"
-          ],
-          "linkText": "Koop op Gumroad",
-          "linkHref": "https://aubuscule.gumroad.com/l/aubuscores",
-          "external": true
-        },
         "remplate": {
-          "num": "02",
+          "num": "01",
           "title": "Remplate",
-          "type": "macOS App · reMarkable Tablets",
-          "summary": "Mac-applicatie om eigen sjablonen draadloos via wifi op reMarkable-tablets te installeren zonder systeembestanden te wijzigen.",
+          "type": "macOS-app · reMarkable-tablets",
+          "summary": "Een app om uw eigen sjablonen via wifi op een reMarkable-tablet te zetten, zonder aan systeembestanden te komen.",
           "tags": [
             "macOS",
             "Tauri",
@@ -645,11 +624,27 @@
           "linkHref": "/products/remplate",
           "external": false
         },
-        "tourPlanner": {
+        "aubuscores": {
+          "num": "02",
+          "title": "Aubuscores",
+          "type": "Desktop-app · Linux / Wayland",
+          "summary": "Een partituurlezer gekoppeld aan MobileSheets: meteen beeld, een donkere modus voor het podium, bladzijden omslaan met een bluetooth-pedaal.",
+          "tags": [
+            "Rust",
+            "Tauri",
+            "TypeScript",
+            "SQLite",
+            "Wayland"
+          ],
+          "linkText": "Koop op Gumroad",
+          "linkHref": "https://aubuscule.gumroad.com/l/aubuscores",
+          "external": true
+        },
+        "detour": {
           "num": "03",
           "title": "Detour",
-          "type": "Web App & Geospatiale Routing",
-          "summary": "Tourplanner voor de zalen die je al kent: plan de route en zie welke op de weg liggen, en welke er net naast.",
+          "type": "Webapp · Geospatiale routing",
+          "summary": "Een tourplanner voor de zalen die u al kent: teken de route en zie welke op de weg liggen, en welke er net naast.",
           "tags": [
             "Ruby on Rails",
             "Hotwire",
@@ -663,42 +658,26 @@
         "einkPlanner": {
           "num": "04",
           "title": "Aubuscule E-Ink Planner",
-          "type": "Vectoriële Documentgenerator",
-          "summary": "Generator van interactieve vectoriële pdf-planners met klikbare tabbladen, geoptimaliseerd voor e-ink schermen.",
+          "type": "Generator van vectordocumenten",
+          "summary": "Planners en notitieboeken als vector-pdf, met klikbare links, gemaakt voor e-inkschermen.",
           "tags": [
             "Python",
             "Typst",
-            "Vector PDF",
+            "Vector-pdf",
             "E-Ink"
           ],
-          "linkText": "Contact voor meer info",
-          "linkHref": "#contact",
+          "linkText": "Nog niet online. Ik toon hem u graag in een gesprek.",
+          "linkHref": null,
           "external": false
         },
-        "epks": {
+        "zonesTonales": {
           "num": "05",
-          "title": "Aubuscule EPKs",
-          "type": "Webplatform & Snelle Hosting",
-          "summary": "Elektronische persmappen voor artiesten en muzikanten, gebouwd om binnen 50 ms te laden op mobiel en desktop.",
-          "tags": [
-            "Snelle CDN",
-            "Bun",
-            "Static",
-            "Performance"
-          ],
-          "linkText": "Platform verkennen",
-          "linkHref": "https://epk.aubuscule.com",
-          "external": true
-        },
-        "harmony": {
-          "num": "06",
-          "title": "Harmonische Compositietabellen",
-          "type": "Algoritmische Tool & Muziekrendering",
-          "summary": "Vectoriële rekenmodule voor het berekenen en visualiseren van akkoordprogressies en harmonische modulaties.",
+          "title": "Zones Tonales",
+          "type": "Interactieve pdf · Muzikale harmonie",
+          "summary": "Compositietabellen die akkoordprogressies en modulaties in alle toonaarden tonen. Ik schreef de tool die ze tekent, op basis van de methode van Alexandre Furnelle.",
           "tags": [
             "Node.js",
             "SVG",
-            "Muziektheorie",
             "PDF"
           ],
           "linkText": "Ontdek Zones Tonales",
@@ -707,54 +686,12 @@
         }
       }
     },
-    "process": {
-      "eyebrow": "Werkwijze",
-      "h2": "Hoe we samenwerken",
-      "lead": "Een directe, transparante aanpak zonder bureaucratie.",
-      "steps": {
-        "s1": {
-          "num": "01",
-          "title": "Afstemming & afbakening",
-          "text": "We brengen uw knelpunten in kaart en bepalen samen de minimale nuttige scope."
-        },
-        "s2": {
-          "num": "02",
-          "title": "Snel prototype",
-          "text": "Een eerste werkende versie, snel opgeleverd om direct met uw echte data te testen."
-        },
-        "s3": {
-          "num": "03",
-          "title": "Oplevering & overdracht",
-          "text": "Installatie, heldere uitleg en volledige overdracht van de broncode."
-        }
-      }
-    },
     "contact": {
       "eyebrow": "Contact",
-      "h2": "Een softwareproject of automatisering?",
-      "lead": "Vertel ons wat uw werking vertraagt of welke tool u nodig heeft. We reageren binnen 48 uur om te bekijken of maatwerk zinvol is.",
-      "emailLabel": "Stuur ons rechtstreeks een e-mail",
-      "githubLabel": "GitHub-organisatie",
-      "callLabel": "Gesprek",
-      "callValue": "Plan een gesprek",
-      "form": {
-        "nameLabel": "Uw naam of organisatie",
-        "emailLabel": "Uw e-mailadres",
-        "typeLabel": "Type project",
-        "typeOptions": {
-          "desktop": "Desktop applicatie (Windows / Mac / Linux)",
-          "web": "Webapplicatie of portaal op maat",
-          "automation": "Workflow-automatisering & integratie",
-          "document": "Documentgeneratie of visualisaties",
-          "audit": "Audit & modernisering van bestaande tool"
-        },
-        "messageLabel": "Beschrijf uw nood of knelpunten",
-        "messagePlaceholder": "Vertel ons over uw huidige werkwijze en het gewenste resultaat...",
-        "submit": "Aanvraag versturen",
-        "notice": "Reactie binnen 48 uur · Vrijblijvend",
-        "successTitle": "Uw aanvraag is klaar",
-        "successSub": "Uw e-mailprogramma opent met het vooraf ingevulde bericht."
-      }
+      "h2": "Software te bouwen, of een tool die u afremt?",
+      "lead": "Vertel me wat u vertraagt of welke tool u zou willen hebben. Ik bespreek het met u in een gesprek en zeg u eerlijk of maatwerk de moeite loont.",
+      "emailLabel": "Schrijf me rechtstreeks",
+      "githubLabel": "GitHub-organisatie"
     }
   },
   "epk": {

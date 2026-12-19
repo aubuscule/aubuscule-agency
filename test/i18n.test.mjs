@@ -38,3 +38,22 @@ test('i18n: accueil sans studio, trois piliers', () => {
     for (const k of ['dev', 'design', 'automation']) assert.equal(m.home.pillars[k].label, m.nav[k], `${l} ${k}`)
   }
 })
+
+test('i18n: /dev réalisations et méta', () => {
+  for (const l of LOCALES) {
+    const d = load(l).dev
+    assert.deepEqual(Object.keys(d.showcase.items), ['remplate', 'aubuscores', 'detour', 'einkPlanner', 'zonesTonales'], l)
+    assert.equal(d.showcase.items.aubuscores.linkHref, 'https://aubuscule.gumroad.com/l/aubuscores')
+    assert.equal(d.showcase.items.detour.linkHref, 'https://detour.aubuscule.com')
+    assert.equal(d.showcase.items.remplate.linkHref, '/products/remplate')
+    assert.equal(d.showcase.items.zonesTonales.linkHref, '/products/zones-tonales')
+    assert.equal(d.showcase.items.einkPlanner.linkHref, null)
+    assert.equal(d.contact.form, undefined, l)
+    assert.equal(d.why, undefined, l)
+    // Voix : la page parle au « je », plus au « nous » / « we » / « wij ».
+    assert.doesNotMatch(JSON.stringify(d), { fr: /\b[Nn]ous\b/, en: /\b(we|We|our|Our)\b/, nl: /\b(wij|Wij|we|We|ons|onze)\b/ }[l], l)
+  }
+  assert.equal(load('fr').dev.meta.title, 'Logiciel sur mesure et applications')
+  assert.equal(load('en').dev.meta.title, 'Custom software and apps')
+  assert.equal(load('nl').dev.meta.title, 'Software op maat en apps')
+})
