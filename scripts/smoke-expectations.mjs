@@ -118,34 +118,33 @@ expectations.push(
 // Lot 4 : page /design, reliée depuis le menu et l'accueil, Transversale toujours affiché
 const designTitle = { fr: 'Identité visuelle, logo et site web', en: 'Visual identity, logo and website', nl: 'Visuele identiteit, logo en website' }
 const designH1 = {
-  fr: 'On dessine ce que les gens voient de votre projet avant de vous rencontrer.',
-  en: 'We design what people see of your project before they meet you.',
-  nl: 'We ontwerpen wat mensen van uw project zien voordat ze u ontmoeten.',
+  fr: 'On dessine votre identité.',
+  en: 'We design your identity.',
+  nl: 'We ontwerpen uw identiteit.',
 }
+const designPrice = { fr: 'À\u00a0partir\u00a0de\u00a0600', en: 'From\u00a0600', nl: 'Vanaf\u00a0600' }
 expectations.push(
   ...['fr', 'en', 'nl'].map((l) =>
     ok(`/${l}/design`, {
       label: '/design',
       contains: [
         `<title>${designTitle[l]}`,
-        'https://epk.aubuscule.com/shale/',
-        'https://epk.aubuscule.com/just-two-lads/',
-        'href="https://epk.aubuscule.com"',
-        '/img/eric.jpg',
-        '/img/shale-epk.jpg',
-        'just-two-lads-epk',
+        '/img/sheet/gaffer-affiche.webp',
+        '/img/sheet/place-libre-affiche.webp',
+        '/img/remplate-app.webp',
+        '/products/remplate',
+        '/products/zones-tonales',
         menu[l][3],
         `rel="canonical" href="https://www.aubuscule.com/${l}/design"`,
         `hrefLang="nl" href="https://www.aubuscule.com/nl/design"`,
         '"provider":{"@id":"https://www.aubuscule.com/#organization"}',
-        '"employee":{"@type":"Person","name":"Éric"',
-        '600',
+        designPrice[l],
         'Transversale',
       ],
       match: [new RegExp(`<h1[^>]*>${designH1[l].replace(/\./g, '\\.')}</h1>`), activeLink(`/${l}/design`)],
-      // Transversale is always shown: the card and the four-route sheet are in the HTML.
-      notMatch: [/<form/],
-      count: [{ pattern: /class="dev-project-card"/g, n: 5 }, { pattern: /class="card design-offer-card"/g, n: 3 }],
+      // Transversale is always shown as the four-route sheet. No sound offer, no Éric, no EPK site or link.
+      notMatch: [/<form/, /epk\.aubuscule\.com/i, /eric\.jpg|"employee"|Éric/, /\bEPK\b|clip|\bmix\b|mastering|audio|vid[eé]o|geluid/i, /gaffer-carte|place-libre-mark/],
+      count: [{ pattern: /class="dev-project-card"/g, n: 2 }, { pattern: /class="card design-offer-card"/g, n: 2 }, { pattern: /class="design-sheet-card"/g, n: 4 }, { pattern: /class="design-flow-step"/g, n: 5 }],
     }),
   ),
   ...['/fr', '/fr/dev', '/en/automation-ai'].map((p) =>

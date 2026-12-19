@@ -1,8 +1,8 @@
 /* ==========================================================================
    Aubuscule — Design pillar
    Builds on dev.css (hero, sections, project cards, contact). Only the
-   design-specific grids and cards live here, plus the team card and the
-   testimonials, which moved from agency.css.
+   design-specific grids and cards live here, plus the testimonials, which
+   moved from agency.css.
    ========================================================================== */
 
 /* Hero: the mark with its construction circles */
@@ -42,7 +42,7 @@
 /* Offers */
 .design-offers-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: var(--sp-6);
   list-style: none;
   align-items: start;
@@ -96,122 +96,35 @@
   color: var(--ink-soft);
 }
 
-/* Work: cards two by two; with Transversale shown (five cards) the last one spans the row */
+/* Work: two product cards side by side, the capture on the card's own ground */
 .design-work-grid {
-  grid-template-columns: repeat(2, 1fr);
   gap: var(--sp-6);
-}
-
-.design-work-grid--5 > li:last-child {
-  grid-column: 1 / -1;
 }
 
 .design-work-grid .dev-project-visual {
   min-height: 0;
-  aspect-ratio: 16 / 10;
-}
-
-.design-work-grid .dev-project-visual svg {
-  max-width: 100%;
-  height: auto;
-}
-
-.design-work-shale {
+  aspect-ratio: 842 / 595; /* the Zones Tonales cover, shown whole */
   padding: 0;
 }
 
-.design-work-shale img {
+.design-work-shot img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top;
 }
 
-.design-brand-sheet {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-7);
-  color: var(--accent);
-  --mark-color: var(--accent);
+/* The Remplate capture is a window with its own margin: show it whole */
+.design-work-shot--remplate {
+  padding: var(--sp-4);
 }
 
-.design-brand-mark {
-  width: 84px;
-  height: 84px;
-  flex: none;
+.design-work-shot--remplate img {
+  object-fit: contain;
+  object-position: center;
 }
 
-.design-brand-swatches {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-2);
-  list-style: none;
-}
-
-.design-brand-swatch {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-2_5);
-  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.06em;
-  color: var(--ink-soft);
-}
-
-.design-brand-glyph {
-  width: 18px;
-  text-align: center;
-  font-size: 13px;
-  letter-spacing: 0;
-  color: var(--ink);
-  flex: none;
-}
-
-.design-brand-chip {
-  width: 18px;
-  height: 18px;
-  border-radius: 2px;
-  border: 1px solid var(--hairline);
-  flex: none;
-}
-
-/* Collaborator */
-.design-collaborator .person-card {
-  max-width: 760px;
-}
-
-.team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-6); list-style: none; }
-.person-card { padding: var(--sp-6); display: flex; gap: var(--sp-6); align-items: stretch; }
-.person-photo-col { width: 168px; flex: none; }
-.person-photo {
-  width: 168px; height: 210px;
-  border-radius: 2px; overflow: hidden;
-  position: relative;
-}
-.person-photo-img {
-  object-fit: cover;
-  filter: grayscale(1);
-  transition: filter 0.4s ease;
-}
-.person-card:hover .person-photo-img { filter: grayscale(0); }
-.person-info {
-  flex: 1; min-width: 0;
-  display: flex; flex-direction: column; gap: var(--sp-3_5); padding-top: 2px;
-}
-.person-role { margin-bottom: 5px; }
-.person-name { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; line-height: 1; }
-.person-bio { font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
-.person-specs { margin-top: auto; display: flex; flex-direction: column; gap: var(--sp-2); }
-.person-specs-label { color: var(--ink-faint); }
-.tag-row { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; }
-.tag {
-  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
-  font-size: 11.5px; letter-spacing: 0.02em;
-  color: var(--ink); border: 1px solid var(--hairline);
-  border-radius: 2px; padding: 5px 9px; line-height: 1;
-}
-
-.testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-5); list-style: none; }
+.testimonials-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-5); list-style: none; }
 .testimonial-card { padding: var(--sp-7); display: flex; flex-direction: column; gap: var(--sp-5); justify-content: space-between; }
 .testimonial-quote { font-style: italic; font-size: 15.5px; line-height: 1.6; color: var(--quote); }
 .testimonial-footer { display: flex; align-items: center; gap: var(--sp-3); margin-top: var(--sp-2); }
@@ -236,56 +149,261 @@
 }
 
 @media (max-width: 719px) {
-  .team-grid { grid-template-columns: 1fr; }
-  .person-card { flex-direction: column; gap: var(--sp-5); }
-  .person-photo-col { width: 100%; }
-  .person-photo { width: 100%; height: 220px; }
-
   .testimonials-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 479px) {
   .design-hero-figure { display: none; }
-  .design-brand-sheet { gap: var(--sp-5); }
-  .design-brand-mark { width: 72px; height: 72px; }
-
-  .person-photo { height: 180px; }
-  .person-name { font-size: 22px; }
 }
 
-/* Identity process: five steps in a column, number beside the text */
-.design-process-list {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-4);
+/* Identity process: five steps as a flow. A dashed line runs from node to node; each step has a drawing.
+   Desktop: the line is a spine in the middle and the steps alternate sides. Phone: the line runs down the left edge. */
+.design-flow {
+  --flow-node: 32px;
+  --flow-pad: var(--sp-6);
   list-style: none;
-  max-width: 780px;
+  max-width: 980px;
+  margin: 0 auto;
 }
 
-.design-process-step {
-  flex-direction: row;
-  align-items: baseline;
-  gap: var(--sp-6);
-  padding: var(--sp-6) var(--sp-7);
+.design-flow-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 56px 1fr;
+  grid-template-areas: 'visual node body';
+  align-items: center;
+  padding: var(--flow-pad) 0;
 }
 
-.design-process-body {
+.design-flow-step:nth-child(even) {
+  grid-template-areas: 'body node visual';
+}
+
+/* The spine: one segment into the node, one out of it */
+.design-flow-step::before,
+.design-flow-step::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  width: 0;
+  border-left: 1.5px dashed var(--ink-faint);
+}
+
+.design-flow-step::before {
+  top: 0;
+  bottom: calc(50% + var(--flow-node) / 2);
+}
+
+.design-flow-step::after {
+  top: calc(50% + var(--flow-node) / 2);
+  bottom: 0;
+}
+
+.design-flow-step:first-child::before,
+.design-flow-step:last-child::after {
+  display: none;
+}
+
+/* Arrowhead just above the node, so the line reads as a direction */
+.design-flow-chev {
+  position: absolute;
+  left: 50%;
+  bottom: calc(50% + var(--flow-node) / 2 + 2px);
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  border-right: 1.5px solid var(--ink-faint);
+  border-bottom: 1.5px solid var(--ink-faint);
+  transform: rotate(45deg);
+}
+
+.design-flow-step:first-child .design-flow-chev {
+  display: none;
+}
+
+.design-flow-node {
+  grid-area: node;
+  z-index: 1;
+  justify-self: center;
+  width: var(--flow-node);
+  height: var(--flow-node);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-radius: 2px;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.design-flow-visual {
+  grid-area: visual;
+  height: 190px;
+  padding: var(--sp-4);
+  background: var(--surface);
+  border: 1px solid var(--hairline-soft);
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
+}
+
+.design-flow-visual svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.design-flow-body {
+  grid-area: body;
   display: flex;
   flex-direction: column;
   gap: var(--sp-2);
   min-width: 0;
+  padding: 0 var(--sp-2);
 }
 
-@media (max-width: 479px) {
-  .design-process-step {
-    flex-direction: column;
-    gap: var(--sp-2);
-    padding: var(--sp-5);
+.design-flow-tag {
+  color: var(--ink-faint);
+}
+
+/* Even rows put the text on the left: it hugs the spine, right-aligned */
+.design-flow-step:nth-child(even) .design-flow-body {
+  text-align: right;
+}
+
+/* Drawing vocabulary: tokens only, so the light and dark themes both work */
+.design-flow-visual svg * {
+  vector-effect: none;
+}
+
+.design-flow-visual .fl-paper {
+  fill: var(--bg);
+  stroke: var(--ink-soft);
+  stroke-width: 1.5;
+}
+
+.design-flow-visual .fl-keep {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.design-flow-visual .fl-faint {
+  stroke: var(--ink-faint);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+
+.design-flow-visual .fl-soft {
+  fill: var(--hairline);
+}
+
+.design-flow-visual .fl-dot {
+  fill: var(--accent);
+}
+
+.design-flow-visual .fl-fill-acc {
+  fill: var(--accent);
+  stroke: var(--accent);
+  stroke-width: 1.5;
+}
+
+.design-flow-visual .fl-dot-inv {
+  fill: var(--accent-fg);
+}
+
+.design-flow-visual .fl-line-inv {
+  stroke: var(--accent-fg);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+
+.design-flow-visual .fl-cross,
+.design-flow-visual .fl-tick,
+.design-flow-visual .fl-arrow,
+.design-flow-visual .fl-stroke-acc,
+.design-flow-visual .fl-badge-mark {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.design-flow-visual .fl-cross { stroke: var(--ink-mute); }
+.design-flow-visual .fl-tick { stroke: var(--accent); }
+.design-flow-visual .fl-arrow { stroke: var(--accent); stroke-width: 1.75; }
+.design-flow-visual .fl-stroke-acc { stroke: var(--accent); stroke-width: 3; }
+.design-flow-visual .fl-badge { fill: var(--accent); }
+.design-flow-visual .fl-badge-mark { stroke: var(--accent-fg); }
+
+.design-flow-visual .fl-bubble {
+  fill: var(--accent);
+}
+
+.design-flow-visual .fl-glyph {
+  fill: var(--accent-fg);
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.design-flow-visual .fl-link {
+  fill: none;
+  stroke: var(--ink-faint);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 3;
+}
+
+@media (max-width: 899px) {
+  .design-flow-step,
+  .design-flow-step:nth-child(even) {
+    grid-template-columns: 44px 1fr;
+    grid-template-areas:
+      'node visual'
+      '. body';
+    align-items: start;
+    row-gap: var(--sp-4);
+    column-gap: var(--sp-3);
   }
-}
 
-.design-process-step .dev-process-num {
-  flex: 0 0 2ch;
+  /* The spine moves to the left edge, through the node centre */
+  .design-flow-step::before,
+  .design-flow-step::after {
+    left: calc(var(--flow-node) / 2);
+  }
+
+  .design-flow-step::before {
+    bottom: auto;
+    height: var(--flow-pad);
+  }
+
+  .design-flow-step::after {
+    top: calc(var(--flow-pad) + var(--flow-node));
+  }
+
+  .design-flow-chev {
+    left: calc(var(--flow-node) / 2);
+    bottom: auto;
+    top: calc(var(--flow-pad) - 11px);
+  }
+
+  .design-flow-node {
+    justify-self: start;
+  }
+
+  .design-flow-visual {
+    height: 170px;
+  }
+
+  .design-flow-step:nth-child(even) .design-flow-body {
+    text-align: left;
+  }
+
+  .design-flow-body {
+    padding: 0;
+  }
 }
 
 /* Identity sheet: four routes on a grid, logo on a fixed light board, then the capture in use */
@@ -335,6 +453,14 @@
   height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
+}
+
+/* Posters are portrait: shown whole on the card's own ground, in a taller frame */
+.design-sheet-shot--poster img {
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  padding: var(--sp-5) 0;
+  background: var(--bg);
 }
 
 .design-sheet-shot figcaption {

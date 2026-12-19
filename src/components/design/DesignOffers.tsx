@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl'
 
-const OFFER_KEYS = ['identity', 'site', 'av'] as const
+const OFFER_KEYS = ['identity', 'site'] as const
 
 export function DesignOffers() {
   const t = useTranslations('design.offers')

@@ -61,15 +61,24 @@ test('i18n: /dev réalisations et méta', () => {
 test('i18n: /design', () => {
   for (const l of LOCALES) {
     const d = load(l).design
-    assert.deepEqual(Object.keys(d.offers).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['identity', 'site', 'av'], l)
-    assert.deepEqual(Object.keys(d.work).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['branding', 'transversale', 'shale', 'justTwoLads', 'epks'], l)
+    assert.deepEqual(Object.keys(d.offers).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['identity', 'site'], l)
+    assert.deepEqual(Object.keys(d.work).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['remplate', 'zonesTonales'], l)
     assert.deepEqual(Object.keys(d.process.steps), ['s1', 's2', 's3', 's4', 's5'], l)
-    assert.equal(d.work.justTwoLads.title, 'Just Two Lads', l)
-    assert.doesNotMatch(JSON.stringify(d), /The Two Lads/, l)
     assert.deepEqual(Object.keys(d.sheet.routes), ['trait', 'gaffer', 'placeLibre', 'strates'], l)
-    assert.equal(d.collaborator.name, 'Éric', l)
-    // L'offre une page garde le prix de l'ancienne page /epk.
-    assert.equal(d.offers.site.price, '600 €', l)
+    // Plus de collaborateur son, plus d'offre audio-vidéo : /design ne parle que d'image.
+    assert.equal(d.collaborator, undefined, l)
+    assert.deepEqual(Object.keys(d.process.steps.s1), ['num', 'title', 'text', 'tag'], l)
+    assert.doesNotMatch(
+      JSON.stringify(d) + JSON.stringify(load(l).home.pillars.design) + JSON.stringify(load(l).testimonials),
+      /\bEPK|clip|\bmix|mastering|audio|vid[eé]o|Éric|geluid|opname|epk\.aubuscule|studio/i,
+      l,
+    )
+    assert.deepEqual(Object.keys(load(l).testimonials.roles), ['yovanny', 'guy', 'rakel', 'fabrice'], l)
+    // Le prix de l'offre une page est un « à partir de » : on garde le montant de base, plus de prix fixe.
+    assert.match(d.offers.site.price, { fr: /^À\u00a0partir\u00a0de\u00a0600\u00a0€$/, en: /^From\u00a0600\u00a0€$/, nl: /^Vanaf\u00a0600\u00a0€$/ }[l], l)
+    assert.match(d.offers.site.turnaround, { fr: /^À\u00a0partir\u00a0de\u00a0deux\u00a0semaines/, en: /^From\u00a0two\u00a0weeks/, nl: /^Vanaf\u00a0twee\u00a0weken/ }[l], l)
+    // Pas de tiret cadratin dans les textes.
+    assert.doesNotMatch(JSON.stringify(d), /—/, l)
     // Les anciens namespaces d'/agency, /epk et /products sont retirés.
     for (const k of ['hero', 'services', 'team', 'contact', 'form', 'epk', 'products']) assert.equal(load(l)[k], undefined, `${l}.${k}`)
     assert.equal(load(l).nav.agency, undefined, l)

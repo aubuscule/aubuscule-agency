@@ -42,9 +42,9 @@ export async function generateMetadata({
 }
 
 const SERVICE_NAME: Record<string, string> = {
-  fr: 'Identité visuelle et audio-vidéo',
-  en: 'Visual identity, audio and video',
-  nl: 'Visuele identiteit, audio en video',
+  fr: 'Identité visuelle et site d’une page',
+  en: 'Visual identity and one-page website',
+  nl: 'Visuele identiteit en website van één pagina',
 }
 
 export default async function DesignLayout({
@@ -73,16 +73,7 @@ export default async function DesignLayout({
       addressCountry: 'BE',
     },
     provider: { '@id': `${SITE_URL}/#organization` },
-    // Éric works with us on audio and video (spec, section 6).
-    employee: { '@type': 'Person', name: 'Éric', jobTitle: 'Sound engineer, composer', image: `${SITE_URL}/img/eric.jpg` },
-    knowsAbout: [
-      'Visual Identity',
-      'Logo Design',
-      'One-Page Websites',
-      'Electronic Press Kits (EPK)',
-      'Mixing and Mastering',
-      'Music Video Production',
-    ],
+    knowsAbout: ['Visual Identity', 'Logo Design', 'One-Page Websites'],
   }
 
   return (
