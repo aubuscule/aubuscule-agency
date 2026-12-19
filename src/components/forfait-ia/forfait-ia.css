@@ -222,34 +222,11 @@ html:has(main.fia) .footer-bottom {
   gap: var(--sp-1_5);
 }
 
-.fia-float__label {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-2);
-  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
-  font-size: 13px;
-  color: var(--ink-mute);
-}
-
-.fia-float__label::before {
-  content: '';
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
-  animation: fia-breathe 2.4s ease-in-out infinite;
-}
-
 .fia-float__text {
   font-size: 16px;
   line-height: 1.4;
   font-weight: 500;
   color: var(--ink);
-}
-
-@keyframes fia-breathe {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.35; }
 }
 
 /* ---- The six tasks: the one flat ink-blue band ------------------------- */
@@ -515,14 +492,6 @@ html[data-theme='dark'] .fia-ic--band {
   font-size: 20px;
   line-height: 1.55;
   color: var(--ink-soft);
-}
-
-/* ---- Motion preference ------------------------------------------------ */
-
-@media (prefers-reduced-motion: reduce) {
-  .fia-float__label::before {
-    animation: none;
-  }
 }
 
 /* ---- Responsive (1023 / 719 / 479) ------------------------------------ */

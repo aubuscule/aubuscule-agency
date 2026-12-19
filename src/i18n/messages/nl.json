@@ -868,83 +868,82 @@
   "forfaitIa": {
     "meta": {
       "title": "AI-automatisering van de administratie voor dienstverlenende kmo’s",
-      "description": "Ik automatiseer wat uw team met de hand overtypt: e-mails, fiches, offertes. Voor dienstverlenende kmo’s van 20 tot 200 mensen in België. Een gratis gesprek, daarna een vaste prijs per automatisering."
+      "description": "Ik automatiseer wat uw team van de ene tool naar de andere overtikt, op de tools die u al gebruikt. Voor dienstverlenende kmo’s van 20 tot 200 mensen in België. Een gratis gesprek van 20 minuten, daarna een vaste prijs per automatisering."
     },
     "cta": "Plan een gesprek van 20 minuten",
     "hero": {
-      "kicker": "Forfait IA, door Boris Rorsvort",
-      "h1": "AI-automatisering van de administratie voor dienstverlenende kmo’s",
-      "lead": "E-mails gesorteerd, contactfiches aangevuld, offertes ingevuld: wat uw team met de hand overtypt, laat ik over aan een automatisering die op uw eigen tools aansluit. Een vaste prijs per automatisering, zonder verplicht abonnement.",
+      "kicker": "Forfait IA",
+      "h1": "AI-automatisering voor alles wat uw team met de hand overtikt",
+      "lead": "De datum van een evenement komt binnen per mail. Iemand tikt hem over in het rekenblad, en daarna nog eens in de offerte. Ik bouw de automatisering die dat traject in zijn plaats aflegt, op de tools die u al hebt. Voor dienstverlenende kmo’s van 20 tot 200 mensen: een vaste prijs per automatisering, zonder verplicht abonnement.",
       "honest": "Zie ik tijdens het gesprek geen winst, dan zeg ik het u en stoppen we daar.",
       "photoAlt": "Boris Rorsvort in een donker jasje, in een kantoor",
-      "floatLabel": "Draait al",
-      "floatText": "Twee van deze automatiseringen draaien al elke dag, bij mij en bij AF Booking (Fabrice Alleman)."
+      "floatText": "Twee van de voorbeelden hieronder draaien al elke dag: bij mij, en bij Fabrice Alleman van AF Booking."
     },
     "tasks": {
-      "h2": "Enkele voorbeelden van wat ik automatiseer.",
-      "h2Muted": "We vertrekken altijd van wat u tijd kost.",
+      "h2": "Wat ik automatiseer, bijvoorbeeld.",
+      "h2Muted": "Staat wat uw team tijd kost niet in de lijst, zeg het me dan tijdens het gesprek.",
       "items": {
         "mail": {
           "title": "E-mails sorteren",
-          "text": "Elk binnenkomend bericht wordt gelezen, gelabeld en in de juiste map of tabel gezet."
+          "text": "Elke binnenkomende mail wordt gelezen en op de juiste plek gezet: een offerteaanvraag in de tabel met aanvragen, een factuur bij de boekhouding."
         },
         "base": {
           "title": "Database aanvullen",
-          "text": "Uw contactfiches vullen zich aan met de gegevens en informatie die nog ontbreken."
+          "text": "Een contactfiche met een naam en een bedrijf: de automatisering zoekt het adres en het telefoonnummer op die ontbreken."
         },
         "prospects": {
           "title": "Opzoeken en prospectie",
-          "text": "Een lijst bedrijven om te contacteren, gevonden en gesorteerd, met voor elk een eerste ontwerpbericht."
+          "text": "Bedrijven die op uw klanten lijken, opgezocht en in een lijst gezet, elk met een ontwerp van een eerste bericht."
         },
         "docs": {
           "title": "Documenten automatisch opmaken",
-          "text": "Offertes, contracten en fiches vullen zich in met de gegevens die u al hebt."
+          "text": "De offerte of het contract vult zich in met wat al in de mail van de klant en in uw rekenblad staat."
         },
         "sync": {
           "title": "Gegevens synchroniseren",
-          "text": "Wat in één tool wordt ingevoerd, komt in de andere terecht zonder dat iemand het overtypt."
+          "text": "Het aantal gasten verandert in het rekenblad, en het verandert ook in de planning en op de factuur."
         },
         "reply": {
           "title": "Automatisch antwoorden",
-          "text": "Vragen die steeds terugkomen, krijgen meteen een eerste antwoord, opgesteld op basis van uw eigen informatie."
+          "text": "Vragen die steeds terugkomen, over uw beschikbaarheid of uw tarieven, krijgen meteen een eerste antwoord uit uw eigen gegevens."
         }
       }
     },
     "statement": {
-      "h2": "Boris Rorsvort, muzikant en ontwikkelaar",
-      "before": "Wat uw team één keer heeft ingevoerd, hoeft het nooit meer",
-      "strong": "over te typen",
+      "h2": "Ik begon met mijn eigen administratie",
+      "before": "Niemand bij u hoeft nog",
+      "strong": "gegevens over te tikken die u al hebt",
       "after": ".",
-      "bio": "Ik ben muzikant en ik boek concerten: zalen, contracten, herinneringen en heel veel mails. Die administratie heb ik eerst voor mezelf geautomatiseerd, en pas daarna aan kmo’s aangeboden."
+      "bio": "Ik ben Boris Rorsvort, muzikant, en ik boek concerten. Dat is vooral mailen en herinneringen sturen. Dat werk heb ik eerst voor mezelf geautomatiseerd, pas daarna bood ik het aan kmo’s aan."
     },
     "steps": {
-      "h2": "Stappen en prijzen",
-      "intro": "Alle prijzen zijn exclusief btw. Na elke stap beslist u of we verdergaan.",
+      "h2": "Twee gratis stappen, daarna een vaste prijs",
+      "intro": "Prijzen exclusief btw. U kunt na elke stap stoppen.",
       "items": {
         "call": {
           "title": "Een gesprek van 20 minuten",
           "price": "Gratis",
-          "text": "U toont me wat het team overtypt, en ik zeg u wat kan verdwijnen."
+          "text": "U toont me wat het team overtikt. Ik zeg u wat een automatisering kan overnemen, of dat er niets te winnen valt."
         },
         "offer": {
           "title": "Een schriftelijk voorstel",
           "price": "Gratis",
-          "text": "Wat ik bouw, op welke tools, met welke AI-modellen en welke hosting, en de vaste prijs."
+          "text": "Zwart op wit: wat ik bouw, op welke tools, met welk AI-model, waar het gehost wordt en voor welke prijs."
         },
         "build": {
           "title": "De bouw",
           "price": "Vanaf € 2.000 excl. btw",
-          "text": "Een vaste prijs per automatisering: ik bouw ze, sluit ze aan op uw tools en toon het team hoe het ermee werkt."
+          "text": "Ik bouw ze en sluit ze aan op uw tools, daarna toon ik ze aan het team. De prijs staat in het voorstel, per automatisering."
         },
         "care": {
           "title": "Het onderhoud",
           "price": "Vanaf € 150 per maand excl. btw",
-          "text": "Optioneel, alleen als u ervoor kiest: ik houd de automatisering in het oog en pas ze aan als een tool verandert."
+          "text": "Alleen als u ervoor kiest. Verandert een van uw tools, dan pas ik de automatisering aan; tussendoor kijk ik na of ze draait."
         }
       }
     },
     "faq": {
-      "h2": "Vragen van zaakvoerders",
+      "h2": "Voor u een gesprek plant",
       "items": {
         "who": {
           "q": "Voor wie?",
@@ -956,7 +955,7 @@
         },
         "data": {
           "q": "En onze gegevens?",
-          "a": "De AI-modellen en de hosting kiezen we geval per geval, samen met u."
+          "a": "Samen kiezen we welk AI-model uw gegevens leest en waar ze gehost worden, voor ik iets bouw."
         },
         "tools": {
           "q": "Moeten we van tools veranderen?",
@@ -965,11 +964,11 @@
       }
     },
     "contact": {
-      "h2": "Een gesprek van 20 minuten met mij",
-      "lead": "Kies een moment in mijn agenda. Noteer intussen de drie taken die uw team het vaakst overtypt, dan haalt u meer uit het gesprek.",
+      "h2": "Breng mee wat uw team overtikt",
+      "lead": "Kies een moment in mijn agenda. Noteer voor het gesprek de twee of drie taken die het team het vaakst overtikt: daar vertrekken we van.",
       "next": {
-        "reply": "U kiest het moment dat u past",
-        "call": "Een gesprek van 20 minuten, met mij",
+        "reply": "U kiest een moment in mijn agenda, zonder formulier",
+        "call": "We praten 20 minuten, u en ik",
         "honest": "Zie ik geen winst, dan zeg ik het u en stoppen we daar"
       }
     },

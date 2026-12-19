@@ -868,83 +868,82 @@
   "forfaitIa": {
     "meta": {
       "title": "Automatisation IA de l’admin pour PME de service",
-      "description": "J’automatise ce que votre équipe retape à la main : e-mails, fiches, devis. Pour les PME de service de 20 à 200 personnes en Belgique francophone. Appel offert, puis un forfait par automatisation."
+      "description": "J’automatise ce que votre équipe recopie d’un outil à l’autre, branché sur les outils que vous avez déjà. Pour les PME de service de 20 à 200 personnes en Belgique francophone. Appel de 20 minutes offert, puis un forfait par automatisation."
     },
     "cta": "Réserver un appel de 20 minutes",
     "hero": {
-      "kicker": "Forfait IA, par Boris Rorsvort",
-      "h1": "Automatisation IA de l’admin pour PME de service",
-      "lead": "Vos e-mails triés, vos fiches complétées, vos devis remplis : ce que votre équipe retape à la main, je le confie à une automatisation branchée sur vos outils. Un forfait fixe par automatisation, sans abonnement imposé.",
+      "kicker": "Forfait IA",
+      "h1": "Automatisation IA de tout ce que votre équipe retape à la main",
+      "lead": "La date d’un événement arrive par mail. Quelqu’un la recopie dans le tableur, puis encore dans le devis. Je construis l’automatisation qui fait ce trajet à sa place, sur les outils que vous avez déjà. Pour les PME de service de 20 à 200 personnes, un forfait fixe par automatisation, sans abonnement imposé.",
       "honest": "Si je ne vois pas de gain pendant l’appel, je vous le dis et on s’arrête là.",
       "photoAlt": "Boris Rorsvort, en veste sombre, dans un bureau",
-      "floatLabel": "Déjà en place",
-      "floatText": "Deux de ces automatisations tournent déjà chaque jour, chez moi et chez AF Booking (Fabrice Alleman)."
+      "floatText": "Deux des exemples ci-dessous tournent déjà tous les jours : chez moi, et chez Fabrice Alleman, à AF Booking."
     },
     "tasks": {
-      "h2": "Quelques exemples de ce que j’automatise.",
-      "h2Muted": "On part toujours de ce qui vous fait perdre du temps.",
+      "h2": "Ce que j’automatise, par exemple.",
+      "h2Muted": "Si ce qui prend du temps à votre équipe n’est pas dans la liste, dites-le-moi pendant l’appel.",
       "items": {
         "mail": {
           "title": "Tri des e-mails",
-          "text": "Chaque message reçu est lu, classé et rangé dans le bon dossier ou le bon tableau."
+          "text": "Chaque mail reçu est lu et rangé là où il doit aller : la demande de devis dans le tableau des demandes, la facture chez la compta."
         },
         "base": {
           "title": "Enrichissement de base de données",
-          "text": "Vos fiches de contacts se remplissent avec les coordonnées et les informations qui manquent."
+          "text": "Une fiche de contact avec un nom et une société : l’automatisation va chercher l’adresse et le numéro qui manquent."
         },
         "prospects": {
           "title": "Recherche et prospection",
-          "text": "Une liste d’entreprises à contacter, trouvée et triée, avec un premier brouillon de message pour chacune."
+          "text": "Les entreprises qui ressemblent à vos clients, trouvées et mises en liste, chacune avec un brouillon de premier message."
         },
         "docs": {
           "title": "Création automatique de documents",
-          "text": "Devis, contrats et fiches se remplissent avec les infos que vous avez déjà."
+          "text": "Le devis ou le contrat se remplit avec ce qui est déjà dans le mail du client et dans votre tableur."
         },
         "sync": {
           "title": "Synchronisation de données",
-          "text": "Une info saisie dans un outil arrive dans les autres sans qu’on la retape."
+          "text": "Le nombre d’invités change dans le tableur, et il change aussi dans le planning et sur la facture."
         },
         "reply": {
           "title": "Répondeur automatique",
-          "text": "Les questions qui reviennent reçoivent tout de suite une première réponse, écrite à partir de vos infos."
+          "text": "Les questions qui reviennent, sur vos disponibilités ou vos tarifs, reçoivent tout de suite une première réponse tirée de vos propres infos."
         }
       }
     },
     "statement": {
-      "h2": "Boris Rorsvort, musicien et développeur",
-      "before": "Une info saisie une fois chez vous ne devrait plus jamais être",
-      "strong": "retapée",
+      "h2": "J’ai commencé par mon propre admin",
+      "before": "Plus personne chez vous ne",
+      "strong": "retape une info que vous avez déjà",
       "after": ".",
-      "bio": "Je suis musicien et je booke des concerts : des lieux, des contrats, des relances et beaucoup de mails. J’ai d’abord automatisé cet admin-là, avant de le proposer à des PME."
+      "bio": "Je m’appelle Boris Rorsvort. Je suis musicien et je booke des concerts, ce qui veut surtout dire des mails et des relances. J’ai automatisé ce travail-là pour moi avant de le proposer à des PME."
     },
     "steps": {
-      "h2": "Les étapes et les prix",
-      "intro": "Tous les prix sont hors TVA. Après chaque étape, c’est vous qui décidez de la suite.",
+      "h2": "Deux étapes offertes, puis un prix fixe",
+      "intro": "Prix hors TVA. Vous pouvez vous arrêter après n’importe quelle étape.",
       "items": {
         "call": {
           "title": "Un appel de 20 minutes",
           "price": "Offert",
-          "text": "Vous me montrez ce que l’équipe retape, et je vous dis ce qui peut disparaître."
+          "text": "Vous me montrez ce que l’équipe retape. Je vous dis ce qu’une automatisation peut reprendre, ou qu’il n’y a rien à gagner."
         },
         "offer": {
           "title": "Une proposition écrite",
           "price": "Offerte",
-          "text": "Ce que je construis, sur quels outils, avec quels modèles d’IA et quel hébergement, et le prix du forfait."
+          "text": "Par écrit : ce que je construis, sur quels outils, avec quel modèle d’IA, où il est hébergé, et pour quel prix."
         },
         "build": {
           "title": "La construction",
           "price": "À partir de 2 000 € HTVA",
-          "text": "Un forfait fixe par automatisation : je la construis, je la branche sur vos outils et je montre à l’équipe comment s’en servir."
+          "text": "Je la construis et je la branche sur vos outils, puis je la montre à l’équipe. Le prix est fixé dans la proposition, pour une automatisation."
         },
         "care": {
           "title": "L’entretien",
           "price": "À partir de 150 € HTVA par mois",
-          "text": "En option, seulement si vous le choisissez : je surveille l’automatisation et je l’adapte quand un outil change."
+          "text": "Seulement si vous le choisissez. Quand un de vos outils change, j’adapte l’automatisation ; entre-temps, je vérifie qu’elle tourne."
         }
       }
     },
     "faq": {
-      "h2": "Questions des gérants",
+      "h2": "Avant de réserver",
       "items": {
         "who": {
           "q": "Pour qui ?",
@@ -956,7 +955,7 @@
         },
         "data": {
           "q": "Et nos données ?",
-          "a": "Les modèles d’IA et l’hébergement se choisissent au cas par cas, avec vous."
+          "a": "On choisit ensemble quel modèle d’IA lit vos données et où elles sont hébergées, avant que je construise quoi que ce soit."
         },
         "tools": {
           "q": "Faut-il changer d’outils ?",
@@ -965,11 +964,11 @@
       }
     },
     "contact": {
-      "h2": "Un appel de 20 minutes avec moi",
-      "lead": "Choisissez un créneau dans mon agenda. Pour que l’appel serve, notez d’ici là les trois tâches que votre équipe retape le plus souvent.",
+      "h2": "Venez avec ce que votre équipe retape",
+      "lead": "Choisissez un créneau dans mon agenda. D’ici l’appel, notez les deux ou trois tâches que l’équipe retape le plus souvent : on part de là.",
       "next": {
-        "reply": "Vous choisissez le créneau qui vous arrange",
-        "call": "Un appel de 20 minutes, avec moi",
+        "reply": "Vous prenez un créneau dans mon agenda, sans formulaire",
+        "call": "On parle 20 minutes, vous et moi",
         "honest": "Si je ne vois pas de gain, je vous le dis et on s’arrête là"
       }
     },

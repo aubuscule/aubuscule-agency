@@ -75,7 +75,6 @@ export function ForfaitIaPage() {
                 <img src="/img/boris.jpeg" alt={t('hero.photoAlt')} width={800} height={800} fetchPriority="high" />
               </figure>
               <div className="fia-float">
-                <span className="fia-float__label">{t('hero.floatLabel')}</span>
                 <p className="fia-float__text">{t('hero.floatText')}</p>
               </div>
             </div>
