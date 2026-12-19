@@ -809,6 +809,13 @@
         "linkText": "Open de EPK van Shale",
         "imageAlt": "Startpagina van de perskit van Shale: Celtic traditional and beyond, met knoppen om te luisteren, voor de mediakit en voor booking."
       },
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "Eenpagina-site · EPK",
+        "summary": "Het perskit van een Iers sessieduo: houten fluit, bodhrán, octaafmandoline en banjo, met mediakit, technische rider en booking.",
+        "linkText": "Open de EPK van Just Two Lads",
+        "imageAlt": "Startpagina van het perskit van Just Two Lads: Irish session music, twee muzikanten in penseeltekening, de ene met fluit, de andere met mandoline, en knoppen voor booking en mediakit."
+      },
       "epks": {
         "title": "Aubuscule EPKs",
         "type": "Webplatform",

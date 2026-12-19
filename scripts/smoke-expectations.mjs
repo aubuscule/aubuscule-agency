@@ -129,9 +129,11 @@ expectations.push(
       contains: [
         `<title>${designTitle[l]}`,
         'https://epk.aubuscule.com/shale/',
+        'https://epk.aubuscule.com/just-two-lads/',
         'href="https://epk.aubuscule.com"',
         '/img/eric.jpg',
         '/img/shale-epk.jpg',
+        'just-two-lads-epk',
         menu[l][3],
         `rel="canonical" href="https://www.aubuscule.com/${l}/design"`,
         `hrefLang="nl" href="https://www.aubuscule.com/nl/design"`,
@@ -143,7 +145,7 @@ expectations.push(
       // Off by default: no Transversale anywhere in the HTML, RSC payload and JSON-LD included.
       notContains: ['Transversale'],
       notMatch: [/<form/],
-      count: [{ pattern: /class="dev-project-card"/g, n: 3 }, { pattern: /class="card design-offer-card"/g, n: 3 }],
+      count: [{ pattern: /class="dev-project-card"/g, n: 4 }, { pattern: /class="card design-offer-card"/g, n: 3 }],
     }),
   ),
   ...['/fr', '/fr/dev', '/en/automation-ai'].map((p) =>

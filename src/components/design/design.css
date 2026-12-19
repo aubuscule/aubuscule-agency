@@ -96,10 +96,14 @@
   color: var(--ink-soft);
 }
 
-/* Work: three cards side by side, or two by two when Transversale is shown */
-.design-work-grid--3 {
-  grid-template-columns: repeat(3, 1fr);
+/* Work: cards two by two; with Transversale shown (five cards) the last one spans the row */
+.design-work-grid {
+  grid-template-columns: repeat(2, 1fr);
   gap: var(--sp-6);
+}
+
+.design-work-grid--5 > li:last-child {
+  grid-column: 1 / -1;
 }
 
 .design-work-grid .dev-project-visual {
@@ -226,7 +230,7 @@
 
 @media (max-width: 899px) {
   .design-offers-grid { grid-template-columns: 1fr; }
-  .design-work-grid--3 { grid-template-columns: 1fr; }
+  .design-work-grid { grid-template-columns: 1fr; }
   .design-hero-visual { justify-content: flex-start; }
   .design-hero-figure { width: 220px; height: 220px; }
 }
@@ -278,4 +282,8 @@
     gap: var(--sp-2);
     padding: var(--sp-5);
   }
+}
+
+.design-process-step .dev-process-num {
+  flex: 0 0 2ch;
 }

@@ -2,10 +2,11 @@ import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 import { Mark } from '@/components/shared/Mark'
 
-type WorkKey = 'branding' | 'transversale' | 'shale' | 'epks'
+type WorkKey = 'branding' | 'transversale' | 'shale' | 'justTwoLads' | 'epks'
 
 const LINKS: Partial<Record<WorkKey, string>> = {
   shale: 'https://epk.aubuscule.com/shale/',
+  justTwoLads: 'https://epk.aubuscule.com/just-two-lads/',
   epks: 'https://epk.aubuscule.com',
 }
 
@@ -75,7 +76,7 @@ function EpksVisual() {
 export function DesignWork({ showTransversale }: { showTransversale: boolean }) {
   const t = useTranslations('design.work')
   // Transversale stays out of the rendered page until its owners approve it (SHOW_TRANSVERSALE).
-  const keys: WorkKey[] = showTransversale ? ['branding', 'transversale', 'shale', 'epks'] : ['branding', 'shale', 'epks']
+  const keys: WorkKey[] = showTransversale ? ['branding', 'transversale', 'shale', 'justTwoLads', 'epks'] : ['branding', 'shale', 'justTwoLads', 'epks']
 
   return (
     <section className="dev-section" id="realisations" aria-labelledby="design-work-heading">
@@ -92,9 +93,15 @@ export function DesignWork({ showTransversale }: { showTransversale: boolean }) 
           const href = LINKS[key]
           return (
             <li key={key} className="dev-project-card">
-              {key === 'shale' ? (
+              {key === 'shale' || key === 'justTwoLads' ? (
                 <div className="dev-project-visual design-work-shale">
-                  <Image src="/img/shale-epk.jpg" alt={t('shale.imageAlt')} width={1280} height={800} sizes="(max-width: 899px) 100vw, 540px" />
+                  <Image
+                    src={key === 'shale' ? '/img/shale-epk.jpg' : '/img/just-two-lads-epk.webp'}
+                    alt={t(`${key}.imageAlt`)}
+                    width={1280}
+                    height={800}
+                    sizes="(max-width: 899px) 100vw, 540px"
+                  />
                 </div>
               ) : (
                 <div className="dev-project-visual">

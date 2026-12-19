@@ -809,6 +809,13 @@
         "linkText": "Ouvrir l’EPK de Shale",
         "imageAlt": "Page d’accueil du dossier de presse de Shale : Celtic traditional and beyond, avec les boutons écouter, dossier média et booking."
       },
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "Site d’une page · EPK",
+        "summary": "Le dossier de presse d’un duo de musique irlandaise de session : flûte, bodhrán, mandoline octave et banjo, avec dossier média, fiche technique et booking.",
+        "linkText": "Ouvrir l’EPK de Just Two Lads",
+        "imageAlt": "Page d’accueil du dossier de presse de Just Two Lads : Irish session music, deux musiciens dessinés à la plume, l’un à la flûte, l’autre à la mandoline, et les boutons booking et media kit."
+      },
       "epks": {
         "title": "Aubuscule EPKs",
         "type": "Plateforme web",

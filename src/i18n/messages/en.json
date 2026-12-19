@@ -809,6 +809,13 @@
         "linkText": "Open Shale’s EPK",
         "imageAlt": "Home page of Shale’s press kit: Celtic traditional and beyond, with listen, media kit and booking buttons."
       },
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "One-page site · EPK",
+        "summary": "The press kit of an Irish session duo: wooden flute, bodhrán, octave mandolin and banjo, with media kit, tech rider and booking.",
+        "linkText": "Open the Just Two Lads EPK",
+        "imageAlt": "Home page of the Just Two Lads press kit: Irish session music, two musicians drawn in pen, one with a flute, the other with a mandolin, and booking and media kit buttons."
+      },
       "epks": {
         "title": "Aubuscule EPKs",
         "type": "Web platform",
