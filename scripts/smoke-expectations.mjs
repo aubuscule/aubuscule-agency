@@ -18,12 +18,12 @@ const menu = {
 export const expectations = [
   // Socle : pages existantes
   ...['/fr', '/en', '/nl'].map((p) => ok(p)),
-  ...['/fr/agency', '/fr/dev', '/fr/epk', '/fr/automation-ai', '/fr/products/remplate'].map((p) => ok(p)),
+  ...['/fr/agency', '/fr/dev', '/fr/design', '/fr/epk', '/fr/automation-ai', '/fr/products/remplate'].map((p) => ok(p)),
   { path: '/', status: [301, 307, 308], location: '/fr' },
 
   // Lot 1 : menu à trois piliers et Contact, visible partout (accueil compris)
   ...['fr', 'en', 'nl'].flatMap((l) =>
-    ['', '/dev', '/agency', '/automation-ai', '/products/remplate'].map((p) =>
+    ['', '/dev', '/design', '/agency', '/automation-ai', '/products/remplate'].map((p) =>
       ok(`/${l}${p}`, {
         label: 'menu',
         contains: [...menu[l], BOOKING, `href="/${l}/dev"`, `href="/${l}/automation-ai"`],
@@ -35,7 +35,7 @@ export const expectations = [
   ok('/fr/products/remplate/faq', {
     label: 'onglet actif',
     count: [{ pattern: activeLink('/fr/dev'), n: 2 }],
-    notMatch: [activeLink('/fr/agency'), activeLink('/fr/automation-ai')],
+    notMatch: [activeLink('/fr/design'), activeLink('/fr/automation-ai')],
   }),
   ok('/en/automation-ai', {
     label: 'onglet actif',
@@ -61,7 +61,7 @@ expectations.push(
   ...['fr', 'en', 'nl'].map((l) =>
     ok(`/${l}`, {
       label: 'accueil',
-      contains: [`href="/${l}/dev"`, `href="/${l}/agency"`, `href="/${l}/automation-ai"`, 'Automation', '"@type":"Organization"', '"@id":"https://www.aubuscule.com/#organization"', '"founder"', 'linkedin.com/in/borisrorsvort', 'icon.svg'],
+      contains: [`href="/${l}/dev"`, `href="/${l}/design"`, `href="/${l}/automation-ai"`, 'Automation', '"@type":"Organization"', '"@id":"https://www.aubuscule.com/#organization"', '"founder"', 'linkedin.com/in/borisrorsvort', 'icon.svg'],
       notMatch: [/class="hub-card-title">(Logiciels|Software)</, /Services aux artistes|Services for artists|Diensten voor artiesten/, /<title>[^<]*[Ss]tudio/],
       count: [{ pattern: /class="hub-card"/g, n: 3 }],
     }),
@@ -113,4 +113,42 @@ expectations.push(
   ok('/fr/dev', { label: 'voix /dev', match: /<h1[^>]*>On écrit les outils que personne ne vend\.<\/h1>/ }),
   ok('/en/dev', { label: 'voix /dev', match: /<h1[^>]*>We write the tools nobody sells\.<\/h1>/ }),
   ok('/nl/dev', { label: 'voix /dev', match: /<h1[^>]*>We schrijven de tools die niemand verkoopt\.<\/h1>/ }),
+)
+
+// Lot 4 : page /design, reliée depuis le menu et l'accueil, Transversale masqué par défaut
+const designTitle = { fr: 'Identité visuelle, logo et site web', en: 'Visual identity, logo and website', nl: 'Visuele identiteit, logo en website' }
+const designH1 = {
+  fr: 'On dessine ce que les gens voient de votre projet avant de vous rencontrer.',
+  en: 'We design what people see of your project before they meet you.',
+  nl: 'We ontwerpen wat mensen van uw project zien voordat ze u ontmoeten.',
+}
+expectations.push(
+  ...['fr', 'en', 'nl'].map((l) =>
+    ok(`/${l}/design`, {
+      label: '/design',
+      contains: [
+        `<title>${designTitle[l]}`,
+        'https://epk.aubuscule.com/shale/',
+        'https://epk.aubuscule.com/just-two-lads/',
+        'href="https://epk.aubuscule.com"',
+        '/img/eric.jpg',
+        '/img/shale-epk.jpg',
+        'just-two-lads-epk',
+        menu[l][3],
+        `rel="canonical" href="https://www.aubuscule.com/${l}/design"`,
+        `hrefLang="nl" href="https://www.aubuscule.com/nl/design"`,
+        '"provider":{"@id":"https://www.aubuscule.com/#organization"}',
+        '"employee":{"@type":"Person","name":"Éric"',
+        '600',
+      ],
+      match: [new RegExp(`<h1[^>]*>${designH1[l].replace(/\./g, '\\.')}</h1>`), activeLink(`/${l}/design`)],
+      // Off by default: no Transversale anywhere in the HTML, RSC payload and JSON-LD included.
+      notContains: ['Transversale'],
+      notMatch: [/<form/],
+      count: [{ pattern: /class="dev-project-card"/g, n: 4 }, { pattern: /class="card design-offer-card"/g, n: 3 }],
+    }),
+  ),
+  ...['/fr', '/fr/dev', '/en/automation-ai'].map((p) =>
+    ok(p, { label: 'lien Design', contains: [`href="/${p.split('/')[1]}/design"`], notMatch: /href="\/(fr|en|nl)\/agency"/ }),
+  ),
 )

@@ -51,10 +51,10 @@ function ContactIcon({ className }: IconProps) {
   )
 }
 
-// The three pillars. Design points to /agency until the /design page ships (batch 4).
+// The three pillars.
 export const navLinks = [
   { href: '/dev', key: 'dev', Icon: DevIcon },
-  { href: '/agency', key: 'design', Icon: DesignIcon },
+  { href: '/design', key: 'design', Icon: DesignIcon },
   { href: '/automation-ai', key: 'automation', Icon: AutomationIcon },
 ] as const
 

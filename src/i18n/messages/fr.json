@@ -694,6 +694,192 @@
       "githubLabel": "Organisation GitHub"
     }
   },
+  "design": {
+    "meta": {
+      "title": "Identité visuelle, logo et site web",
+      "description": "Identité visuelle, logo, site d’une page et EPK, vidéo et audio : on conçoit l’image et le son de votre projet, depuis Bruxelles.",
+      "ogDescription": "Logo, site d’une page, EPK, clip et mix : ce que les gens voient et entendent de votre projet."
+    },
+    "hero": {
+      "eyebrow": "Identité, site, audio-vidéo",
+      "h1": "On dessine ce que les gens voient de votre projet avant de vous rencontrer.",
+      "sub": "Un logo, un site d’une page, un EPK, un clip ou un mix : <bold>on conçoit l’image et le son de votre projet</bold>. On travaille surtout pour des musiciens et des artistes, pas seulement.",
+      "ctaWork": "Voir les réalisations"
+    },
+    "offers": {
+      "eyebrow": "Offres",
+      "h2": "Du logo au master",
+      "lead": "Chaque offre se prend seule ou avec les autres.",
+      "identity": {
+        "num": "01",
+        "title": "Identité et logo",
+        "desc": "Un signe et des règles simples pour l’utiliser : couleurs, typographies, déclinaisons. Il doit marcher en petit sur un avatar comme en grand sur une affiche.",
+        "items": [
+          "Logo et déclinaisons",
+          "Couleurs et typographies",
+          "Carte de visite et papeterie",
+          "Visuels pour les réseaux",
+          "Photos : portrait, live, tri et retouche"
+        ]
+      },
+      "site": {
+        "num": "02",
+        "title": "Site d’une page et EPK",
+        "desc": "Une page, un lien, tout ce qu’un programmateur cherche : bio, photos, musique, vidéos, dates, contact.",
+        "items": [
+          "Bio écrite à la troisième personne",
+          "Photos de presse sélectionnées et retouchées",
+          "Lecteurs Spotify, Apple Music et Bandcamp",
+          "Agenda relié à un Google Sheet que vous tenez à jour",
+          "Pack presse à télécharger",
+          "Fiche technique et plan de scène"
+        ],
+        "priceLabel": "Prix",
+        "price": "600 €",
+        "turnaroundLabel": "Délai",
+        "turnaround": "Deux semaines à partir de la réception de vos contenus",
+        "guarantee": "Si ce n’est pas mieux que ce que vous avez aujourd’hui, vous ne payez rien."
+      },
+      "av": {
+        "num": "03",
+        "title": "Audio-vidéo",
+        "desc": "Le son et l’image qui vont dans l’EPK, ou qui en sortent : enregistrement, mix et master, clip, captation live. Éric s’en occupe avec nous.",
+        "items": [
+          "Journée studio multipiste",
+          "Mixage et mastering, au titre",
+          "Création musicale sur mesure, sans IA",
+          "Montage pour les réseaux",
+          "Réalisation de clip",
+          "Captation live acoustique"
+        ]
+      }
+    },
+    "process": {
+      "eyebrow": "Méthode",
+      "h2": "Comment on travaille l’identité",
+      "lead": "Cinq étapes, dans cet ordre.",
+      "steps": {
+        "s1": {
+          "num": "01",
+          "title": "On regarde ce que vous avez déjà",
+          "text": "Logo, site, affiches, vieux flyers : on met à plat ce qui existe, on garde ce qui tient encore et on repère ce qui ne vous ressemble plus."
+        },
+        "s2": {
+          "num": "02",
+          "title": "On vous cuisine",
+          "text": "Une longue conversation pour comprendre d’où vous venez, ce que vous refusez et qui doit s’y reconnaître. On cherche des références : des marques que vous aimez, d’autres que vous ne supportez pas."
+        },
+        "s3": {
+          "num": "03",
+          "title": "On propose plusieurs pistes",
+          "text": "Trois directions bien distinctes, montrées en situation sur un site et sur une affiche, pas seulement un logo sur fond blanc."
+        },
+        "s4": {
+          "num": "04",
+          "title": "On creuse la piste que vous choisissez",
+          "text": "On pousse la piste retenue avec plus d’exemples : variantes, couleurs, typographies, une dizaine d’usages, jusqu’à ce qu’elle tienne en petit comme en grand."
+        },
+        "s5": {
+          "num": "05",
+          "title": "On l’applique partout",
+          "text": "Carte de visite, site, réseaux, papeterie, autres projets : on décline avec des règles simples pour que vous puissiez continuer sans nous."
+        }
+      }
+    },
+    "sheet": {
+      "eyebrow": "Planche",
+      "h2": "Une identité, quatre pistes : l’exemple Transversale",
+      "lead": "On ne choisit pas à la place du client : on met les pistes côte à côte, chacune en situation. Voici les quatre qu’on a proposées à l’asbl Transversale.",
+      "routes": {
+        "trait": {
+          "name": "Le Trait",
+          "desc": "Un trait de feutre rouge qui barre le mot.",
+          "shot": "Site d’un mini-festival",
+          "logoAlt": "Logo de la piste Le Trait : le mot « transversale » en écriture manuscrite sombre, barré d’un trait rouge.",
+          "shotAlt": "Maquette de la piste Le Trait : page d’accueil d’un mini-festival, titre en italique gras et bandeau rouge sous la photo."
+        },
+        "gaffer": {
+          "name": "Le Gaffer",
+          "desc": "Des bouts de ruban adhésif collés sur les lettres.",
+          "shot": "Carte de visite, recto et verso",
+          "logoAlt": "Logo de la piste Le Gaffer : une étoile de rubans adhésifs et le mot « transversale » en capitales vertes.",
+          "shotAlt": "Maquette de la piste Le Gaffer : carte de visite verte au recto, orange au verso, avec des bouts de ruban adhésif blanc."
+        },
+        "placeLibre": {
+          "name": "La Place libre",
+          "desc": "Des ronds de couleur disposés autour d’un vide.",
+          "shot": "Marque et logotype, en couleur et en noir",
+          "logoAlt": "Logo de la piste La Place libre : des ronds colorés en cercle, puis « transversale » en rouge.",
+          "shotAlt": "Planche de la piste La Place libre : la marque et le logotype en couleur, puis en noir et blanc."
+        },
+        "strates": {
+          "name": "Strates",
+          "desc": "Des bandes de couleur empilées comme des couches.",
+          "shot": "Site d’un mini-festival",
+          "logoAlt": "Logo de la piste Strates : trois bandes de couleur empilées et le mot « Transversale » en prune.",
+          "shotAlt": "Maquette de la piste Strates : page d’accueil d’un mini-festival, photo découpée en forme organique et bandeau prune."
+        }
+      }
+    },
+    "work": {
+      "eyebrow": "Réalisations",
+      "h2": "Ce qu’on a dessiné",
+      "lead": "Notre propre marque d’abord, et des pages de presse que vous pouvez ouvrir tout de suite.",
+      "branding": {
+        "title": "Aubuscule",
+        "type": "Identité · Logo · Tokens de design",
+        "summary": "La marque éclipse, la palette violette et les deux polices de ce site : on a dessiné notre propre identité, et elle tient de la carte de visite jusqu’au mode sombre.",
+        "linkText": "Sur cette page, en clair et en sombre"
+      },
+      "transversale": {
+        "title": "Transversale",
+        "type": "Identité visuelle · En cours",
+        "summary": "On dessine en ce moment l’identité visuelle de Transversale.",
+        "linkText": "Visuels à venir"
+      },
+      "shale": {
+        "title": "Shale",
+        "type": "Site d’une page · EPK",
+        "summary": "Le dossier de presse d’un quartet folk bruxellois : bio, photos, musique, vidéo et dates sur une seule page.",
+        "linkText": "Ouvrir l’EPK de Shale",
+        "imageAlt": "Page d’accueil du dossier de presse de Shale : Celtic traditional and beyond, avec les boutons écouter, dossier média et booking."
+      },
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "Site d’une page · EPK",
+        "summary": "Le dossier de presse d’un duo de musique irlandaise de session : flûte, bodhrán, mandoline octave et banjo, avec dossier média, fiche technique et booking.",
+        "linkText": "Ouvrir l’EPK de Just Two Lads",
+        "imageAlt": "Page d’accueil du dossier de presse de Just Two Lads : Irish session music, deux musiciens dessinés à la plume, l’un à la flûte, l’autre à la mandoline, et les boutons booking et media kit."
+      },
+      "epks": {
+        "title": "Aubuscule EPKs",
+        "type": "Plateforme web",
+        "summary": "Toutes nos pages presse pour artistes et musiciens, hébergées au même endroit et pensées pour s’ouvrir tout de suite sur un téléphone.",
+        "linkText": "Voir epk.aubuscule.com"
+      }
+    },
+    "collaborator": {
+      "eyebrow": "Collaborateur",
+      "h2": "Le son et l’image, avec Éric",
+      "name": "Éric",
+      "role": "Musicien · Composition · Son",
+      "bio": "On travaille avec Éric sur tout ce qui s’enregistre et se filme. Musicien et compositeur avant tout, ingénieur du son de formation, il suit un titre de la prise au mastering, et un clip du tournage au montage.",
+      "photoAlt": "Éric, musicien, compositeur et ingénieur du son",
+      "specialties": "Spécialités",
+      "tags": [
+        "Enregistrement",
+        "Mix / Master",
+        "Vidéo",
+        "Clip"
+      ]
+    },
+    "cta": {
+      "eyebrow": "Contact",
+      "h2": "Un logo à dessiner, un dossier de presse à envoyer ?",
+      "text": "Dites-nous ce qu’on vous a demandé et pour quand. On en parle en appel, et on vous dit ce qui manque.",
+      "emailLabel": "Écrivez-nous directement"
+    }
+  },
   "epk": {
     "meta": {
       "title": "Site d’une page + EPK pour musiciens",

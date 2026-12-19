@@ -694,6 +694,192 @@
       "githubLabel": "GitHub organisation"
     }
   },
+  "design": {
+    "meta": {
+      "title": "Visual identity, logo and website",
+      "description": "Visual identity, logo, one-page website and EPK, video and audio: we design how your project looks and sounds, from Brussels.",
+      "ogDescription": "Logo, one-page site, EPK, music video and mix: what people see and hear of your project."
+    },
+    "hero": {
+      "eyebrow": "Identity, website, audio and video",
+      "h1": "We design what people see of your project before they meet you.",
+      "sub": "A logo, a one-page site, an EPK, a music video or a mix: <bold>we design how your project looks and sounds</bold>. We work mostly for musicians and artists, though not only.",
+      "ctaWork": "See the work"
+    },
+    "offers": {
+      "eyebrow": "Offers",
+      "h2": "From logo to master",
+      "lead": "Each offer works on its own or with the others.",
+      "identity": {
+        "num": "01",
+        "title": "Identity and logo",
+        "desc": "A mark and simple rules for using it: colours, typefaces, variants. It has to work small on an avatar and large on a poster.",
+        "items": [
+          "Logo and variants",
+          "Colours and typefaces",
+          "Business cards and stationery",
+          "Visuals for social media",
+          "Photos: portrait, live, selection and retouching"
+        ]
+      },
+      "site": {
+        "num": "02",
+        "title": "One-page site and EPK",
+        "desc": "One page, one link, everything a booker looks for: bio, photos, music, videos, dates, contact.",
+        "items": [
+          "Bio written in the third person",
+          "Press photos, selected and retouched",
+          "Spotify, Apple Music and Bandcamp players",
+          "Calendar linked to a Google Sheet you keep up to date",
+          "Downloadable press pack",
+          "Tech rider and stage plot"
+        ],
+        "priceLabel": "Price",
+        "price": "600 €",
+        "turnaroundLabel": "Turnaround",
+        "turnaround": "Two weeks from the day your materials arrive",
+        "guarantee": "If it is not better than what you have now, you do not pay."
+      },
+      "av": {
+        "num": "03",
+        "title": "Audio and video",
+        "desc": "The sound and images that go into the EPK, or come out of it: recording, mixing and mastering, music videos, live sessions. Éric handles them with us.",
+        "items": [
+          "Multitrack studio day",
+          "Mixing and mastering, per track",
+          "Custom music, no AI",
+          "Edits for social media",
+          "Music video direction",
+          "Acoustic live session"
+        ]
+      }
+    },
+    "process": {
+      "eyebrow": "Method",
+      "h2": "How we work on identity",
+      "lead": "Five steps, in this order.",
+      "steps": {
+        "s1": {
+          "num": "01",
+          "title": "We look at what you already have",
+          "text": "Logo, website, posters, old flyers: we lay out what exists, keep what still holds and flag what no longer looks like you."
+        },
+        "s2": {
+          "num": "02",
+          "title": "We grill you",
+          "text": "A long conversation about where you come from, what you refuse and who should recognise themselves in it. We dig up references: brands you like, and some you can’t stand."
+        },
+        "s3": {
+          "num": "03",
+          "title": "We propose several routes",
+          "text": "Three clearly different directions, shown in use on a website and a poster, not just a logo on a white background."
+        },
+        "s4": {
+          "num": "04",
+          "title": "We dig into the one you pick",
+          "text": "We push the chosen route with more examples: variants, colours, typefaces, a dozen uses, until it holds up small and large."
+        },
+        "s5": {
+          "num": "05",
+          "title": "We apply it everywhere",
+          "text": "Business card, website, social media, stationery, other projects: we roll it out with simple rules so you can carry on without us."
+        }
+      }
+    },
+    "sheet": {
+      "eyebrow": "Sheet",
+      "h2": "One identity, four routes: the Transversale example",
+      "lead": "We don’t pick for the client: we lay the routes side by side, each one in use. These are the four we proposed to the non-profit Transversale.",
+      "routes": {
+        "trait": {
+          "name": "Le Trait",
+          "desc": "A red felt-tip stroke crossing out the word.",
+          "shot": "Website for a mini-festival",
+          "logoAlt": "Le Trait logo: the word “transversale” in dark handwriting, struck through by a red line.",
+          "shotAlt": "Le Trait mock-up: a mini-festival home page with a bold italic title and a red band under the photo."
+        },
+        "gaffer": {
+          "name": "Le Gaffer",
+          "desc": "Pieces of gaffer tape stuck over the letters.",
+          "shot": "Business card, front and back",
+          "logoAlt": "Le Gaffer logo: a star of crossed tape strips and the word “transversale” in green capitals.",
+          "shotAlt": "Le Gaffer mock-up: a green business card front and an orange back, with strips of white tape."
+        },
+        "placeLibre": {
+          "name": "La Place libre",
+          "desc": "Coloured dots arranged around an empty space.",
+          "shot": "Mark and wordmark, in colour and in black",
+          "logoAlt": "La Place libre logo: coloured dots in a circle, then “transversale” in red.",
+          "shotAlt": "La Place libre sheet: the mark and wordmark in colour, then in black and white."
+        },
+        "strates": {
+          "name": "Strates",
+          "desc": "Bands of colour stacked like layers.",
+          "shot": "Website for a mini-festival",
+          "logoAlt": "Strates logo: three stacked colour bands and the word “Transversale” in plum.",
+          "shotAlt": "Strates mock-up: a mini-festival home page, the photo cut in an organic shape, and a plum band."
+        }
+      }
+    },
+    "work": {
+      "eyebrow": "Work",
+      "h2": "What we’ve designed",
+      "lead": "Our own brand first, and press pages you can open right now.",
+      "branding": {
+        "title": "Aubuscule",
+        "type": "Identity · Logo · Design tokens",
+        "summary": "The eclipse mark, the violet palette and the two typefaces of this site: we designed our own identity, and it holds from business card to dark mode.",
+        "linkText": "On this page, light and dark"
+      },
+      "transversale": {
+        "title": "Transversale",
+        "type": "Visual identity · In progress",
+        "summary": "We are currently designing Transversale’s visual identity.",
+        "linkText": "Visuals coming"
+      },
+      "shale": {
+        "title": "Shale",
+        "type": "One-page site · EPK",
+        "summary": "The press kit of a Brussels folk quartet: bio, photos, music, video and dates on a single page.",
+        "linkText": "Open Shale’s EPK",
+        "imageAlt": "Home page of Shale’s press kit: Celtic traditional and beyond, with listen, media kit and booking buttons."
+      },
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "One-page site · EPK",
+        "summary": "The press kit of an Irish session duo: wooden flute, bodhrán, octave mandolin and banjo, with media kit, tech rider and booking.",
+        "linkText": "Open the Just Two Lads EPK",
+        "imageAlt": "Home page of the Just Two Lads press kit: Irish session music, two musicians drawn in pen, one with a flute, the other with a mandolin, and booking and media kit buttons."
+      },
+      "epks": {
+        "title": "Aubuscule EPKs",
+        "type": "Web platform",
+        "summary": "All our press pages for artists and musicians, hosted in one place and built to open instantly on a phone.",
+        "linkText": "Visit epk.aubuscule.com"
+      }
+    },
+    "collaborator": {
+      "eyebrow": "Collaborator",
+      "h2": "Sound and image, with Éric",
+      "name": "Éric",
+      "role": "Musician · Composition · Sound",
+      "bio": "We work with Éric on everything that gets recorded or filmed. A musician and composer first, trained as a sound engineer, he takes a track from tracking to mastering, and a music video from shoot to edit.",
+      "photoAlt": "Éric, musician, composer and sound engineer",
+      "specialties": "Specialties",
+      "tags": [
+        "Recording",
+        "Mix / Master",
+        "Video",
+        "Music video"
+      ]
+    },
+    "cta": {
+      "eyebrow": "Contact",
+      "h2": "A logo to draw, a press kit to send?",
+      "text": "Tell us what you’ve been asked for and by when. We’ll talk it through on a call and tell you what’s missing.",
+      "emailLabel": "Write to us directly"
+    }
+  },
   "epk": {
     "meta": {
       "title": "One-page website + EPK for musicians",
