@@ -1,3 +1,4 @@
+import { setRequestLocale } from 'next-intl/server'
 import type { Metadata } from 'next'
 
 export async function generateMetadata({
@@ -22,6 +23,7 @@ export async function generateMetadata({
 
 export default async function BlogPost({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params
+  setRequestLocale(locale)
   return (
     <main id="main-content">
       <div className="wrap">
