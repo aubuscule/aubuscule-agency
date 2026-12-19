@@ -1,14 +1,8 @@
 import { useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
+import { ContactButton } from '@/components/shared/ContactButton'
 
-const PROJECT_KEYS = [
-  'aubuscores',
-  'remplate',
-  'tourPlanner',
-  'einkPlanner',
-  'epks',
-  'harmony',
-] as const
+const PROJECT_KEYS = ['remplate', 'aubuscores', 'detour', 'einkPlanner', 'zonesTonales'] as const
 
 function AubuscoresVisual() {
   return (
@@ -137,35 +131,6 @@ function EinkPlannerVisual() {
   )
 }
 
-function EpksVisual() {
-  return (
-    <svg width="240" height="130" viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      {/* Edge / Fast CDN Network */}
-      <ellipse cx="120" cy="65" rx="90" ry="45" stroke="var(--hairline)" strokeWidth="1" strokeDasharray="3 3" />
-      {/* Central Fast CDN Hub */}
-      <circle cx="120" cy="65" r="24" fill="var(--surface)" stroke="var(--accent)" strokeWidth="1.5" />
-      <text x="120" y="62" fill="var(--accent)" fontSize="8" fontWeight="600" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">FAST CDN</text>
-      <text x="120" y="72" fill="var(--ink-mute)" fontSize="6" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">&lt; 50ms</text>
-      {/* Distributed Tenants */}
-      <circle cx="50" cy="45" r="14" fill="var(--surface)" stroke="var(--ink-soft)" strokeWidth="1" />
-      <text x="50" y="47" fill="var(--ink)" fontSize="6" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">shale</text>
-      <line x1="64" y1="49" x2="98" y2="59" stroke="var(--accent)" strokeWidth="1" strokeDasharray="2 2" />
-
-      <circle cx="190" cy="45" r="14" fill="var(--surface)" stroke="var(--ink-soft)" strokeWidth="1" />
-      <text x="190" y="47" fill="var(--ink)" fontSize="6" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">artist-b</text>
-      <line x1="176" y1="49" x2="142" y2="59" stroke="var(--accent)" strokeWidth="1" strokeDasharray="2 2" />
-
-      <circle cx="70" cy="95" r="13" fill="var(--surface)" stroke="var(--ink-soft)" strokeWidth="1" />
-      <text x="70" y="97" fill="var(--ink)" fontSize="5.5" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">catalog</text>
-      <line x1="82" y1="89" x2="102" y2="77" stroke="var(--accent)" strokeWidth="1" strokeDasharray="2 2" />
-
-      <circle cx="170" cy="95" r="13" fill="var(--surface)" stroke="var(--ink-soft)" strokeWidth="1" />
-      <text x="170" y="97" fill="var(--ink)" fontSize="5.5" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">epk.pub</text>
-      <line x1="158" y1="89" x2="138" y2="77" stroke="var(--accent)" strokeWidth="1" strokeDasharray="2 2" />
-    </svg>
-  )
-}
-
 function HarmonyVisual() {
   return (
     <svg width="240" height="130" viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -200,10 +165,9 @@ function HarmonyVisual() {
 const VISUAL_COMPONENTS = {
   aubuscores: AubuscoresVisual,
   remplate: RemplateVisual,
-  tourPlanner: DetourVisual,
+  detour: DetourVisual,
   einkPlanner: EinkPlannerVisual,
-  epks: EpksVisual,
-  harmony: HarmonyVisual,
+  zonesTonales: HarmonyVisual,
 } as const
 
 export function DevShowcase() {
@@ -222,10 +186,10 @@ export function DevShowcase() {
       <ul className="dev-showcase-grid" role="list">
         {PROJECT_KEYS.map((key) => {
           const Visual = VISUAL_COMPONENTS[key]
-          const linkHref = t(`items.${key}.linkHref`)
+          // A null linkHref means the project has no public page yet: offer a call instead.
+          const linkHref = t.raw(`items.${key}.linkHref`) as string | null
           const linkText = t(`items.${key}.linkText`)
-          const isAnchor = linkHref.startsWith('#')
-          const isExternal = !isAnchor && (linkHref.startsWith('http://') || linkHref.startsWith('https://'))
+          const isExternal = t.raw(`items.${key}.external`) === true
 
           return (
             <li key={key} className="dev-project-card">
@@ -244,14 +208,11 @@ export function DevShowcase() {
                 <p className="dev-project-summary">{t(`items.${key}.summary`)}</p>
 
                 <div className="dev-project-footer">
-                  {isAnchor ? (
-                    <a href={linkHref} className="dev-project-link">
-                      {linkText}
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                        <line x1="12" y1="5" x2="12" y2="19" />
-                        <polyline points="19 12 12 19 5 12" />
-                      </svg>
-                    </a>
+                  {linkHref === null ? (
+                    <>
+                      <p className="dev-project-note">{linkText}</p>
+                      <ContactButton variant="secondary" />
+                    </>
                   ) : isExternal ? (
                     <a
                       href={linkHref}
