@@ -63,6 +63,7 @@ test('i18n: /design', () => {
     const d = load(l).design
     assert.deepEqual(Object.keys(d.offers).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['identity', 'site', 'av'], l)
     assert.deepEqual(Object.keys(d.work).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['branding', 'transversale', 'shale', 'epks'], l)
+    assert.deepEqual(Object.keys(d.process.steps), ['s1', 's2', 's3', 's4', 's5'], l)
     assert.equal(d.collaborator.name, 'Éric', l)
     // L'offre une page reprend le prix de /epk sans le changer.
     assert.equal(d.offers.site.price, load(l).epk.offer.price, l)

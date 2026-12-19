@@ -3,6 +3,7 @@ import '@/components/dev/dev.css'
 import '@/components/design/design.css'
 import { DesignHero } from '@/components/design/DesignHero'
 import { DesignOffers } from '@/components/design/DesignOffers'
+import { DesignProcess } from '@/components/design/DesignProcess'
 import { DesignWork } from '@/components/design/DesignWork'
 import { Testimonials } from '@/components/design/Testimonials'
 import { DesignCollaborator } from '@/components/design/DesignCollaborator'
@@ -16,6 +17,7 @@ export default async function DesignPage({ params }: { params: Promise<{ locale:
       <div className="wrap">
         <DesignHero />
         <DesignOffers />
+        <DesignProcess />
         <DesignWork showTransversale={SHOW_TRANSVERSALE} />
         <Testimonials />
         <DesignCollaborator />

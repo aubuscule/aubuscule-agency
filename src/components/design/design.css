@@ -248,3 +248,34 @@
   .person-photo { height: 180px; }
   .person-name { font-size: 22px; }
 }
+
+/* Identity process: five steps in a column, number beside the text */
+.design-process-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  list-style: none;
+  max-width: 780px;
+}
+
+.design-process-step {
+  flex-direction: row;
+  align-items: baseline;
+  gap: var(--sp-6);
+  padding: var(--sp-6) var(--sp-7);
+}
+
+.design-process-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+@media (max-width: 479px) {
+  .design-process-step {
+    flex-direction: column;
+    gap: var(--sp-2);
+    padding: var(--sp-5);
+  }
+}

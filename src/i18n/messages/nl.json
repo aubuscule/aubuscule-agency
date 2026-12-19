@@ -754,6 +754,38 @@
         ]
       }
     },
+    "process": {
+      "eyebrow": "Werkwijze",
+      "h2": "Hoe we met identiteit werken",
+      "lead": "Vijf stappen, in deze volgorde.",
+      "steps": {
+        "s1": {
+          "num": "01",
+          "title": "We bekijken wat u al heeft",
+          "text": "Logo, website, affiches, oude flyers: we zetten op een rij wat er bestaat, houden wat nog standhoudt en merken op wat u niet meer weerspiegelt."
+        },
+        "s2": {
+          "num": "02",
+          "title": "We vragen u uit",
+          "text": "Een lang gesprek over waar u vandaan komt, wat u afwijst en wie zich erin moet herkennen. We zoeken referenties: merken die u mooi vindt en andere die u niet kunt uitstaan."
+        },
+        "s3": {
+          "num": "03",
+          "title": "We doen meerdere voorstellen",
+          "text": "Drie duidelijk verschillende richtingen, getoond in gebruik op een website en een affiche, niet alleen een logo op een witte achtergrond."
+        },
+        "s4": {
+          "num": "04",
+          "title": "We graven dieper in uw keuze",
+          "text": "We werken het gekozen spoor uit met meer voorbeelden: varianten, kleuren, lettertypes, een tiental toepassingen, tot het klein en groot standhoudt."
+        },
+        "s5": {
+          "num": "05",
+          "title": "We passen het overal toe",
+          "text": "Visitekaartje, website, sociale media, briefpapier, andere projecten: we werken het uit met eenvoudige regels zodat u zonder ons verder kunt."
+        }
+      }
+    },
     "work": {
       "eyebrow": "Realisaties",
       "h2": "Wat we ontwierpen",

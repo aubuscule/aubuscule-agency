@@ -754,6 +754,38 @@
         ]
       }
     },
+    "process": {
+      "eyebrow": "Method",
+      "h2": "How we work on identity",
+      "lead": "Five steps, in this order.",
+      "steps": {
+        "s1": {
+          "num": "01",
+          "title": "We look at what you already have",
+          "text": "Logo, website, posters, old flyers: we lay out what exists, keep what still holds and flag what no longer looks like you."
+        },
+        "s2": {
+          "num": "02",
+          "title": "We grill you",
+          "text": "A long conversation about where you come from, what you refuse and who should recognise themselves in it. We dig up references: brands you like, and some you can’t stand."
+        },
+        "s3": {
+          "num": "03",
+          "title": "We propose several routes",
+          "text": "Three clearly different directions, shown in use on a website and a poster, not just a logo on a white background."
+        },
+        "s4": {
+          "num": "04",
+          "title": "We dig into the one you pick",
+          "text": "We push the chosen route with more examples: variants, colours, typefaces, a dozen uses, until it holds up small and large."
+        },
+        "s5": {
+          "num": "05",
+          "title": "We apply it everywhere",
+          "text": "Business card, website, social media, stationery, other projects: we roll it out with simple rules so you can carry on without us."
+        }
+      }
+    },
     "work": {
       "eyebrow": "Work",
       "h2": "What we’ve designed",

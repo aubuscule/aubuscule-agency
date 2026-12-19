@@ -754,6 +754,38 @@
         ]
       }
     },
+    "process": {
+      "eyebrow": "Méthode",
+      "h2": "Comment on travaille l’identité",
+      "lead": "Cinq étapes, dans cet ordre.",
+      "steps": {
+        "s1": {
+          "num": "01",
+          "title": "On regarde ce que vous avez déjà",
+          "text": "Logo, site, affiches, vieux flyers : on met à plat ce qui existe, on garde ce qui tient encore et on repère ce qui ne vous ressemble plus."
+        },
+        "s2": {
+          "num": "02",
+          "title": "On vous cuisine",
+          "text": "Une longue conversation pour comprendre d’où vous venez, ce que vous refusez et qui doit s’y reconnaître. On cherche des références : des marques que vous aimez, d’autres que vous ne supportez pas."
+        },
+        "s3": {
+          "num": "03",
+          "title": "On propose plusieurs pistes",
+          "text": "Trois directions bien distinctes, montrées en situation sur un site et sur une affiche, pas seulement un logo sur fond blanc."
+        },
+        "s4": {
+          "num": "04",
+          "title": "On creuse la piste que vous choisissez",
+          "text": "On pousse la piste retenue avec plus d’exemples : variantes, couleurs, typographies, une dizaine d’usages, jusqu’à ce qu’elle tienne en petit comme en grand."
+        },
+        "s5": {
+          "num": "05",
+          "title": "On l’applique partout",
+          "text": "Carte de visite, site, réseaux, papeterie, autres projets : on décline avec des règles simples pour que vous puissiez continuer sans nous."
+        }
+      }
+    },
     "work": {
       "eyebrow": "Réalisations",
       "h2": "Ce qu’on a dessiné",
