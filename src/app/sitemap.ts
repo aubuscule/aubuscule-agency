@@ -15,6 +15,7 @@ export const sitemapPaths = [
   '/products/zones-tonales',
   '/dev',
   '/epk',
+  '/automation-ai',
 ] as const
 
 // Only publicly-linked, ready pages.

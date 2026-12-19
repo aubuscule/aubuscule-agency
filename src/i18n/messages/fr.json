@@ -864,5 +864,124 @@
       },
       "honest": "Il existe des outils de dossier de presse bon marché, et certains sont bons. Si vous aimez écrire votre bio et trier vos photos, utilisez-en un. Ceci s’adresse au musicien qui préfère jouer, et veut que quelqu’un avec un regard d’éditeur décide de ce que le programmateur voit en premier."
     }
+  },
+  "forfaitIa": {
+    "meta": {
+      "title": "Automatisation IA de l’admin pour PME de service",
+      "description": "J’automatise ce que votre équipe retape à la main : e-mails, fiches, devis. Pour les PME de service de 20 à 200 personnes en Belgique francophone. Appel offert, puis un forfait par automatisation."
+    },
+    "cta": "Réserver un appel de 20 minutes",
+    "hero": {
+      "kicker": "Forfait IA, par Boris Rorsvort",
+      "h1": "Automatisation IA de l’admin pour PME de service",
+      "lead": "Vos e-mails triés, vos fiches complétées, vos devis remplis : ce que votre équipe retape à la main, je le confie à une automatisation branchée sur vos outils. Un forfait fixe par automatisation, sans abonnement imposé.",
+      "honest": "Si je ne vois pas de gain pendant l’appel, je vous le dis et on s’arrête là.",
+      "photoAlt": "Boris Rorsvort, en veste sombre, dans un bureau",
+      "floatLabel": "Déjà en place",
+      "floatText": "Deux de ces automatisations tournent déjà chaque jour, chez moi et chez AF Booking (Fabrice Alleman)."
+    },
+    "tasks": {
+      "h2": "Quelques exemples de ce que j’automatise.",
+      "h2Muted": "On part toujours de ce qui vous fait perdre du temps.",
+      "items": {
+        "mail": {
+          "title": "Tri des e-mails",
+          "text": "Chaque message reçu est lu, classé et rangé dans le bon dossier ou le bon tableau."
+        },
+        "base": {
+          "title": "Enrichissement de base de données",
+          "text": "Vos fiches de contacts se remplissent avec les coordonnées et les informations qui manquent."
+        },
+        "prospects": {
+          "title": "Recherche et prospection",
+          "text": "Une liste d’entreprises à contacter, trouvée et triée, avec un premier brouillon de message pour chacune."
+        },
+        "docs": {
+          "title": "Création automatique de documents",
+          "text": "Devis, contrats et fiches se remplissent avec les infos que vous avez déjà."
+        },
+        "sync": {
+          "title": "Synchronisation de données",
+          "text": "Une info saisie dans un outil arrive dans les autres sans qu’on la retape."
+        },
+        "reply": {
+          "title": "Répondeur automatique",
+          "text": "Les questions qui reviennent reçoivent tout de suite une première réponse, écrite à partir de vos infos."
+        }
+      }
+    },
+    "statement": {
+      "h2": "Boris Rorsvort, musicien et développeur",
+      "before": "Une info saisie une fois chez vous ne devrait plus jamais être",
+      "strong": "retapée",
+      "after": ".",
+      "bio": "Je suis musicien et je booke des concerts : des lieux, des contrats, des relances et beaucoup de mails. J’ai d’abord automatisé cet admin-là, avant de le proposer à des PME."
+    },
+    "steps": {
+      "h2": "Les étapes et les prix",
+      "intro": "Tous les prix sont hors TVA. Après chaque étape, c’est vous qui décidez de la suite.",
+      "items": {
+        "call": {
+          "title": "Un appel de 20 minutes",
+          "price": "Offert",
+          "text": "Vous me montrez ce que l’équipe retape, et je vous dis ce qui peut disparaître."
+        },
+        "offer": {
+          "title": "Une proposition écrite",
+          "price": "Offerte",
+          "text": "Ce que je construis, sur quels outils, avec quels modèles d’IA et quel hébergement, et le prix du forfait."
+        },
+        "build": {
+          "title": "La construction",
+          "price": "À partir de 2 000 € HTVA",
+          "text": "Un forfait fixe par automatisation : je la construis, je la branche sur vos outils et je montre à l’équipe comment s’en servir."
+        },
+        "care": {
+          "title": "L’entretien",
+          "price": "À partir de 150 € HTVA par mois",
+          "text": "En option, seulement si vous le choisissez : je surveille l’automatisation et je l’adapte quand un outil change."
+        }
+      }
+    },
+    "faq": {
+      "h2": "Questions des gérants",
+      "items": {
+        "who": {
+          "q": "Pour qui ?",
+          "a": "Les PME de service de 20 à 200 personnes en Belgique francophone, l’événementiel d’abord. Si votre équipe a déjà automatisé ces tâches, ce n’est sûrement pas pour vous."
+        },
+        "price": {
+          "q": "Et si un outil change après le projet ?",
+          "a": "J’adapte l’automatisation sur devis, ou dans l’entretien si vous l’avez choisi. Sans entretien, vous ne payez rien chaque mois."
+        },
+        "data": {
+          "q": "Et nos données ?",
+          "a": "Les modèles d’IA et l’hébergement se choisissent au cas par cas, avec vous."
+        },
+        "tools": {
+          "q": "Faut-il changer d’outils ?",
+          "a": "Non. L’automatisation se branche sur les outils que l’équipe utilise déjà, quand ils le permettent : je vous le dis pendant l’appel."
+        }
+      }
+    },
+    "contact": {
+      "h2": "Un appel de 20 minutes avec moi",
+      "lead": "Choisissez un créneau dans mon agenda. Pour que l’appel serve, notez d’ici là les trois tâches que votre équipe retape le plus souvent.",
+      "next": {
+        "reply": "Vous choisissez le créneau qui vous arrange",
+        "call": "Un appel de 20 minutes, avec moi",
+        "honest": "Si je ne vois pas de gain, je vous le dis et on s’arrête là"
+      }
+    },
+    "diagram": {
+      "alt": "Une automatisation au centre, reliée aux outils de l’équipe : e-mails, tableur, base de contacts, devis, planning et factures.",
+      "center": "Automatisation",
+      "mail": "E-mails",
+      "sheet": "Tableur",
+      "contacts": "Base de contacts",
+      "quote": "Devis",
+      "planning": "Planning",
+      "invoice": "Factures"
+    }
   }
 }

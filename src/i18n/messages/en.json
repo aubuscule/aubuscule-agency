@@ -864,5 +864,124 @@
       },
       "honest": "Cheap kit builders exist, and some are good. If you enjoy writing your own bio and sorting your own photos, use one. This is for the musician who would rather play, and wants someone with an editor’s eye to make the call on what a booker sees first."
     }
+  },
+  "forfaitIa": {
+    "meta": {
+      "title": "AI automation for the admin of service businesses",
+      "description": "I automate what your team retypes by hand: emails, records, quotes. For service businesses of 20 to 200 people in Belgium. A free call, then one fixed price per automation."
+    },
+    "cta": "Book a 20-minute call",
+    "hero": {
+      "kicker": "Forfait IA, by Boris Rorsvort",
+      "h1": "AI automation for the admin of service businesses",
+      "lead": "Emails sorted, contact records filled in, quotes completed: whatever your team retypes by hand, I hand it to an automation connected to the tools you already use. One fixed price per automation, no forced subscription.",
+      "honest": "If I don’t see a gain during the call, I’ll tell you, and we stop there.",
+      "photoAlt": "Boris Rorsvort in a dark jacket, in an office",
+      "floatLabel": "Already running",
+      "floatText": "Two of these automations already run every day, for me and at AF Booking (Fabrice Alleman)."
+    },
+    "tasks": {
+      "h2": "A few examples of what I automate.",
+      "h2Muted": "We always start from what wastes your time.",
+      "items": {
+        "mail": {
+          "title": "Email sorting",
+          "text": "Every incoming message is read, labelled and filed in the right folder or spreadsheet."
+        },
+        "base": {
+          "title": "Database enrichment",
+          "text": "Your contact records fill themselves in with the details and information they’re missing."
+        },
+        "prospects": {
+          "title": "Research and prospecting",
+          "text": "A list of companies to contact, found and sorted, with a first draft message for each one."
+        },
+        "docs": {
+          "title": "Automatic document creation",
+          "text": "Quotes, contracts and forms fill themselves in with information you already have."
+        },
+        "sync": {
+          "title": "Data sync",
+          "text": "Something entered in one tool shows up in the others without anyone typing it again."
+        },
+        "reply": {
+          "title": "Automatic replies",
+          "text": "Questions that keep coming back get a first answer straight away, written from your own information."
+        }
+      }
+    },
+    "statement": {
+      "h2": "Boris Rorsvort, musician and developer",
+      "before": "Information your team has entered once should never be",
+      "strong": "typed again",
+      "after": ".",
+      "bio": "I’m a musician and I book gigs: venues, contracts, follow-ups and a lot of email. I automated that admin for myself first, before offering it to small businesses."
+    },
+    "steps": {
+      "h2": "Steps and prices",
+      "intro": "All prices exclude VAT. After each step, you decide whether we go on.",
+      "items": {
+        "call": {
+          "title": "A 20-minute call",
+          "price": "Free",
+          "text": "You show me what the team retypes, and I tell you what can go."
+        },
+        "offer": {
+          "title": "A written proposal",
+          "price": "Free",
+          "text": "What I’ll build, on which tools, with which AI models and which hosting, and the fixed price."
+        },
+        "build": {
+          "title": "The build",
+          "price": "From €2,000 excl. VAT",
+          "text": "One fixed price per automation: I build it, connect it to your tools and show the team how to use it."
+        },
+        "care": {
+          "title": "Upkeep",
+          "price": "From €150 a month excl. VAT",
+          "text": "Optional, only if you choose it: I keep an eye on the automation and adapt it when a tool changes."
+        }
+      }
+    },
+    "faq": {
+      "h2": "Questions owners ask",
+      "items": {
+        "who": {
+          "q": "Who is it for?",
+          "a": "Service businesses of 20 to 200 people in Belgium, events companies first. If your team has already automated these tasks, it’s probably not for you."
+        },
+        "price": {
+          "q": "What if a tool changes after the project?",
+          "a": "I adapt the automation on a quote, or as part of the upkeep if you chose it. Without upkeep, there’s nothing to pay each month."
+        },
+        "data": {
+          "q": "What about our data?",
+          "a": "The AI models and the hosting are chosen case by case, with you."
+        },
+        "tools": {
+          "q": "Do we have to change tools?",
+          "a": "No. The automation plugs into the tools your team already uses, when they allow it; I’ll tell you during the call."
+        }
+      }
+    },
+    "contact": {
+      "h2": "A 20-minute call with me",
+      "lead": "Pick a slot in my calendar. To make the call worth it, jot down the three tasks your team retypes most often.",
+      "next": {
+        "reply": "You pick the slot that suits you",
+        "call": "A 20-minute call, with me",
+        "honest": "If I don’t see a gain, I’ll tell you and we stop there"
+      }
+    },
+    "diagram": {
+      "alt": "An automation in the middle, connected to the team’s tools: email, spreadsheet, contact database, quotes, schedule and invoices.",
+      "center": "Automation",
+      "mail": "Email",
+      "sheet": "Spreadsheet",
+      "contacts": "Contacts",
+      "quote": "Quotes",
+      "planning": "Schedule",
+      "invoice": "Invoices"
+    }
   }
 }

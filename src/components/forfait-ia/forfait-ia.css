@@ -1,0 +1,626 @@
+/* ==========================================================================
+   Aubuscule · Forfait IA (/fr/forfait-ia)
+   Direction: the task examples set large on one flat band in the site accent
+   (docs/DESIGN.md). Colours, fonts and buttons are the site's own
+   (src/styles/tokens.css, shared.css): this file adds layout only, plus the
+   few variables the kit's moments and diagram read.
+   ========================================================================== */
+
+html:has(main.fia) {
+  /* the kit's moments and diagram read these */
+  --font-display: var(--font-space-grotesk), 'Space Grotesk', sans-serif;
+  --font-text: var(--font-space-grotesk), 'Space Grotesk', sans-serif;
+  --display-weight: 500;
+  --display-tracking: -0.025em;
+  --t-h2: clamp(34px, 5.4vw, 80px);
+  --muted: var(--ink-mute);
+  --action: var(--accent);
+  --card: var(--surface);
+  --fia-nav: 62px;
+  --fia-edge: 120px;
+  --fia-screen: 100svh;
+  /* the band is the site accent, its text the accent's own foreground (12:1 light, 7.4:1 dark) */
+  --fia-band: var(--accent);
+  --fia-band-ink: var(--accent-fg);
+  --fia-band-soft: color-mix(in srgb, var(--accent-fg) 84%, var(--accent));
+  background: var(--bg);
+}
+
+/* body copy on this page runs in the site's --ink (8.6:1 on --bg) so long text keeps 7:1;
+   headings take the site's --heading-ink as on every other page */
+.fia {
+  --ink-soft: var(--ink);
+  --accent-text: var(--heading-ink);
+}
+
+.fia {
+  color: var(--ink);
+  background: var(--bg);
+}
+
+/* One container for the nav, every section and the footer: 120px margins at 1440, 1200px at most */
+.fia-wrap,
+main.fia .fia-wrap,
+html:has(main.fia) .nav-inner,
+html:has(main.fia) .footer-main,
+html:has(main.fia) .footer-bottom {
+  box-sizing: border-box;
+  width: min(1200px, 100% - 2 * var(--fia-edge));
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+/* the page's split: 12 columns, the right column starts on column 8 */
+.fia-split {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+  align-items: start;
+}
+
+.fia-split > :first-child {
+  grid-column: 1 / span 7;
+  padding-right: var(--sp-10);
+}
+
+.fia-split > :last-child {
+  grid-column: 8 / -1;
+}
+
+/* The nav floats over the page (same look as the site's sticky bar) so every section is one screen and
+   starts on a whole screen; each section's top padding clears it. */
+@media (min-width: 1024px) {
+  html:has(main.fia) header.nav {
+    position: fixed;
+    inset: 0 0 auto 0;
+  }
+  main.fia .fia-hero,
+  main.fia .fia-band,
+  main.fia .fia-section {
+    box-sizing: border-box;
+    height: 100vh;
+    min-height: 0;
+  }
+  main.fia .fia-hero {
+    padding-top: calc(var(--fia-nav) + var(--sp-8));
+  }
+}
+
+/* ---- Type ------------------------------------------------------------- */
+
+.fia-h1 {
+  font-size: clamp(40px, 5vw, 72px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+  color: var(--heading-ink);
+  text-wrap: balance;
+  max-width: 15ch;
+}
+
+.fia-h2 {
+  font-size: clamp(30px, 3.4vw, 48px);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  color: var(--heading-ink);
+  max-width: 24ch;
+  text-wrap: balance;
+}
+
+.fia-h2 .muted {
+  color: var(--ink-mute);
+}
+
+.fia-kicker {
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--heading-ink);
+}
+
+.fia-lead {
+  max-width: 44ch;
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.fia-honest {
+  max-width: 44ch;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+/* ---- Buttons and links (the kit's motion layer animates .btn) ----------- */
+
+.fia .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 var(--sp-6);
+  border: 0;
+  border-radius: 2px;
+  font: 500 16px/1 var(--font-space-grotesk), 'Space Grotesk', sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.fia .btn--primary {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+.fia a:focus-visible,
+.fia button:focus-visible,
+.fia :is(input, select, textarea):focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.fia ::selection {
+  background: color-mix(in srgb, var(--accent) 24%, transparent);
+}
+
+/* ---- Hero (dealt: split, photograph right, one float card) ------------- */
+
+.fia-hero {
+  min-height: var(--fia-screen);
+  display: flex;
+  align-items: center;
+  padding: var(--sp-12) 0;
+}
+
+
+.fia-hero__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+}
+
+.fia-hero__actions {
+  margin-top: var(--sp-2);
+}
+
+.fia-hero__media {
+  position: relative;
+}
+
+.fia-photo {
+  margin: 0;
+  height: min(716px, calc(var(--fia-screen) - 2 * var(--sp-12)));
+  min-height: 420px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--surface-dark);
+}
+
+.fia-photo > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.fia-float {
+  position: absolute;
+  left: var(--sp-6);
+  bottom: var(--sp-6);
+  z-index: 2;
+  width: min(300px, calc(100% - 2 * var(--sp-6)));
+  padding: var(--sp-4) var(--sp-5);
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1_5);
+}
+
+.fia-float__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--ink-mute);
+}
+
+.fia-float__label::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: fia-breathe 2.4s ease-in-out infinite;
+}
+
+.fia-float__text {
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+@keyframes fia-breathe {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+/* ---- The six tasks: the one flat ink-blue band ------------------------- */
+
+.fia-band {
+  min-height: var(--fia-screen);
+  display: flex;
+  align-items: center;
+  padding: var(--sp-20) 0;
+  background: var(--fia-band);
+  color: var(--fia-band-ink);
+}
+
+
+.fia-band .fia-h2 {
+  color: var(--fia-band-ink);
+  max-width: 30ch;
+}
+
+.fia-band .fia-h2 .muted {
+  color: var(--fia-band-soft);
+}
+
+.fia-tasks {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--sp-16);
+  margin-top: var(--sp-8);
+}
+
+.fia-task {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-5) 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.32);
+}
+
+.fia-task__title {
+  font-size: clamp(24px, 2.3vw, 34px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--fia-band-ink);
+}
+
+.fia-task__text {
+  max-width: 46ch;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--fia-band-ink);
+}
+
+/* ---- Icons (kit glyphs, drawn in ink; white on the band) ---------------- */
+
+.fia-ic {
+  display: block;
+  flex: none;
+  width: 28px;
+  height: 28px;
+}
+
+.fia-ic--band {
+  filter: invert(1);
+  margin-bottom: var(--sp-1);
+}
+
+html[data-theme='dark'] .fia-ic:not(.fia-ic--band) {
+  filter: invert(1);
+}
+
+html[data-theme='dark'] .fia-ic--band {
+  filter: none;
+}
+
+.fia-faq__q {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.fia-next {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  padding: var(--sp-2) var(--sp-8);
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
+}
+
+.fia-next__item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: var(--sp-6) 0;
+  font-size: 19px;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.fia-next__item + .fia-next__item {
+  border-top: 1px solid var(--hairline);
+}
+
+/* ---- Sections --------------------------------------------------------- */
+
+.fia-section {
+  min-height: var(--fia-screen);
+  display: flex;
+  align-items: center;
+  padding: var(--sp-20) 0;
+  border-top: 1px solid var(--hairline);
+}
+
+
+.fia-band + .fia-section {
+  border-top: 0;
+}
+
+/* statement (moment: word-highlight) */
+.fia-statement__text {
+  max-width: 22ch;
+  margin-top: var(--sp-8);
+  font-size: clamp(26px, 3vw, 44px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  color: var(--ink);
+}
+
+.fia-statement__text strong {
+  font-weight: inherit;
+  color: var(--accent-text);
+}
+
+.fia-statement__bio {
+  max-width: 52ch;
+  margin-top: var(--sp-12);
+  font-size: 22px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+/* steps and prices: four cards in a row, one number, one title, one price each */
+
+.fia-pricing__intro {
+  max-width: 60ch;
+  margin-top: var(--sp-5);
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.fia-steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: var(--sp-12);
+}
+
+.fia-step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-7) var(--sp-6);
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
+}
+
+/* the upkeep is an option: same card, dashed edge, no shadow */
+.fia-step--option {
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--ink-mute);
+  box-shadow: none;
+}
+
+.fia-diagram {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+  background: var(--surface);
+  padding: var(--sp-6);
+}
+
+.fia-step__n {
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  color: var(--heading-ink);
+}
+
+.fia-step__title {
+  font-size: clamp(22px, 2vw, 28px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.fia-step__price {
+  padding-bottom: var(--sp-3);
+  border-bottom: 1px solid var(--hairline);
+  font-size: clamp(18px, 1.5vw, 21px);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--heading-ink);
+}
+
+.fia-step__text {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+/* questions */
+.fia-faq {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--sp-16);
+  row-gap: var(--sp-10);
+  margin-top: var(--sp-14);
+}
+
+.fia-faq__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2_5);
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--hairline);
+}
+
+.fia-faq__q {
+  font-size: clamp(22px, 2.3vw, 30px);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.fia-faq__a {
+  max-width: 48ch;
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+/* contact */
+
+.fia-contact__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+}
+
+.fia-contact__lead {
+  max-width: 42ch;
+  font-size: 20px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+/* ---- Motion preference ------------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  .fia-float__label::before {
+    animation: none;
+  }
+}
+
+/* ---- Responsive (1023 / 719 / 479) ------------------------------------ */
+
+@media (max-width: 1023px) {
+  html:has(main.fia) {
+    --fia-edge: 48px;
+  }
+  .fia-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fia-split {
+    grid-template-columns: 1fr;
+    row-gap: var(--sp-10);
+  }
+  .fia-split > :first-child,
+  .fia-split > :last-child {
+    grid-column: 1;
+    padding-right: 0;
+  }
+  .fia-photo {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (max-width: 719px) {
+  html:has(main.fia) {
+    --fia-edge: 20px;
+  }
+  .fia-hero {
+    padding: var(--sp-8) 0 var(--sp-12);
+  }
+  .fia-band,
+  .fia-section {
+    padding: var(--sp-16) 0;
+  }
+  .fia-tasks,
+  .fia-faq {
+    grid-template-columns: 1fr;
+  }
+  .fia-faq {
+    row-gap: var(--sp-6);
+  }
+  .fia-lead {
+    font-size: 18px;
+  }
+  .fia-statement__bio {
+    font-size: 18px;
+  }
+  .fia .btn {
+    width: 100%;
+  }
+  .fia-steps {
+    grid-template-columns: 1fr;
+  }
+  .fia-hero {
+    padding: var(--sp-6) 0 var(--sp-8);
+  }
+  .fia-photo {
+    aspect-ratio: 16 / 9;
+  }
+  .fia-band,
+  .fia-section {
+    padding: var(--sp-12) 0;
+  }
+  .fia-statement__text {
+    margin-top: var(--sp-8);
+  }
+  .fia-statement__bio {
+    margin-top: var(--sp-8);
+  }
+  .fia-next {
+    padding: 0 var(--sp-5);
+  }
+}
+
+/* the prices open at the top of their screen, so their heading never shares a screen with the statement */
+.fia-pricing__cta {
+  margin-top: var(--sp-10);
+}
+
+@media (min-width: 1024px) {
+  main.fia #prix {
+    align-items: flex-start;
+    padding-top: 160px;
+  }
+  /* the nav floats over the page: keep a focused or linked element clear of it */
+  html:has(main.fia) {
+    scroll-padding-top: calc(var(--fia-nav) + var(--sp-6));
+  }
+  .fia-diagram {
+    --p-h: 520px;
+    align-items: stretch;
+  }
+  .fia-diagram > .dg {
+    width: 100%;
+    min-height: 470px;
+  }
+}
