@@ -21,3 +21,10 @@ test('i18n: fr, en et nl ont exactement les mêmes clés', () => {
   assert.deepEqual(nl.filter((k) => !fr.includes(k)), [], 'clés nl absentes de fr')
   assert.deepEqual(fr.filter((k) => !en.includes(k) || !nl.includes(k)), [], 'clés fr absentes de en ou nl')
 })
+
+test('i18n: libellés du bouton Contact', () => {
+  assert.equal(load('fr').nav.contactCta, 'Parler de votre projet')
+  assert.equal(load('en').nav.contactCta, 'Talk about your project')
+  assert.equal(load('nl').nav.contactCta, 'Vertel over uw project')
+  for (const l of LOCALES) assert.equal(load(l).nav.contact, 'Contact')
+})

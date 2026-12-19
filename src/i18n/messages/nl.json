@@ -19,7 +19,9 @@
     "themeLight": "Activeer lichte modus",
     "themeDark": "Activeer donkere modus",
     "products": "Producten",
-    "dev": "Engineering & Dev"
+    "dev": "Engineering & Dev",
+    "contact": "Contact",
+    "contactCta": "Vertel over uw project"
   },
   "footer": {
     "tagline": "We leveren geen projecten op. We verduidelijken een nood, bouwen een oplossing, geven de sleutels door.",

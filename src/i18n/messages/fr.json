@@ -19,7 +19,9 @@
     "themeLight": "Activer le mode clair",
     "themeDark": "Activer le mode sombre",
     "products": "Produits",
-    "dev": "Ingénierie & Dev"
+    "dev": "Ingénierie & Dev",
+    "contact": "Contact",
+    "contactCta": "Parler de votre projet"
   },
   "footer": {
     "tagline": "On ne livre pas des projets. On éclaire un besoin, on construit une solution, on transmet les clés.",
