@@ -172,6 +172,8 @@ const VISUAL_COMPONENTS = {
 
 export function DevShowcase() {
   const t = useTranslations('dev.showcase')
+  // Read link fields from the raw object: next-intl turns a null leaf into its key path.
+  const items = t.raw('items') as Record<string, { linkHref: string | null; external: boolean }>
 
   return (
     <section className="dev-section" id="realisations" aria-labelledby="dev-showcase-heading">
@@ -187,9 +189,8 @@ export function DevShowcase() {
         {PROJECT_KEYS.map((key) => {
           const Visual = VISUAL_COMPONENTS[key]
           // A null linkHref means the project has no public page yet: offer a call instead.
-          const linkHref = t.raw(`items.${key}.linkHref`) as string | null
+          const { linkHref, external: isExternal } = items[key]
           const linkText = t(`items.${key}.linkText`)
-          const isExternal = t.raw(`items.${key}.external`) === true
 
           return (
             <li key={key} className="dev-project-card">

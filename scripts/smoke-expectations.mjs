@@ -100,3 +100,10 @@ expectations.push(
   ok('/en/dev', { label: '/dev en', contains: ['<title>Custom software and apps', 'Talk about your project', '"name":"Custom development"'] }),
   ok('/nl/dev', { label: '/dev nl', contains: ['<title>Software op maat en apps', 'Vertel over uw project', '"name":"Ontwikkeling op maat"'] }),
 )
+
+// Lot 3 : la fiche E-Ink Planner n'a pas de page publique, elle propose un appel.
+expectations.push(
+  ...['fr', 'en', 'nl'].map((l) =>
+    ok(`/${l}/dev`, { label: 'E-Ink Planner', match: /class="dev-project-note">[^<]+<\/p><a href="https:\/\/cal\.com\/aubuscule\/quick-call"/, notMatch: /href="dev\.showcase/ }),
+  ),
+)
