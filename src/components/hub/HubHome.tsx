@@ -6,10 +6,10 @@ import { useTranslations } from 'next-intl'
 import { Mark } from '@/components/shared/Mark'
 import { Starfield } from './Starfield'
 
-// Each block leads to its pillar page. Design points to /agency until /design ships (lot 4).
+// Each block leads to its pillar page.
 const pillars = [
   { key: 'dev', href: '/dev' },
-  { key: 'design', href: '/agency' },
+  { key: 'design', href: '/design' },
   { key: 'automation', href: '/automation-ai' },
 ] as const
 

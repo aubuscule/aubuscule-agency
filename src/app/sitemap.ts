@@ -14,6 +14,7 @@ export const sitemapPaths = [
   '/products/remplate/faq',
   '/products/zones-tonales',
   '/dev',
+  '/design',
   '/epk',
   '/automation-ai',
 ] as const

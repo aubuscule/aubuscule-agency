@@ -22,7 +22,7 @@ import {
 
 const REPO_ROOT = fileURLToPath(new URL('..', import.meta.url));
 
-test('sitemapRoutes: all 10 routes are automatically derived with page, files, and namespaces', () => {
+test('sitemapRoutes: all 11 routes are automatically derived with page, files, and namespaces', () => {
   const expectedPaths = [
     '',
     '/agency',
@@ -32,6 +32,7 @@ test('sitemapRoutes: all 10 routes are automatically derived with page, files, a
     '/products/remplate/faq',
     '/products/zones-tonales',
     '/dev',
+    '/design',
     '/epk',
     '/automation-ai',
   ];
@@ -750,7 +751,7 @@ test('CLI: node scripts/sitemap-stamp.mjs --check exits with code 0 when clean',
     ['scripts/sitemap-stamp.mjs', '--check'],
     { cwd: REPO_ROOT, encoding: 'utf8' }
   );
-  assert.match(stdout, /All 10 sitemap paths are up to date/);
+  assert.match(stdout, /All 11 sitemap paths are up to date/);
 });
 
 test('simplicity: sitemap-routes.mjs does not import typescript compiler API', () => {
