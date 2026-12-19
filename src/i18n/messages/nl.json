@@ -2,8 +2,8 @@
   "skipLink": "Ga naar hoofdinhoud",
   "meta": {
     "siteTitle": "Aubuscule",
-    "homeTitle": "Aubuscule, Websites, Maatwerk Apps & Audio/Videostudio",
-    "siteDescription": "Websites, maatwerk apps, automatisering en een volledig audio/videostudio, voor bedrijven, creatieven, artiesten en iedereen die liever focust op zijn echte werk.",
+    "homeTitle": "Aubuscule · Software op maat, visuele identiteit, AI-automatisering",
+    "siteDescription": "Software op maat, visuele identiteit en AI-automatisering: ik bouw uw apps, ontwerp uw beeld en automatiseer de administratie van uw team, vanuit Brussel.",
     "agencyTitle": "Aubuscule, Digitale Ambachtslieden voor Artiesten",
     "agencyDescription": "Aubuscule begeleidt artiesten, digitaal, audio, video en administratief. Muzikanten, beeldende kunstenaars, performers: twee ambachtslieden ten dienste van uw project.",
     "agencyOgDescription": "Digitale, audio-, video- en administratieve begeleiding voor muzikanten, beeldende kunstenaars en artiesten.",
@@ -32,23 +32,23 @@
     "linkedin": "LinkedIn"
   },
   "home": {
-    "subtitle": "We bouwen websites, apps op maat en automatiseringen, en runnen een volledig audio/videostudio, voor bedrijven, makers, artiesten, of iedereen die liever focust op zijn echte werk.",
-    "cardsSectionLabel": "Secties",
-    "cards": {
-      "agency": {
-        "label": "Bureau",
-        "title": "Diensten voor artiesten",
-        "desc": "Website, EPK, foto, opname, mix, clip, live-opname, distributie, automatisering, vier domeinen, één team."
-      },
-      "products": {
-        "label": "Producten",
-        "title": "Software",
-        "desc": "Maatwerksoftware die uw leven makkelijker maakt."
-      },
+    "subtitle": "Ik bouw software op maat, ontwerp visuele identiteiten en automatiseer de administratie die uw team met de hand overtypt.",
+    "pillarsSectionLabel": "Wat ik doe",
+    "pillars": {
       "dev": {
-        "label": "Engineering",
-        "title": "Maatwerk & Automatisering",
-        "desc": "Gespecialiseerde software, systeemintegratie en workflowautomatisering zonder overtollige schuld."
+        "label": "Ontwikkeling",
+        "title": "Software en apps op maat",
+        "desc": "Apps voor Windows, macOS, Linux en het web, en koppelingen tussen uw tools. U krijgt de code en de sleutels."
+      },
+      "design": {
+        "label": "Design",
+        "title": "Identiteit, logo, website, audio en video",
+        "desc": "Een logo, een website van één pagina, een EPK of een videoclip: alles wat mensen van uw project zien."
+      },
+      "automation": {
+        "label": "Automation",
+        "title": "De administratie van uw team, tegen een vaste prijs",
+        "desc": "E-mails gesorteerd, fiches aangevuld, offertes ingevuld. Eén vaste prijs per automatisering, zonder verplicht abonnement."
       }
     }
   },

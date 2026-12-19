@@ -2,8 +2,8 @@
   "skipLink": "Skip to main content",
   "meta": {
     "siteTitle": "Aubuscule",
-    "homeTitle": "Aubuscule, Websites, Custom Apps & Audio/Video Studio",
-    "siteDescription": "We build websites, custom apps and automation, and run a full audio/video studio, for businesses, creators, artists, or anyone who'd rather focus on their work.",
+    "homeTitle": "Aubuscule · Custom software, visual identity, AI automation",
+    "siteDescription": "Custom software, visual identity and AI automation: I build your apps, design your image and automate your team’s admin, from Brussels.",
     "agencyTitle": "Aubuscule, Digital Artisans for Artists",
     "agencyDescription": "Aubuscule supports artists, digital, audio, video and administrative. Musicians, visual artists, performers: two artisans at the service of your project.",
     "agencyOgDescription": "Digital, audio, video and administrative support for musicians, visual artists and performers.",
@@ -32,23 +32,23 @@
     "linkedin": "LinkedIn"
   },
   "home": {
-    "subtitle": "We build websites, custom apps and automation, and run a full audio/video studio, for businesses, creators, artists, or anyone who'd rather focus on their actual work.",
-    "cardsSectionLabel": "Sections",
-    "cards": {
-      "agency": {
-        "label": "Agency",
-        "title": "Services for artists",
-        "desc": "Website, EPK, photo, recording, mix, music video, live capture, distribution, automation, four domains, one team."
-      },
-      "products": {
-        "label": "Products",
-        "title": "Software",
-        "desc": "Custom software that makes your life easier."
-      },
+    "subtitle": "I build custom software, design visual identities and automate the admin your team keeps retyping by hand.",
+    "pillarsSectionLabel": "What I do",
+    "pillars": {
       "dev": {
-        "label": "Engineering",
-        "title": "Custom Software & Automation",
-        "desc": "Specialized software, system integration, and workflow automation without technical debt."
+        "label": "Development",
+        "title": "Custom software and apps",
+        "desc": "Apps for Windows, macOS, Linux and the web, and bridges between your tools. You get the code and the keys."
+      },
+      "design": {
+        "label": "Design",
+        "title": "Identity, logo, website, audio and video",
+        "desc": "A logo, a one-page site, an EPK or a music video: everything people see of your project."
+      },
+      "automation": {
+        "label": "Automation",
+        "title": "Your team’s admin, at a fixed price",
+        "desc": "Emails sorted, records filled in, quotes drafted. One fixed price per automation, no forced subscription."
       }
     }
   },

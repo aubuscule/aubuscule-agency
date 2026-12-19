@@ -28,3 +28,13 @@ test('i18n: libellés du bouton Contact', () => {
   assert.equal(load('nl').nav.contactCta, 'Vertel over uw project')
   for (const l of LOCALES) assert.equal(load(l).nav.contact, 'Contact')
 })
+
+test('i18n: accueil sans studio, trois piliers', () => {
+  for (const l of LOCALES) {
+    const m = load(l)
+    assert.doesNotMatch(m.meta.homeTitle + m.meta.siteDescription, /studio/i, l)
+    assert.deepEqual(Object.keys(m.home.pillars), ['dev', 'design', 'automation'], l)
+    assert.equal(m.home.cards, undefined, l)
+    for (const k of ['dev', 'design', 'automation']) assert.equal(m.home.pillars[k].label, m.nav[k], `${l} ${k}`)
+  }
+})
