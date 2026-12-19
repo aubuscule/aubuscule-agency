@@ -10,25 +10,11 @@ const testimonials = [
     photo: '/img/yovanny-adant.png',
   },
   {
-    slug: 'vincent',
-    quote: "«\u00A0En studio, Aubuscule a le sens du détail et l'oreille du lynx des steppes\u00A0»",
-    name: 'Vincent Mardens',
-    initials: 'VM',
-    photo: '/img/vincent-mardens.jpg',
-  },
-  {
     slug: 'guy',
     quote: "«\u00A0Bosser avec Aubuscule c'est la créativité et la bonne humeur assurée pour un résultat qui déchire sa mère la congolaise\u00A0»",
     name: 'Guy Waku',
     initials: 'GW',
     photo: '/img/guy-waku.webp',
-  },
-  {
-    slug: 'david',
-    quote: "«\u00A0C'était vraiment sympa de travailler sur la musique d'animations avec Aubuscule\u00A0!\u00A0»",
-    name: 'David Freedman',
-    initials: 'DF',
-    photo: '/img/david-freedman.jpg',
   },
   {
     slug: 'rakel',

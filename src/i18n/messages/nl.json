@@ -37,8 +37,8 @@
       },
       "design": {
         "label": "Design",
-        "title": "Identiteit, logo, website, audio en video",
-        "desc": "Een logo, een website van één pagina, een EPK of een videoclip: alles wat mensen van uw project zien."
+        "title": "Identiteit, logo, website",
+        "desc": "Een logo, een visuele identiteit, een website van één pagina : alles wat mensen van uw project zien."
       },
       "automation": {
         "label": "Automation",
@@ -52,9 +52,7 @@
     "h2": "Wat zij zeggen",
     "roles": {
       "yovanny": "Schepper van de UDU",
-      "vincent": "Saxofonist (Maurane etc.)",
       "guy": "Producer",
-      "david": "Regisseur (animatie)",
       "rakel": "Accordeoniste, componiste",
       "fabrice": "Saxofonist, componist"
     }
@@ -472,18 +470,18 @@
   "design": {
     "meta": {
       "title": "Visuele identiteit, logo en website",
-      "description": "Visuele identiteit, logo, website van één pagina en EPK, video en audio: we ontwerpen hoe uw project eruitziet en klinkt, vanuit Brussel.",
-      "ogDescription": "Logo, website van één pagina, EPK, videoclip en mix: wat mensen van uw project zien en horen."
+      "description": "Visuele identiteit, logo en website van één pagina: we ontwerpen hoe uw project eruitziet, vanuit Brussel.",
+      "ogDescription": "Logo, visuele identiteit en website van één pagina: wat mensen van uw project zien."
     },
     "hero": {
-      "eyebrow": "Identiteit, website, audio en video",
-      "h1": "We ontwerpen wat mensen van uw project zien voordat ze u ontmoeten.",
-      "sub": "Een logo, een website van één pagina, een EPK, een videoclip of een mix: <bold>we ontwerpen hoe uw project eruitziet en klinkt</bold>. We werken vooral voor muzikanten en artiesten, maar niet alleen.",
+      "eyebrow": "Identiteit, logo, website",
+      "h1": "We ontwerpen uw identiteit.",
+      "sub": "Een logo, kleuren, lettertypes, een website van één pagina: <bold>we ontwerpen hoe uw project eruitziet</bold>, zodat het overal standhoudt, van visitekaartje tot scherm. We werken vooral voor muzikanten en artiesten, maar niet alleen.",
       "ctaWork": "Bekijk het werk"
     },
     "offers": {
       "eyebrow": "Aanbod",
-      "h2": "Van logo tot master",
+      "h2": "Van logo tot website",
       "lead": "Elk aanbod staat op zichzelf of gaat samen met de andere.",
       "identity": {
         "num": "01",
@@ -499,34 +497,19 @@
       },
       "site": {
         "num": "02",
-        "title": "Website van één pagina en EPK",
-        "desc": "Eén pagina, één link, alles wat een programmator zoekt: bio, foto’s, muziek, video’s, data, contact.",
+        "title": "Website van één pagina",
+        "desc": "Eén pagina, één link, alles wat uw bezoekers zoeken: voorstelling, foto’s, data, contact.",
         "items": [
-          "Bio in de derde persoon",
-          "Persfoto’s, geselecteerd en geretoucheerd",
-          "Spelers voor Spotify, Apple Music en Bandcamp",
+          "Voorstelling in de derde persoon",
+          "Foto’s, geselecteerd en geretoucheerd",
           "Agenda gekoppeld aan een Google Sheet die u zelf bijwerkt",
-          "Perspakket om te downloaden",
-          "Technische fiche en podiumplan"
+          "Perspakket om te downloaden"
         ],
         "priceLabel": "Prijs",
-        "price": "600 €",
+        "price": "Vanaf 600 €",
         "turnaroundLabel": "Doorlooptijd",
-        "turnaround": "Twee weken vanaf de dag dat uw materiaal binnenkomt",
+        "turnaround": "Vanaf twee weken na ontvangst van uw materiaal",
         "guarantee": "Is het niet beter dan wat u nu hebt, dan betaalt u niets."
-      },
-      "av": {
-        "num": "03",
-        "title": "Audio en video",
-        "desc": "Het geluid en de beelden die in de EPK gaan, of eruit komen: opname, mix en master, videoclip, livesessie. Éric doet ze samen met ons.",
-        "items": [
-          "Multitrack-studiodag",
-          "Mix en mastering, per nummer",
-          "Muziek op maat, zonder AI",
-          "Montage voor sociale media",
-          "Regie van videoclips",
-          "Akoestische livesessie"
-        ]
       }
     },
     "process": {
@@ -537,27 +520,32 @@
         "s1": {
           "num": "01",
           "title": "We bekijken wat u al heeft",
-          "text": "Logo, website, affiches, oude flyers: we zetten op een rij wat er bestaat, houden wat nog standhoudt en merken op wat u niet meer weerspiegelt."
+          "text": "Logo, website, affiches, oude flyers: we zetten op een rij wat er bestaat, houden wat nog standhoudt en merken op wat u niet meer weerspiegelt.",
+          "tag": "Bestaand"
         },
         "s2": {
           "num": "02",
           "title": "We vragen u uit",
-          "text": "Een lang gesprek over waar u vandaan komt, wat u afwijst en wie zich erin moet herkennen. We zoeken referenties: merken die u mooi vindt en andere die u niet kunt uitstaan."
+          "text": "Een lang gesprek over waar u vandaan komt, wat u afwijst en wie zich erin moet herkennen. We zoeken referenties: merken die u mooi vindt en andere die u niet kunt uitstaan.",
+          "tag": "Gesprek"
         },
         "s3": {
           "num": "03",
           "title": "We doen meerdere voorstellen",
-          "text": "Drie duidelijk verschillende richtingen, getoond in gebruik op een website en een affiche, niet alleen een logo op een witte achtergrond."
+          "text": "Drie duidelijk verschillende richtingen, getoond in gebruik op een website en een affiche, niet alleen een logo op een witte achtergrond.",
+          "tag": "Drie pistes"
         },
         "s4": {
           "num": "04",
           "title": "We graven dieper in uw keuze",
-          "text": "We werken het gekozen spoor uit met meer voorbeelden: varianten, kleuren, lettertypes, een tiental toepassingen, tot het klein en groot standhoudt."
+          "text": "We werken het gekozen spoor uit met meer voorbeelden: varianten, kleuren, lettertypes, een tiental toepassingen, tot het klein en groot standhoudt.",
+          "tag": "Eén piste"
         },
         "s5": {
           "num": "05",
           "title": "We passen het overal toe",
-          "text": "Visitekaartje, website, sociale media, briefpapier, andere projecten: we werken het uit met eenvoudige regels zodat u zonder ons verder kunt."
+          "text": "Visitekaartje, website, sociale media, briefpapier, andere projecten: we werken het uit met eenvoudige regels zodat u zonder ons verder kunt.",
+          "tag": "Overal"
         }
       }
     },
@@ -576,16 +564,16 @@
         "gaffer": {
           "name": "Le Gaffer",
           "desc": "Stukken plakband over de letters geplakt.",
-          "shot": "Visitekaartje, voor- en achterkant",
+          "shot": "Affiche van het minifestival",
           "logoAlt": "Logo van Le Gaffer: een ster van gekruiste plakbandstroken en het woord “transversale” in groene hoofdletters.",
-          "shotAlt": "Mock-up van Le Gaffer: een groen visitekaartje en een oranje achterkant, met stroken wit plakband."
+          "shotAlt": "Voorbeeldaffiche van de piste Le Gaffer: een groepsfoto uitgesneden als sterretje op een groene achtergrond, ‘Mini-festival’ in grote witte hoofdletters, de datum op een stuk oranje tape."
         },
         "placeLibre": {
           "name": "La Place libre",
           "desc": "Gekleurde stippen rond een lege plek.",
-          "shot": "Merkteken en woordmerk, in kleur en in zwart",
+          "shot": "Affiche van het minifestival",
           "logoAlt": "Logo van La Place libre: gekleurde stippen in een cirkel, daarna “transversale” in rood.",
-          "shotAlt": "Plaat van La Place libre: het merkteken en woordmerk in kleur, daarna in zwart-wit."
+          "shotAlt": "Voorbeeldaffiche van de piste La Place libre: een groepsfoto omringd door gekleurde bollen op een witte achtergrond, daaronder ‘Mini-festival’ in wit op een groene balk."
         },
         "strates": {
           "name": "Strates",
@@ -599,54 +587,21 @@
     "work": {
       "eyebrow": "Realisaties",
       "h2": "Wat we ontwierpen",
-      "lead": "Eerst ons eigen merk, en perspagina’s die u meteen kunt openen.",
-      "branding": {
-        "title": "Aubuscule",
-        "type": "Identiteit · Logo · Designtokens",
-        "summary": "Het eclipsmerk, het violette palet en de twee lettertypes van deze site: we ontwierpen onze eigen identiteit, en ze houdt stand van visitekaartje tot donkere modus.",
-        "linkText": "Op deze pagina, licht en donker"
+      "lead": "Producten waarvan we de interface en de website ontwierpen, voor iedereen te openen.",
+      "remplate": {
+        "title": "Remplate",
+        "type": "Website en app · macOS",
+        "summary": "Een app om uw eigen sjablonen via wifi op een reMarkable-tablet te zetten, zonder aan systeembestanden te komen. We ontwierpen het venster van de app en de website die haar voorstelt.",
+        "linkText": "Bekijk de website van Remplate",
+        "imageAlt": "Het venster van Remplate: het raster met sjablonen, met zoekbalk, tabbladen per categorie en de knop Add template."
       },
-      "transversale": {
-        "title": "Transversale",
-        "type": "Visuele identiteit · Bezig",
-        "summary": "We ontwerpen op dit moment de visuele identiteit van Transversale.",
-        "linkText": "Beelden volgen"
-      },
-      "shale": {
-        "title": "Shale",
-        "type": "Website van één pagina · EPK",
-        "summary": "De perskit van een Brussels folkkwartet: bio, foto’s, muziek, video en data op één pagina.",
-        "linkText": "Open de EPK van Shale",
-        "imageAlt": "Startpagina van de perskit van Shale: Celtic traditional and beyond, met knoppen om te luisteren, voor de mediakit en voor booking."
-      },
-      "justTwoLads": {
-        "title": "Just Two Lads",
-        "type": "Eenpagina-site · EPK",
-        "summary": "Het perskit van een Iers sessieduo: houten fluit, bodhrán, octaafmandoline en banjo, met mediakit, technische rider en booking.",
-        "linkText": "Open de EPK van Just Two Lads",
-        "imageAlt": "Startpagina van het perskit van Just Two Lads: Irish session music, twee muzikanten in penseeltekening, de ene met fluit, de andere met mandoline, en knoppen voor booking en mediakit."
-      },
-      "epks": {
-        "title": "Aubuscule EPKs",
-        "type": "Webplatform",
-        "summary": "Al onze perspagina’s voor artiesten en muzikanten, op één plek gehost en gebouwd om meteen te openen op een telefoon.",
-        "linkText": "Naar epk.aubuscule.com"
+      "zonesTonales": {
+        "title": "Zones Tonales",
+        "type": "Productpagina · Interactieve pdf",
+        "summary": "De productpagina en de omslag van de pdf: een donkere achtergrond, een vette titel en een rozet van cirkels die de harmonie in één oogopslag toont.",
+        "linkText": "Bekijk de pagina van Zones Tonales",
+        "imageAlt": "Omslag van de pdf Tonale Zones: vette witte titel op een donkere achtergrond en een rozet van overlappende cirkels."
       }
-    },
-    "collaborator": {
-      "eyebrow": "Medewerker",
-      "h2": "Geluid en beeld, met Éric",
-      "name": "Éric",
-      "role": "Muzikant · Compositie · Geluid",
-      "bio": "We werken met Éric aan alles wat opgenomen of gefilmd wordt. Muzikant en componist in de eerste plaats, opgeleid geluidsingenieur: hij begeleidt een nummer van opname tot mastering, en een videoclip van draaien tot montage.",
-      "photoAlt": "Éric, muzikant, componist en geluidsingenieur",
-      "specialties": "Specialiteiten",
-      "tags": [
-        "Opname",
-        "Mix / Master",
-        "Video",
-        "Videoclip"
-      ]
     },
     "cta": {
       "eyebrow": "Contact",

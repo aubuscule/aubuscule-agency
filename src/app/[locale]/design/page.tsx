@@ -7,7 +7,6 @@ import { DesignProcess } from '@/components/design/DesignProcess'
 import { DesignSheet } from '@/components/design/DesignSheet'
 import { DesignWork } from '@/components/design/DesignWork'
 import { Testimonials } from '@/components/design/Testimonials'
-import { DesignCollaborator } from '@/components/design/DesignCollaborator'
 import { DesignContact } from '@/components/design/DesignContact'
 
 export default async function DesignPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -21,7 +20,6 @@ export default async function DesignPage({ params }: { params: Promise<{ locale:
         <DesignSheet />
         <DesignWork />
         <Testimonials />
-        <DesignCollaborator />
         <DesignContact />
       </div>
     </main>
