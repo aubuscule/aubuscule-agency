@@ -8,6 +8,8 @@ export async function generateMetadata({
   const { locale, slug } = await params
   return {
     title: slug,
+    // Draft articles stay out of the index until the blog ships.
+    robots: { index: false },
     alternates: {
       canonical: `/${locale}/blog/${slug}`,
       languages: {

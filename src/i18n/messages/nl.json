@@ -11,7 +11,6 @@
   },
   "nav": {
     "ariaLabel": "Hoofdnavigatie",
-    "home": "Home",
     "agency": "Bureau",
     "blog": "Blog",
     "openMenu": "Menu openen",
@@ -19,15 +18,18 @@
     "themeLight": "Activeer lichte modus",
     "themeDark": "Activeer donkere modus",
     "products": "Producten",
-    "dev": "Engineering & Dev"
+    "dev": "Ontwikkeling",
+    "contact": "Contact",
+    "contactCta": "Vertel over uw project",
+    "design": "Design",
+    "automation": "Automation"
   },
   "footer": {
     "tagline": "We leveren geen projecten op. We verduidelijken een nood, bouwen een oplossing, geven de sleutels door.",
     "ariaLabel": "Secundaire navigatie",
     "colNavigate": "Navigeren",
     "colContact": "Contact",
-    "bookCall": "Plan een gesprek",
-    "artists": "Muzikanten · Beeldende kunstenaars · Performers"
+    "linkedin": "LinkedIn"
   },
   "home": {
     "subtitle": "We bouwen websites, apps op maat en automatiseringen, en runnen een volledig audio/videostudio, voor bedrijven, makers, artiesten, of iedereen die liever focust op zijn echte werk.",

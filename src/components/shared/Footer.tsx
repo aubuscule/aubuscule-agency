@@ -1,23 +1,15 @@
 'use client'
 
-import { Link, usePathname } from '@/i18n/navigation'
+import { Link } from '@/i18n/navigation'
 import { useTranslations } from 'next-intl'
-import { BOOKING_URL } from '@/lib/site'
+import { INSTAGRAM_URL, LINKEDIN_URL } from '@/lib/site'
 import { Logo } from './Logo'
+import { ContactButton } from './ContactButton'
+import { navLinks } from './Nav'
 
 export function Footer() {
   const t = useTranslations('footer')
   const tNav = useTranslations('nav')
-  const pathname = usePathname()
-
-  if (pathname === '/') return null
-
-  const navLinks = [
-    { href: '/', label: tNav('home') },
-    { href: '/agency', label: tNav('agency') },
-    { href: '/products', label: tNav('products') },
-    { href: '/dev', label: tNav('dev') },
-  ] as const
 
   return (
     <footer className="footer" role="contentinfo">
@@ -33,7 +25,7 @@ export function Footer() {
             <span className="label-sm footer-col-label">{t('colNavigate')}</span>
             {navLinks.map(link => (
               <Link key={link.href} href={link.href} className="footer-link">
-                {link.label}
+                {tNav(link.key)}
               </Link>
             ))}
           </div>
@@ -42,21 +34,21 @@ export function Footer() {
             <a href="mailto:contact@aubuscule.com" className="footer-link">
               contact@aubuscule.com
             </a>
-            <a href={BOOKING_URL} className="footer-link" target="_blank" rel="noopener noreferrer">
-              {t('bookCall')}
-            </a>
-            <a href="https://www.instagram.com/aubuscule_agency/" className="footer-link footer-link-instagram" target="_blank" rel="noopener noreferrer">
+            <a href={INSTAGRAM_URL} className="footer-link footer-link-social" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
               @aubuscule_agency
             </a>
+            <a href={LINKEDIN_URL} className="footer-link footer-link-social" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" ry="3"/><path d="M7 10v7"/><circle cx="7" cy="7" r="0.6" fill="currentColor"/><path d="M11 17v-7"/><path d="M11 13a3 3 0 0 1 6 0v4"/></svg>
+              {t('linkedin')}
+            </a>
+            <ContactButton variant="secondary" className="footer-contact" />
           </div>
         </nav>
       </div>
       <div className="footer-bottom">
         <span className="footer-copy">&copy; 2026 Aubuscule</span>
-        <span className="footer-copy">{t('artists')}</span>
       </div>
     </footer>
   )
 }
-
