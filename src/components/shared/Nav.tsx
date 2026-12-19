@@ -6,39 +6,10 @@ import { locales } from '@/i18n/config'
 import { Select } from '@/components/shared/Select'
 import { Logo } from './Logo'
 import { ThemeToggle } from './ThemeToggle'
+import { ContactButton } from './ContactButton'
+import { BOOKING_URL } from '@/lib/site'
 
 type IconProps = { className?: string }
-
-function HomeIcon({ className }: IconProps) {
-  return (
-    <svg className={className} width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M3 10.5 12 3l9 7.5" />
-      <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
-    </svg>
-  )
-}
-
-function AgencyIcon({ className }: IconProps) {
-  return (
-    <svg className={className} width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <circle cx="9" cy="8" r="3" />
-      <path d="M3.5 20a5.5 5.5 0 0 1 11 0" />
-      <path d="M16 5.5a3 3 0 0 1 0 5.6" />
-      <path d="M17 14.4a5.5 5.5 0 0 1 3.5 5.1" />
-    </svg>
-  )
-}
-
-function AppsIcon({ className }: IconProps) {
-  return (
-    <svg className={className} width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect x="3.5" y="3.5" width="7" height="7" rx="1.5" />
-      <rect x="13.5" y="3.5" width="7" height="7" rx="1.5" />
-      <rect x="3.5" y="13.5" width="7" height="7" rx="1.5" />
-      <rect x="13.5" y="13.5" width="7" height="7" rx="1.5" />
-    </svg>
-  )
-}
 
 function DevIcon({ className }: IconProps) {
   return (
@@ -49,30 +20,55 @@ function DevIcon({ className }: IconProps) {
   )
 }
 
-const icons = {
-  '/': HomeIcon,
-  '/agency': AgencyIcon,
-  '/products': AppsIcon,
-  '/dev': DevIcon,
-} as const
+function DesignIcon({ className }: IconProps) {
+  return (
+    <svg className={className} width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 20.5 4 7l8-3.5L20 7z" />
+      <path d="M12 3.5v8" />
+      <circle cx="12" cy="13" r="1.6" />
+    </svg>
+  )
+}
+
+function AutomationIcon({ className }: IconProps) {
+  return (
+    <svg className={className} width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M20 12a8 8 0 0 1-13.7 5.6" />
+      <path d="M4 12a8 8 0 0 1 13.7-5.6" />
+      <polyline points="18 2.5 18 6.5 14 6.5" />
+      <polyline points="6 21.5 6 17.5 10 17.5" />
+    </svg>
+  )
+}
+
+function ContactIcon({ className }: IconProps) {
+  return (
+    <svg className={className} width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="3.5" y="5" width="17" height="15.5" rx="1.5" />
+      <path d="M3.5 10h17" />
+      <path d="M8 3v4M16 3v4" />
+    </svg>
+  )
+}
+
+// The three pillars.
+export const navLinks = [
+  { href: '/dev', key: 'dev', Icon: DevIcon },
+  { href: '/design', key: 'design', Icon: DesignIcon },
+  { href: '/automation-ai', key: 'automation', Icon: AutomationIcon },
+] as const
+
+// Product pages belong to the Development pillar.
+export function isNavActive(pathname: string, href: string) {
+  if (href === '/dev') return pathname.startsWith('/dev') || pathname.startsWith('/products')
+  return pathname === href || pathname.startsWith(`${href}/`)
+}
 
 export function Nav() {
   const t = useTranslations('nav')
   const pathname = usePathname()
   const router = useRouter()
   const currentLocale = useLocale()
-
-  if (pathname === '/') return null
-
-  const links = [
-    { href: '/', label: t('home') },
-    { href: '/agency', label: t('agency') },
-    { href: '/products', label: t('products') },
-    { href: '/dev', label: t('dev') },
-  ] as const
-
-  const isActive = (href: string) =>
-    pathname === href || (href !== '/' && pathname.startsWith(href))
 
   return (
     <>
@@ -81,8 +77,8 @@ export function Nav() {
           <Logo />
           <nav aria-label={t('ariaLabel')} className="nav-area">
             <ul className="nav-links" id="nav-menu">
-              {links.map(link => {
-                const active = isActive(link.href)
+              {navLinks.map(link => {
+                const active = isNavActive(pathname, link.href)
                 return (
                   <li key={link.href}>
                     <Link
@@ -90,12 +86,13 @@ export function Nav() {
                       className={`nav-link${active ? ' nav-link--active' : ''}`}
                       aria-current={active ? 'page' : undefined}
                     >
-                      {link.label}
+                      {t(link.key)}
                     </Link>
                   </li>
                 )
               })}
             </ul>
+            <ContactButton variant="nav" className="nav-contact" />
             <Select
               value={currentLocale}
               onChange={(nextLocale) => router.replace(pathname, { locale: nextLocale as 'fr' | 'en' | 'nl' })}
@@ -110,22 +107,27 @@ export function Nav() {
 
       <nav className="tabbar" aria-label={t('ariaLabel')}>
         <ul className="tabbar-list">
-          {links.map(link => {
-            const active = isActive(link.href)
-            const Icon = icons[link.href]
+          {navLinks.map(({ href, key, Icon }) => {
+            const active = isNavActive(pathname, href)
             return (
-              <li key={link.href}>
+              <li key={href}>
                 <Link
-                  href={link.href}
+                  href={href}
                   className={`tabbar-link${active ? ' tabbar-link--active' : ''}`}
                   aria-current={active ? 'page' : undefined}
                 >
                   <Icon className="tabbar-icon" />
-                  <span className="tabbar-label">{link.label}</span>
+                  <span className="tabbar-label">{t(key)}</span>
                 </Link>
               </li>
             )
           })}
+          <li>
+            <a href={BOOKING_URL} className="tabbar-link" target="_blank" rel="noopener noreferrer">
+              <ContactIcon className="tabbar-icon" />
+              <span className="tabbar-label">{t('contact')}</span>
+            </a>
+          </li>
         </ul>
       </nav>
     </>

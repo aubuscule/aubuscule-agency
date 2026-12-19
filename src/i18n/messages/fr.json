@@ -2,220 +2,48 @@
   "skipLink": "Aller au contenu principal",
   "meta": {
     "siteTitle": "Aubuscule",
-    "homeTitle": "Aubuscule, Sites web, Apps sur mesure & Studio Audio/Vidéo",
-    "siteDescription": "Sites web, apps sur mesure, automatisation et studio audio/vidéo, pour les entreprises, créateurs, artistes et tous ceux qui préfèrent se concentrer sur leur vrai travail.",
-    "agencyTitle": "Aubuscule, Artisans numériques pour artistes",
-    "agencyDescription": "Aubuscule accompagne les artistes, digital, audio, vidéo et administratif. Musiciens, plasticiens, performeurs : deux artisans au service de votre projet.",
-    "agencyOgDescription": "Accompagnement digital, audio, vidéo et administratif pour musiciens, plasticiens et artistes.",
+    "homeTitle": "Aubuscule · Logiciel sur mesure, identité visuelle, automatisation IA",
+    "siteDescription": "Logiciel sur mesure, identité visuelle et automatisation IA : on développe vos applications, on dessine votre image et on automatise l’admin de votre équipe, depuis Bruxelles.",
     "ogImageAlt": "Aubuscule"
   },
   "nav": {
     "ariaLabel": "Navigation principale",
-    "home": "Accueil",
-    "agency": "Agence",
     "blog": "Blog",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
     "themeLight": "Activer le mode clair",
     "themeDark": "Activer le mode sombre",
-    "products": "Produits",
-    "dev": "Ingénierie & Dev"
+    "dev": "Développement",
+    "contact": "Contact",
+    "contactCta": "Parler de votre projet",
+    "design": "Design",
+    "automation": "Automation"
   },
   "footer": {
-    "tagline": "On ne livre pas des projets. On éclaire un besoin, on construit une solution, on transmet les clés.",
+    "tagline": "On ne livre pas des projets. On éclaire un besoin, on construit une solution, on automatise le reste, on transmet les clés.",
     "ariaLabel": "Navigation secondaire",
     "colNavigate": "Naviguer",
     "colContact": "Contact",
-    "bookCall": "Réserver un appel",
-    "artists": "Musiciens · Plasticiens · Artistes"
+    "linkedin": "LinkedIn"
   },
   "home": {
-    "subtitle": "On crée des sites web, des apps sur mesure et des automatisations, et on tient un studio audio/vidéo complet, pour les entreprises, créateurs, artistes, ou quiconque préfère se concentrer sur son vrai travail.",
-    "cardsSectionLabel": "Sections",
-    "cards": {
-      "agency": {
-        "label": "Agence",
-        "title": "Services aux artistes",
-        "desc": "Site, EPK, photo, enregistrement, mix, clip, captation live, distribution, automatisation, quatre domaines, une équipe."
-      },
-      "products": {
-        "label": "Produits",
-        "title": "Logiciels",
-        "desc": "Des logiciels sur mesure qui vous rendent la vie plus facile."
-      },
+    "subtitle": "On conçoit et dessine votre identité graphique, on donne vie à vos idées de logiciel et on automatise vos tâches ingrates.",
+    "pillarsSectionLabel": "Ce qu’on fait",
+    "pillars": {
       "dev": {
-        "label": "Ingénierie",
-        "title": "Sur-mesure & Automatisation",
-        "desc": "Logiciels spécialisés, intégration de systèmes et automatisation de processus sans dette superflue."
-      }
-    }
-  },
-  "hero": {
-    "eyebrow": "Musiciens · Plasticiens · Artistes",
-    "h1": "Concentrez-vous sur votre art. On fait le reste.",
-    "strong": "digital, audio, vidéo",
-    "sub": "Aubuscule accompagne les artistes sur quatre fronts, <bold>digital, audio, vidéo et administratif</bold>.",
-    "ctaServices": "Découvrir les services",
-    "ctaContact": "Nous écrire"
-  },
-  "services": {
-    "eyebrow": "Prestations · 01—04",
-    "h2": "Quatre domaines, une équipe",
-    "lead": "Chaque prestation se prend à la carte ou en accompagnement global. Tout est pensé pour rester léger et réutilisable.",
-    "categories": {
-      "digital": {
-        "num": "01",
-        "name": "Digital",
-        "desc": "Le socle en ligne de l'artiste : site, EPK, plateformes et image.",
-        "items": {
-          "onepage": {
-            "name": "One-page web",
-            "detail": "Site vitrine léger, rapide, à votre image."
-          },
-          "epk": {
-            "name": "EPK numérique",
-            "detail": "Dossier de presse en ligne, prêt à partager."
-          },
-          "calendrier": {
-            "name": "Calendrier synchronisé",
-            "detail": "Agenda du site relié à un Google Sheet."
-          },
-          "mises_a_jour": {
-            "name": "Mises à jour",
-            "detail": "Site, EPK et réseaux tenus à jour."
-          },
-          "comm_av": {
-            "name": "Communication audiovisuelle",
-            "detail": "Déclinaisons visuelles et fil éditorial."
-          },
-          "mini_seance": {
-            "name": "Mini-séance portrait",
-            "detail": "Shooting court, cadré pour vos besoins."
-          },
-          "photos_live": {
-            "name": "Photos live",
-            "detail": "Captation photo de vos concerts."
-          },
-          "retouche": {
-            "name": "Tri + retouche",
-            "detail": "Sélection et retouche de votre existant."
-          },
-          "pack_photo": {
-            "name": "Pack photo « réseaux »",
-            "detail": "Format pensé pour Instagram & co."
-          }
-        }
+        "label": "Développement",
+        "title": "Logiciels et apps sur mesure",
+        "desc": "Applications Windows, macOS, Linux et web, passerelles entre vos outils. On vous remet le code et les clés."
       },
-      "audio": {
-        "num": "02",
-        "name": "Audio",
-        "desc": "Du studio à la diffusion : enregistrement, mix, mastering, création.",
-        "items": {
-          "mix_master": {
-            "name": "Mixage / Mastering",
-            "detail": "Au titre, prêt pour la diffusion."
-          },
-          "prod_radio": {
-            "name": "Production titre « radio »",
-            "detail": "Production calibrée format radio."
-          },
-          "studio_mp": {
-            "name": "Journée studio multipiste",
-            "detail": "Session d'enregistrement multipiste."
-          },
-          "compo": {
-            "name": "Création musicale sur mesure",
-            "detail": "Composition originale, sans IA."
-          },
-          "setup_scene": {
-            "name": "Setup informatique scénique",
-            "detail": "Configuration de votre rig de scène."
-          }
-        }
+      "design": {
+        "label": "Design",
+        "title": "Identité, logo, site, audio-vidéo",
+        "desc": "Un logo, un site d’une page, un EPK ou un clip : tout ce que les gens voient de votre projet."
       },
-      "videos": {
-        "num": "03",
-        "name": "Vidéos",
-        "desc": "L'image en mouvement : montage réseaux, clip, captation live.",
-        "items": {
-          "montage_rs": {
-            "name": "Montage vidéo RS",
-            "detail": "Formats réseaux, monté sur FCPX."
-          },
-          "clip": {
-            "name": "Réalisation clip",
-            "detail": "Clip réalisé sur FCPX / Motion."
-          },
-          "captation_live": {
-            "name": "Captation live acoustique",
-            "detail": "Ambiance + vidéo, prise en live."
-          }
-        }
-      },
-      "admin": {
-        "num": "04",
-        "name": "Admin",
-        "desc": "Tout ce qui vous vole votre temps de création :",
-        "items": {
-          "setup_plateformes": {
-            "name": "Setup plateformes",
-            "detail": "Spotify, Apple, YouTube, réseaux configurés."
-          },
-          "fiche_tech": {
-            "name": "Fiche technique + plan de scène",
-            "detail": "Rider et plan de scène clairs."
-          },
-          "droits": {
-            "name": "Droits admin",
-            "detail": "Gestion des droits, en perso ou via label."
-          },
-          "distrib": {
-            "name": "Distribution numérique",
-            "detail": "Mise en ligne sur les plateformes."
-          },
-          "auto": {
-            "name": "Automatisation sur mesure",
-            "detail": "Workflows et scripts entre vos outils."
-          },
-          "sync": {
-            "name": "Synchronisation de données",
-            "detail": "Feuilles, formulaires, plateformes reliés."
-          },
-          "notifs": {
-            "name": "Notifications & rapports auto",
-            "detail": "Alertes, résumés et envois programmés."
-          }
-        }
-      }
-    }
-  },
-  "team": {
-    "eyebrow": "L'équipe",
-    "h2": "Les visages derrière Aubuscule",
-    "lead": "Deux personnes, des compétences complémentaires. Pas d'intermédiaire : vous parlez directement à ceux qui font.",
-    "specialties": "Spécialités",
-    "members": {
-      "boris": {
-        "alt": "Boris Rorsvort, artisan numérique et photographe",
-        "role": "Artisan numérique · Photo",
-        "bio": "Musicien, artisan numérique et photographe. Il façonne le web, l'image et l'automatisation autour de l'artiste, du site à l'EPK jusqu'aux réseaux.",
-        "tags": [
-          "Web",
-          "Design",
-          "Photo",
-          "Automatisation"
-        ]
-      },
-      "eric": {
-        "alt": "Éric, musicien, compositeur et ingénieur du son",
-        "role": "Musicien · Composition · Son",
-        "bio": "Musicien et compositeur avant tout, ingénieur du son de formation. L'enregistrement, la vidéo et le clip n'ont pas de secrets pour lui, de la prise au mastering.",
-        "tags": [
-          "Enregistrement",
-          "Mix / Master",
-          "Vidéo",
-          "Clip"
-        ]
+      "automation": {
+        "label": "Automation",
+        "title": "Automatisez ce qui vous prend du temps",
+        "desc": "E-mails triés, fiches complétées, devis remplis. Un prix fixe par automatisation, sans abonnement imposé."
       }
     }
   },
@@ -229,38 +57,6 @@
       "david": "Réalisateur (animation)",
       "rakel": "Accordéoniste, compositrice",
       "fabrice": "Saxophoniste, compositeur"
-    }
-  },
-  "contact": {
-    "eyebrow": "Contact",
-    "h2": "Parlons de votre projet",
-    "lead": "Dites-nous où vous en êtes. On répond vite, sans jargon.",
-    "emailLabel": "Email",
-    "instagramLabel": "Instagram",
-    "callLabel": "Appel",
-    "callValue": "Réserver un appel",
-    "mailtoSubject": "Demande d'information - Aubuscule",
-    "mailtoBody": "Bonjour,\n\nVoici où j'en suis :\n\n\nCe dont j'ai besoin :\n\n"
-  },
-  "form": {
-    "labelName": "Nom",
-    "placeholderName": "Votre nom d'artiste",
-    "labelEmail": "Email",
-    "placeholderEmail": "vous@exemple.com",
-    "labelType": "Type de projet",
-    "labelMessage": "Votre projet",
-    "placeholderMessage": "En quelques mots, où vous en êtes et ce dont vous avez besoin.",
-    "notice": "Réponse sous 48 h ouvrées.",
-    "noticeError": "Erreur lors de l'envoi. Réessayez ou écrivez-nous directement.",
-    "submit": "Envoyer la demande",
-    "successTitle": "Votre client mail vient de s'ouvrir.",
-    "successSub": "Vérifiez l'envoi, on revient sous 48 h ouvrées.",
-    "typeOptions": {
-      "digital": "Digital, web, EPK, plateformes",
-      "audio": "Audio, studio, mix, création",
-      "video": "Vidéo, montage, clip, captation",
-      "admin": "Admin, technique, droits, distribution",
-      "global": "Accompagnement global"
     }
   },
   "remplate": {
@@ -448,25 +244,6 @@
       "mailtoBody": "Bonjour,\n\nJ'ai besoin d'aide avec Remplate.\n\nCe que je faisais :\n\n\nCe qui s'est passé :\n\n\nMon appareil (reMarkable 2 / Paper Pure / Paper Pro / Paper Pro Move) :\nVersion de macOS :\n\n\nMerci !"
     }
   },
-  "products": {
-    "heroTitle": "Nos produits",
-    "heroLead": "Prix fixe, pas d’abonnement, pas de compte.",
-    "cardLearnMore": "En savoir plus",
-    "cardBuy": "Acheter",
-    "cardTagDesktop": "Ordinateur",
-    "ctaTitle": "Une idée d’application ?",
-    "ctaText": "Si vous avez un besoin qu’un outil pourrait combler, dites-le nous. On étudie chaque proposition.",
-    "ctaButton": "Nous écrire",
-    "ctaCall": "Réserver un appel",
-    "listHeading": "Liste",
-    "cardDesc": "Gérez vos templates reMarkable. Sans ligne de commande, sans risque.",
-    "ztCardTitle": "Zones Tonales",
-    "ztCardDesc": "Couvrez 99% de l’harmonie musicale occidentale en un seul PDF.",
-    "ztCardTag": "PDF",
-    "abCardDesc": "Lisez votre bibliothèque MobileSheets sur un bureau Linux. Lecture seule, pages instantanées, pédalier pris en charge.",
-    "abCardTag": "Linux",
-    "abCardBuy": "Obtenir sur Gumroad"
-  },
   "zonesTonales": {
     "meta": {
       "title": "Zones Tonales",
@@ -504,134 +281,113 @@
   },
   "dev": {
     "meta": {
-      "title": "Logiciels sur mesure & Automatisation",
-      "description": "Applications multiplateformes, outils web et automatisations de flux pour simplifier votre quotidien.",
-      "ogDescription": "Logiciels sur mesure, applications multiplateformes et automatisations de flux."
+      "title": "Logiciel sur mesure et applications",
+      "description": "On développe des logiciels et des applications sur mesure pour Windows, macOS, Linux et le web. Un besoin, une solution, les clés remises.",
+      "ogDescription": "Logiciels et applications sur mesure pour Windows, macOS, Linux et le web, et passerelles entre vos outils."
     },
     "hero": {
-      "eyebrow": "Développement sur mesure & Automatisation",
-      "h1": "Des logiciels utiles, construits pour votre quotidien.",
-      "sub": "Nous développons des <bold>applications pour Windows, macOS et Linux, des outils web et des passerelles de données</bold> pour fluidifier vos opérations, sans complexité superflue.",
+      "eyebrow": "Développement sur mesure",
+      "h1": "On écrit les outils que personne ne vend.",
+      "sub": "On développe des <bold>applications pour Windows, macOS et Linux, des outils web et des passerelles de données</bold> pour les cas où vous passez plus de temps à contourner un logiciel qu’à travailler avec.",
       "ctaShowcase": "Voir les réalisations",
       "ctaCall": "Réserver un appel"
     },
-    "principles": {
-      "eyebrow": "Principes de travail",
-      "h2": "Comment nous abordons le code",
-      "lead": "Quelques règles simples tirées de vingt ans de développement et de design.",
-      "items": {
-        "kiss": {
-          "num": "01",
-          "title": "KISS — Faire simple d’abord",
-          "text": "La solution la plus simple est souvent la plus solide. On évite d’ajouter des couches inutiles quand quelques fonctions claires suffisent."
-        },
-        "components": {
-          "num": "02",
-          "title": "Composants modulaires",
-          "text": "Découper en petits modules indépendants. Chaque brique remplit un rôle unique, ce qui rend le code facile à tester et à modifier sans rien casser ailleurs."
-        },
-        "noSurprises": {
-          "num": "03",
-          "title": "Zéro surprise",
-          "text": "Du code lisible plutôt que des astuces complexes. Si le fonctionnement n’est pas évident à la première lecture, c’est qu’il faut le réécrire."
-        },
-        "yagni": {
-          "num": "04",
-          "title": "YAGNI — Pas de spéculation",
-          "text": "On ne code pas ce qui servira peut-être dans six mois. On répond au besoin actuel, et on adapte quand la situation l’exige."
-        },
-        "lean": {
-          "num": "05",
-          "title": "Itérations courtes",
-          "text": "Mieux vaut une première version utilisable en quelques jours qu’un long document théorique. On teste vite sur le terrain, puis on ajuste."
-        },
-        "openSource": {
-          "num": "06",
-          "title": "Formats ouverts",
-          "text": "Des formats de fichiers simples et stables (SQLite, JSON, Markdown). Vous gardez l’accès complet au code et aux données, sans dépendre d’un abonnement captif."
-        }
-      }
-    },
     "domains": {
       "eyebrow": "Savoir-faire",
-      "h2": "Ce que nous concevons",
-      "lead": "Des solutions ciblées quand les logiciels du commerce sont trop rigides ou inadaptés à vos habitudes.",
+      "h2": "Ce qu’on construit",
+      "lead": "Quand les logiciels du commerce sont trop rigides pour votre façon de faire.",
       "items": {
         "desktop": {
           "num": "01",
-          "title": "Applications multiplateformes",
-          "desc": "Logiciels de bureau réactifs pour Windows, macOS et Linux. Démarrage instantané, fonctionnement hors-ligne et connexion directe avec vos fichiers ou votre matériel."
+          "title": "Applications de bureau",
+          "desc": "Des logiciels pour Windows, macOS et Linux qui démarrent tout de suite, marchent hors ligne et parlent directement à vos fichiers ou à votre matériel."
         },
         "web": {
           "num": "02",
-          "title": "Applications & outils web",
-          "desc": "Interfaces web rapides et faciles à prendre en main pour gérer vos données métier, avec un hébergement performant et fiable."
+          "title": "Applications et outils web",
+          "desc": "Des interfaces web rapides, simples à prendre en main, pour gérer vos données métier. L’hébergement est compris."
         },
         "automation": {
           "num": "03",
-          "title": "Automatisations & flux de travail",
-          "desc": "Passerelles entre vos outils (fichiers, bases de données, tableurs, API) pour supprimer les copier-coller et les tâches manuelles répétitives."
+          "title": "Automatisations",
+          "desc": "Des passerelles entre vos outils (fichiers, bases de données, tableurs, API) pour en finir avec les copier-coller."
         },
         "documents": {
           "num": "04",
           "title": "Génération de documents",
-          "desc": "Création automatique de PDF interactifs, plannings, visualisations ou cartes techniques à partir de vos données brutes."
+          "desc": "Des PDF interactifs, des plannings, des visualisations ou des cartes techniques produits à partir de vos données brutes."
         }
       }
     },
-    "why": {
-      "eyebrow": "Pourquoi le sur-mesure",
-      "h2": "Ce que cela change au quotidien",
-      "lead": "Quand vous passez plus de temps à contourner les limites d’un outil qu’à faire votre travail.",
-      "items": {
-        "fit": {
+    "process": {
+      "eyebrow": "Façon de travailler",
+      "h2": "Un besoin, une solution, les clés remises",
+      "lead": "On part de ce qui vous ralentit, on construit l’outil, puis on vous remet le code et les données. Vous ne dépendez pas de nous pour la suite.",
+      "steps": {
+        "s1": {
           "num": "01",
-          "title": "Adapté à votre méthode",
-          "text": "L’interface adopte votre vocabulaire et vos étapes de travail, au lieu de vous forcer à vous plier à sa logique."
+          "title": "Le besoin",
+          "text": "Vous nous montrez ce qui coince aujourd’hui. On définit avec vous la plus petite version qui vous sera utile."
         },
-        "noRent": {
+        "s2": {
           "num": "02",
-          "title": "Pas de rente par utilisateur",
-          "text": "Vous financez le développement de votre outil une fois, sans facture mensuelle qui grimpe à chaque nouvelle recrue."
+          "title": "La solution",
+          "text": "On livre vite une première version qui marche, et vous la testez avec vos vraies données."
         },
-        "time": {
+        "s3": {
           "num": "03",
-          "title": "Moins de ressaisies",
-          "text": "Les calculs, transferts et exports quotidiens tournent en arrière-plan, sans risque d’erreur manuelle."
+          "title": "Les clés",
+          "text": "On installe l’outil, on vous explique comment il fonctionne et on vous remet tout le code source."
+        }
+      }
+    },
+    "principles": {
+      "eyebrow": "Principes",
+      "h2": "Comment on écrit le code",
+      "lead": "Quelques règles tirées de vingt ans de développement et de design.",
+      "items": {
+        "kiss": {
+          "num": "01",
+          "title": "KISS : faire simple d’abord",
+          "text": "La solution la plus simple est souvent la plus solide. On n’empile pas de couches quand quelques fonctions claires suffisent."
         },
-        "control": {
+        "components": {
+          "num": "02",
+          "title": "Des modules indépendants",
+          "text": "On découpe le code en petits modules qui ont chacun un seul rôle. Chacun se teste ou se change sans rien casser ailleurs."
+        },
+        "noSurprises": {
+          "num": "03",
+          "title": "Zéro surprise",
+          "text": "Du code lisible plutôt que des astuces. Si une fonction ne se comprend pas à la première lecture, on la réécrit."
+        },
+        "yagni": {
           "num": "04",
-          "title": "Vous gardez la main",
-          "text": "Pas de mise à jour surprise qui change l’interface ou supprime une fonction utile du jour au lendemain."
+          "title": "YAGNI : rien par avance",
+          "text": "On ne code pas ce qui servira peut-être dans six mois. On répond au besoin d’aujourd’hui et on adapte quand il change."
+        },
+        "lean": {
+          "num": "05",
+          "title": "Des étapes courtes",
+          "text": "Une première version utilisable en quelques jours vaut mieux qu’un long cahier des charges. On teste vite sur le terrain, puis on ajuste."
+        },
+        "openSource": {
+          "num": "06",
+          "title": "Des formats ouverts",
+          "text": "SQLite, JSON, Markdown : des formats simples et stables. Vous gardez le code et les données, sans abonnement qui vous retient."
         }
       }
     },
     "showcase": {
-      "eyebrow": "Galerie de réalisations",
-      "h2": "Systèmes & logiciels en production",
-      "lead": "Quelques exemples d’outils développés par Aubuscule, nés de besoins de terrain réels.",
+      "eyebrow": "Réalisations",
+      "h2": "Des outils en service",
+      "lead": "On les a conçus et développés à partir de besoins réels, sur scène, sur tablette ou au bureau.",
       "items": {
-        "aubuscores": {
-          "num": "01",
-          "title": "Aubuscores",
-          "type": "Application Desktop · Linux / Wayland",
-          "summary": "Lecteur de partitions de bureau connecté à MobileSheets. Affichage instantané, mode sombre pour la scène et contrôle par pédalier Bluetooth.",
-          "tags": [
-            "Rust",
-            "Tauri",
-            "TypeScript",
-            "SQLite",
-            "Wayland"
-          ],
-          "linkText": "Obtenir sur Gumroad",
-          "linkHref": "https://aubuscule.gumroad.com/l/aubuscores",
-          "external": true
-        },
         "remplate": {
-          "num": "02",
+          "num": "01",
           "title": "Remplate",
           "type": "Application macOS · Tablettes reMarkable",
-          "summary": "Application pour installer ses propres gabarits sur tablette reMarkable en Wi-Fi, sans toucher aux fichiers système.",
+          "summary": "Une application pour installer vos propres gabarits sur une tablette reMarkable en Wi-Fi, sans toucher aux fichiers système.",
           "tags": [
             "macOS",
             "Tauri",
@@ -643,11 +399,27 @@
           "linkHref": "/products/remplate",
           "external": false
         },
-        "tourPlanner": {
+        "aubuscores": {
+          "num": "02",
+          "title": "Aubuscores",
+          "type": "Application de bureau · Linux / Wayland",
+          "summary": "Un lecteur de partitions relié à MobileSheets : affichage immédiat, mode sombre pour la scène, pages tournées au pédalier Bluetooth.",
+          "tags": [
+            "Rust",
+            "Tauri",
+            "TypeScript",
+            "SQLite",
+            "Wayland"
+          ],
+          "linkText": "Obtenir sur Gumroad",
+          "linkHref": "https://aubuscule.gumroad.com/l/aubuscores",
+          "external": true
+        },
+        "detour": {
           "num": "03",
           "title": "Detour",
-          "type": "Web App & Calcul Géospatial",
-          "summary": "Planificateur de tournée pour les salles que vous connaissez déjà : tracez l'itinéraire et voyez celles qui sont sur la route, et celles qui sont juste à côté.",
+          "type": "Application web · Calcul géospatial",
+          "summary": "Un planificateur de tournée pour les salles que vous connaissez déjà : tracez l’itinéraire et voyez celles qui sont sur la route, et celles qui sont juste à côté.",
           "tags": [
             "Ruby on Rails",
             "Hotwire",
@@ -661,42 +433,26 @@
         "einkPlanner": {
           "num": "04",
           "title": "Aubuscule E-Ink Planner",
-          "type": "Générateur Vectoriel de Documents",
-          "summary": "Générateur de plannings et carnets PDF vectoriels avec liens cliquables, optimisés pour la lecture sur écran à encre électronique.",
+          "type": "Générateur de documents vectoriels",
+          "summary": "Des plannings et des carnets en PDF vectoriel, avec des liens cliquables, pensés pour les écrans à encre électronique.",
           "tags": [
             "Python",
             "Typst",
-            "PDF Vectoriel",
+            "PDF vectoriel",
             "E-Ink"
           ],
-          "linkText": "Nous contacter pour en savoir plus",
-          "linkHref": "#contact",
+          "linkText": "Pas encore en ligne. On vous le montre en appel.",
+          "linkHref": null,
           "external": false
         },
-        "epks": {
+        "zonesTonales": {
           "num": "05",
-          "title": "Aubuscule EPKs",
-          "type": "Plateforme Web & Hébergement Rapide",
-          "summary": "Pages presse pour artistes et musiciens, conçues pour charger instantanément sur mobile et ordinateur.",
-          "tags": [
-            "CDN Rapide",
-            "Bun",
-            "Statique",
-            "Performance"
-          ],
-          "linkText": "Explorer la plateforme",
-          "linkHref": "https://epk.aubuscule.com",
-          "external": true
-        },
-        "harmony": {
-          "num": "06",
-          "title": "Harmony Composition Tables",
-          "type": "Outil Algorithmique & Rendu Musical",
-          "summary": "Outil de dessin et de calcul vectoriel pour visualiser les enchaînements d’accords et les modulations harmoniques.",
+          "title": "Zones Tonales",
+          "type": "PDF interactif · Harmonie musicale",
+          "summary": "Des tables de composition pour voir les enchaînements d’accords et les modulations dans toutes les tonalités. On a écrit l’outil qui les dessine, à partir de la méthode d’Alexandre Furnelle.",
           "tags": [
             "Node.js",
             "SVG",
-            "Harmonie",
             "PDF"
           ],
           "linkText": "Découvrir Zones Tonales",
@@ -705,164 +461,198 @@
         }
       }
     },
+    "contact": {
+      "eyebrow": "Contact",
+      "h2": "Un logiciel à faire, ou un outil qui vous freine ?",
+      "lead": "Dites-nous ce qui vous ralentit ou l’outil que vous aimeriez avoir. On en parle en appel, et on vous dit franchement si le sur-mesure en vaut la peine.",
+      "emailLabel": "Écrivez-nous directement",
+      "githubLabel": "Organisation GitHub"
+    }
+  },
+  "design": {
+    "meta": {
+      "title": "Identité visuelle, logo et site web",
+      "description": "Identité visuelle, logo, site d’une page et EPK, vidéo et audio : on conçoit l’image et le son de votre projet, depuis Bruxelles.",
+      "ogDescription": "Logo, site d’une page, EPK, clip et mix : ce que les gens voient et entendent de votre projet."
+    },
+    "hero": {
+      "eyebrow": "Identité, site, audio-vidéo",
+      "h1": "On dessine ce que les gens voient de votre projet avant de vous rencontrer.",
+      "sub": "Un logo, un site d’une page, un EPK, un clip ou un mix : <bold>on conçoit l’image et le son de votre projet</bold>. On travaille surtout pour des musiciens et des artistes, pas seulement.",
+      "ctaWork": "Voir les réalisations"
+    },
+    "offers": {
+      "eyebrow": "Offres",
+      "h2": "Du logo au master",
+      "lead": "Chaque offre se prend seule ou avec les autres.",
+      "identity": {
+        "num": "01",
+        "title": "Identité et logo",
+        "desc": "Un signe et des règles simples pour l’utiliser : couleurs, typographies, déclinaisons. Il doit marcher en petit sur un avatar comme en grand sur une affiche.",
+        "items": [
+          "Logo et déclinaisons",
+          "Couleurs et typographies",
+          "Carte de visite et papeterie",
+          "Visuels pour les réseaux",
+          "Photos : portrait, live, tri et retouche"
+        ]
+      },
+      "site": {
+        "num": "02",
+        "title": "Site d’une page et EPK",
+        "desc": "Une page, un lien, tout ce qu’un programmateur cherche : bio, photos, musique, vidéos, dates, contact.",
+        "items": [
+          "Bio écrite à la troisième personne",
+          "Photos de presse sélectionnées et retouchées",
+          "Lecteurs Spotify, Apple Music et Bandcamp",
+          "Agenda relié à un Google Sheet que vous tenez à jour",
+          "Pack presse à télécharger",
+          "Fiche technique et plan de scène"
+        ],
+        "priceLabel": "Prix",
+        "price": "600 €",
+        "turnaroundLabel": "Délai",
+        "turnaround": "Deux semaines à partir de la réception de vos contenus",
+        "guarantee": "Si ce n’est pas mieux que ce que vous avez aujourd’hui, vous ne payez rien."
+      },
+      "av": {
+        "num": "03",
+        "title": "Audio-vidéo",
+        "desc": "Le son et l’image qui vont dans l’EPK, ou qui en sortent : enregistrement, mix et master, clip, captation live. Éric s’en occupe avec nous.",
+        "items": [
+          "Journée studio multipiste",
+          "Mixage et mastering, au titre",
+          "Création musicale sur mesure, sans IA",
+          "Montage pour les réseaux",
+          "Réalisation de clip",
+          "Captation live acoustique"
+        ]
+      }
+    },
     "process": {
       "eyebrow": "Méthode",
-      "h2": "Comment nous travaillons ensemble",
-      "lead": "Une approche directe, transparente et sans bureaucratie.",
+      "h2": "Comment on travaille l’identité",
+      "lead": "Cinq étapes, dans cet ordre.",
       "steps": {
         "s1": {
           "num": "01",
-          "title": "Échange & cadrage",
-          "text": "On fait le point sur vos blocages actuels et on définit ensemble la version minimale utile."
+          "title": "On regarde ce que vous avez déjà",
+          "text": "Logo, site, affiches, vieux flyers : on met à plat ce qui existe, on garde ce qui tient encore et on repère ce qui ne vous ressemble plus."
         },
         "s2": {
           "num": "02",
-          "title": "Prototype rapide",
-          "text": "Une première version fonctionnelle livrée rapidement pour tester avec vos vraies données."
+          "title": "On vous cuisine",
+          "text": "Une longue conversation pour comprendre d’où vous venez, ce que vous refusez et qui doit s’y reconnaître. On cherche des références : des marques que vous aimez, d’autres que vous ne supportez pas."
         },
         "s3": {
           "num": "03",
-          "title": "Mise en service",
-          "text": "Installation, explications claires et transmission intégrale du code source."
+          "title": "On propose plusieurs pistes",
+          "text": "Trois directions bien distinctes, montrées en situation sur un site et sur une affiche, pas seulement un logo sur fond blanc."
+        },
+        "s4": {
+          "num": "04",
+          "title": "On creuse la piste que vous choisissez",
+          "text": "On pousse la piste retenue avec plus d’exemples : variantes, couleurs, typographies, une dizaine d’usages, jusqu’à ce qu’elle tienne en petit comme en grand."
+        },
+        "s5": {
+          "num": "05",
+          "title": "On l’applique partout",
+          "text": "Carte de visite, site, réseaux, papeterie, autres projets : on décline avec des règles simples pour que vous puissiez continuer sans nous."
         }
       }
     },
-    "contact": {
-      "eyebrow": "Contact",
-      "h2": "Un projet de logiciel ou une automatisation ?",
-      "lead": "Décrivez-nous ce qui vous ralentit ou l’outil que vous aimeriez avoir. Nous vous répondons sous 48h pour voir si un développement sur mesure est pertinent.",
-      "emailLabel": "Écrivez-nous directement",
-      "githubLabel": "Organisation GitHub",
-      "callLabel": "Appel",
-      "callValue": "Réserver un appel",
-      "form": {
-        "nameLabel": "Votre nom ou structure",
-        "emailLabel": "Votre adresse email",
-        "typeLabel": "Type de projet",
-        "typeOptions": {
-          "desktop": "Application desktop (Windows / Mac / Linux)",
-          "web": "Application ou portail web sur mesure",
-          "automation": "Automatisation de flux & intégration",
-          "document": "Génération de documents ou visualisations",
-          "audit": "Audit & refonte d’outil"
+    "sheet": {
+      "eyebrow": "Planche",
+      "h2": "Une identité, quatre pistes : l’exemple Transversale",
+      "lead": "On ne choisit pas à la place du client : on met les pistes côte à côte, chacune en situation. Voici les quatre qu’on a proposées à l’asbl Transversale.",
+      "routes": {
+        "trait": {
+          "name": "Le Trait",
+          "desc": "Un trait de feutre rouge qui barre le mot.",
+          "shot": "Site d’un mini-festival",
+          "logoAlt": "Logo de la piste Le Trait : le mot « transversale » en écriture manuscrite sombre, barré d’un trait rouge.",
+          "shotAlt": "Maquette de la piste Le Trait : page d’accueil d’un mini-festival, titre en italique gras et bandeau rouge sous la photo."
         },
-        "messageLabel": "Décrivez votre besoin ou vos difficultés actuelles",
-        "messagePlaceholder": "Parlez-nous de vos outils actuels, des blocages que vous rencontrez ou du résultat souhaité...",
-        "submit": "Envoyer la demande",
-        "notice": "Réponse sous 48h · Sans engagement",
-        "successTitle": "Votre demande est prête",
-        "successSub": "Votre client email va s’ouvrir avec le message pré-rempli pour envoi immédiat."
-      }
-    }
-  },
-  "epk": {
-    "meta": {
-      "title": "Site d’une page + EPK pour musiciens",
-      "description": "Un site d’une page et un dossier de presse numérique pour musiciens, construits autour de votre musique. Voyez l’exemple en ligne, le prix et ce qui est inclus.",
-      "ogDescription": "Un site d’une page et un EPK numérique pour musiciens. Voyez un exemple en ligne."
-    },
-    "hero": {
-      "eyebrow": "Pour les musiciens qui ont une échéance",
-      "h1": "On vous a demandé votre dossier de presse. Qu’envoyez-vous ?",
-      "sub": "Un programmateur, un festival ou une salle vient de vous demander vos documents, et ce que vous avez n’est pas assez bon pour être envoyé. Nous rédigeons et assemblons votre dossier de presse sur une seule page avec un seul lien, pour que votre réponse soit quelque chose dont vous êtes fier.",
-      "ctaPrimary": "Obtenir le mien",
-      "ctaExample": "Voir l’exemple en ligne"
-    },
-    "proof": {
-      "eyebrow": "La preuve",
-      "h2": "Shale, quartet folk bruxellois",
-      "lead": "Voici le dossier que nous avons réalisé pour Shale. Il est en ligne, ouvrez-le et jugez par vous-même.",
-      "imageAlt": "Page d’accueil du dossier de presse de Shale : Celtic traditional and beyond, avec les boutons écouter, dossier média et booking.",
-      "link": "Ouvrir l’EPK de Shale"
-    },
-    "included": {
-      "eyebrow": "Ce qui est inclus",
-      "h2": "Ce qu’un programmateur s’attend à trouver",
-      "lead": "Vous nous envoyez vos textes, photos et liens. Plusieurs de ces éléments sont déjà des services proposés par Aubuscule (sélection et retouche de photos, photos live, fiche technique et plan de scène). Cette offre les réunit.",
-      "items": {
-        "bio": {
-          "title": "Bio",
-          "text": "Deux à trois paragraphes, à la troisième personne."
+        "gaffer": {
+          "name": "Le Gaffer",
+          "desc": "Des bouts de ruban adhésif collés sur les lettres.",
+          "shot": "Carte de visite, recto et verso",
+          "logoAlt": "Logo de la piste Le Gaffer : une étoile de rubans adhésifs et le mot « transversale » en capitales vertes.",
+          "shotAlt": "Maquette de la piste Le Gaffer : carte de visite verte au recto, orange au verso, avec des bouts de ruban adhésif blanc."
         },
-        "photos": {
-          "title": "Photos de presse",
-          "text": "Trois à cinq photos haute résolution, sélectionnées et retouchées : au moins un portrait et une photo live, en paysage, portrait et carré."
+        "placeLibre": {
+          "name": "La Place libre",
+          "desc": "Des ronds de couleur disposés autour d’un vide.",
+          "shot": "Marque et logotype, en couleur et en noir",
+          "logoAlt": "Logo de la piste La Place libre : des ronds colorés en cercle, puis « transversale » en rouge.",
+          "shotAlt": "Planche de la piste La Place libre : la marque et le logotype en couleur, puis en noir et blanc."
         },
-        "listen": {
-          "title": "De la musique à écouter tout de suite",
-          "text": "Liens ou lecteurs de streaming : Spotify, Apple Music, Bandcamp."
-        },
-        "video": {
-          "title": "Une ou deux vidéos",
-          "text": "Choisies avec soin, dont un extrait live."
-        },
-        "press": {
-          "title": "Presse et moments marquants",
-          "text": "Citations, radio, articles, salles où vous avez joué."
-        },
-        "dates": {
-          "title": "Dates et salles passées",
-          "text": "Rendues visibles, pour qu’un organisateur voie que vous attirez du public."
-        },
-        "calendar": {
-          "title": "Calendrier synchronisé",
-          "text": "Agenda du site relié à un Google Sheet. Les programmateurs cherchent dates et salles, et vous les mettez à jour vous-même, pour que la page ne vieillisse pas."
-        },
-        "contact": {
-          "title": "Bloc contact",
-          "text": "Artiste, manager, label."
-        },
-        "pack": {
-          "title": "Pack à télécharger",
-          "text": "Photos et logo que les organisateurs peuvent récupérer pour leurs affiches."
-        },
-        "rider": {
-          "title": "Fiche technique et plan de scène",
-          "text": "Prêts à envoyer à l’ingénieur son de la salle."
+        "strates": {
+          "name": "Strates",
+          "desc": "Des bandes de couleur empilées comme des couches.",
+          "shot": "Site d’un mini-festival",
+          "logoAlt": "Logo de la piste Strates : trois bandes de couleur empilées et le mot « Transversale » en prune.",
+          "shotAlt": "Maquette de la piste Strates : page d’accueil d’un mini-festival, photo découpée en forme organique et bandeau prune."
         }
       }
     },
-    "offer": {
-      "eyebrow": "Prix et délai",
-      "h2": "Une offre, un prix",
-      "priceLabel": "Prix",
-      "price": "600 €",
-      "turnaroundLabel": "Délai",
-      "turnaround": "Deux semaines à partir de la réception de vos contenus",
-      "guarantee": "Si ce n’est pas mieux que ce que vous avez aujourd’hui, vous ne payez rien."
+    "work": {
+      "eyebrow": "Réalisations",
+      "h2": "Ce qu’on a dessiné",
+      "lead": "Notre propre marque d’abord, et des pages de presse que vous pouvez ouvrir tout de suite.",
+      "branding": {
+        "title": "Aubuscule",
+        "type": "Identité · Logo · Tokens de design",
+        "summary": "La marque éclipse, la palette violette et les deux polices de ce site : on a dessiné notre propre identité, et elle tient de la carte de visite jusqu’au mode sombre.",
+        "linkText": "Sur cette page, en clair et en sombre"
+      },
+      "transversale": {
+        "title": "Transversale",
+        "type": "Identité visuelle · En cours",
+        "summary": "On dessine en ce moment l’identité visuelle de Transversale.",
+        "linkText": "Visuels à venir"
+      },
+      "shale": {
+        "title": "Shale",
+        "type": "Site d’une page · EPK",
+        "summary": "Le dossier de presse d’un quartet folk bruxellois : bio, photos, musique, vidéo et dates sur une seule page.",
+        "linkText": "Ouvrir l’EPK de Shale",
+        "imageAlt": "Page d’accueil du dossier de presse de Shale : Celtic traditional and beyond, avec les boutons écouter, dossier média et booking."
+      },
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "Site d’une page · EPK",
+        "summary": "Le dossier de presse d’un duo de musique irlandaise de session : flûte, bodhrán, mandoline octave et banjo, avec dossier média, fiche technique et booking.",
+        "linkText": "Ouvrir l’EPK de Just Two Lads",
+        "imageAlt": "Page d’accueil du dossier de presse de Just Two Lads : Irish session music, deux musiciens dessinés à la plume, l’un à la flûte, l’autre à la mandoline, et les boutons booking et media kit."
+      },
+      "epks": {
+        "title": "Aubuscule EPKs",
+        "type": "Plateforme web",
+        "summary": "Toutes nos pages presse pour artistes et musiciens, hébergées au même endroit et pensées pour s’ouvrir tout de suite sur un téléphone.",
+        "linkText": "Voir epk.aubuscule.com"
+      }
+    },
+    "collaborator": {
+      "eyebrow": "Collaborateur",
+      "h2": "Le son et l’image, avec Éric",
+      "name": "Éric",
+      "role": "Musicien · Composition · Son",
+      "bio": "On travaille avec Éric sur tout ce qui s’enregistre et se filme. Musicien et compositeur avant tout, ingénieur du son de formation, il suit un titre de la prise au mastering, et un clip du tournage au montage.",
+      "photoAlt": "Éric, musicien, compositeur et ingénieur du son",
+      "specialties": "Spécialités",
+      "tags": [
+        "Enregistrement",
+        "Mix / Master",
+        "Vidéo",
+        "Clip"
+      ]
     },
     "cta": {
-      "eyebrow": "Prochaine étape",
-      "h2": "Envoyez-nous un message",
-      "lead": "Dites-nous qui vous êtes, ce qu’on vous a demandé et pour quand.",
-      "button": "Nous écrire",
-      "subject": "Site d’une page + EPK",
-      "body": "Bonjour,\n\nJe voudrais un site d’une page et un EPK.\n\nMon nom ou mon groupe :\nMes liens actuels :\n",
-      "notice": "Rien à payer si vous n’êtes pas convaincu"
-    },
-    "why": {
-      "eyebrow": "Pourquoi pas un modèle",
-      "h2": "Le modèle est gratuit. Le jugement ne l’est pas.",
-      "lead": "Ce que nous vendons, c’est le travail éditorial, fait pour vous.",
-      "items": {
-        "bio": {
-          "title": "Une bio qui se lit bien",
-          "text": "Écrite à la troisième personne, pour qu’un programmateur puisse en reprendre une phrase."
-        },
-        "photos": {
-          "title": "Quatre photos, pas quatre cents",
-          "text": "Nous choisissons celles qui montrent qui vous êtes, et laissons le reste de côté."
-        },
-        "video": {
-          "title": "Les soixante bonnes secondes",
-          "text": "Nous retenons le moment live qui vaut la peine d’être montré, car les programmateurs regardent la scène."
-        },
-        "screen": {
-          "title": "Pensé pour dix secondes",
-          "text": "Les programmateurs trient des centaines de dossiers par jour. Nous écrivons le vôtre pour qu’il tienne à un coup d’œil."
-        }
-      },
-      "honest": "Il existe des outils de dossier de presse bon marché, et certains sont bons. Si vous aimez écrire votre bio et trier vos photos, utilisez-en un. Ceci s’adresse au musicien qui préfère jouer, et veut que quelqu’un avec un regard d’éditeur décide de ce que le programmateur voit en premier."
+      "eyebrow": "Contact",
+      "h2": "Un logo à dessiner, un dossier de presse à envoyer ?",
+      "text": "Dites-nous ce qu’on vous a demandé et pour quand. On en parle en appel, et on vous dit ce qui manque.",
+      "emailLabel": "Écrivez-nous directement"
     }
   },
   "forfaitIa": {

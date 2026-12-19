@@ -2,220 +2,48 @@
   "skipLink": "Skip to main content",
   "meta": {
     "siteTitle": "Aubuscule",
-    "homeTitle": "Aubuscule, Websites, Custom Apps & Audio/Video Studio",
-    "siteDescription": "We build websites, custom apps and automation, and run a full audio/video studio, for businesses, creators, artists, or anyone who'd rather focus on their work.",
-    "agencyTitle": "Aubuscule, Digital Artisans for Artists",
-    "agencyDescription": "Aubuscule supports artists, digital, audio, video and administrative. Musicians, visual artists, performers: two artisans at the service of your project.",
-    "agencyOgDescription": "Digital, audio, video and administrative support for musicians, visual artists and performers.",
+    "homeTitle": "Aubuscule · Custom software, visual identity, AI automation",
+    "siteDescription": "Custom software, visual identity and AI automation: we build your apps, design your image and automate your team’s admin, from Brussels.",
     "ogImageAlt": "Aubuscule"
   },
   "nav": {
     "ariaLabel": "Main navigation",
-    "home": "Home",
-    "agency": "Agency",
     "blog": "Blog",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "themeLight": "Activate light mode",
     "themeDark": "Activate dark mode",
-    "products": "Products",
-    "dev": "Engineering & Dev"
+    "dev": "Development",
+    "contact": "Contact",
+    "contactCta": "Talk about your project",
+    "design": "Design",
+    "automation": "Automation"
   },
   "footer": {
-    "tagline": "We don't deliver projects. We clarify a need, build a solution, hand over the keys.",
+    "tagline": "We don’t deliver projects. We shed light on a need, build a solution, automate the rest and hand over the keys.",
     "ariaLabel": "Secondary navigation",
     "colNavigate": "Navigate",
     "colContact": "Contact",
-    "bookCall": "Book a quick call",
-    "artists": "Musicians · Visual artists · Performers"
+    "linkedin": "LinkedIn"
   },
   "home": {
-    "subtitle": "We build websites, custom apps and automation, and run a full audio/video studio, for businesses, creators, artists, or anyone who'd rather focus on their actual work.",
-    "cardsSectionLabel": "Sections",
-    "cards": {
-      "agency": {
-        "label": "Agency",
-        "title": "Services for artists",
-        "desc": "Website, EPK, photo, recording, mix, music video, live capture, distribution, automation, four domains, one team."
-      },
-      "products": {
-        "label": "Products",
-        "title": "Software",
-        "desc": "Custom software that makes your life easier."
-      },
+    "subtitle": "We design your visual identity, bring your software ideas to life and automate your tedious tasks.",
+    "pillarsSectionLabel": "What we do",
+    "pillars": {
       "dev": {
-        "label": "Engineering",
-        "title": "Custom Software & Automation",
-        "desc": "Specialized software, system integration, and workflow automation without technical debt."
-      }
-    }
-  },
-  "hero": {
-    "eyebrow": "Musicians · Visual artists · Performers",
-    "h1": "Focus on your art. We handle the rest.",
-    "strong": "digital, audio, video",
-    "sub": "Aubuscule supports artists on four fronts, <bold>digital, audio, video and administrative</bold>.",
-    "ctaServices": "Discover our services",
-    "ctaContact": "Get in touch"
-  },
-  "services": {
-    "eyebrow": "Services · 01—04",
-    "h2": "Four domains, one team",
-    "lead": "Each service is available à la carte or as a full package. Everything is designed to stay light and reusable.",
-    "categories": {
-      "digital": {
-        "num": "01",
-        "name": "Digital",
-        "desc": "The artist's online foundation: website, EPK, platforms and image.",
-        "items": {
-          "onepage": {
-            "name": "One-page website",
-            "detail": "Lightweight, fast showcase site, tailored to your image."
-          },
-          "epk": {
-            "name": "Digital EPK",
-            "detail": "Online press kit, ready to share."
-          },
-          "calendrier": {
-            "name": "Synced calendar",
-            "detail": "Site agenda linked to a Google Sheet."
-          },
-          "mises_a_jour": {
-            "name": "Updates",
-            "detail": "Site, EPK and social media kept current."
-          },
-          "comm_av": {
-            "name": "Audiovisual communication",
-            "detail": "Visual formats and editorial strategy."
-          },
-          "mini_seance": {
-            "name": "Mini portrait shoot",
-            "detail": "Short shoot, framed for your needs."
-          },
-          "photos_live": {
-            "name": "Live photos",
-            "detail": "Photo coverage of your concerts."
-          },
-          "retouche": {
-            "name": "Cull + retouch",
-            "detail": "Selection and retouching of your existing photos."
-          },
-          "pack_photo": {
-            "name": "Social media photo pack",
-            "detail": "Format designed for Instagram & co."
-          }
-        }
+        "label": "Development",
+        "title": "Custom software and apps",
+        "desc": "Apps for Windows, macOS, Linux and the web, and bridges between your tools. You get the code and the keys."
       },
-      "audio": {
-        "num": "02",
-        "name": "Audio",
-        "desc": "From studio to release: recording, mixing, mastering, composition.",
-        "items": {
-          "mix_master": {
-            "name": "Mixing / Mastering",
-            "detail": "Per track, release-ready."
-          },
-          "prod_radio": {
-            "name": "Radio-format production",
-            "detail": "Production calibrated for radio format."
-          },
-          "studio_mp": {
-            "name": "Multitrack studio day",
-            "detail": "Multitrack recording session."
-          },
-          "compo": {
-            "name": "Custom music creation",
-            "detail": "Original composition, no AI."
-          },
-          "setup_scene": {
-            "name": "Stage tech setup",
-            "detail": "Configuration of your stage rig."
-          }
-        }
+      "design": {
+        "label": "Design",
+        "title": "Identity, logo, website, audio and video",
+        "desc": "A logo, a one-page site, an EPK or a music video: everything people see of your project."
       },
-      "videos": {
-        "num": "03",
-        "name": "Video",
-        "desc": "Moving image: social media edits, music videos, live capture.",
-        "items": {
-          "montage_rs": {
-            "name": "Social media video edit",
-            "detail": "Social formats, edited on FCPX."
-          },
-          "clip": {
-            "name": "Music video production",
-            "detail": "Video produced on FCPX / Motion."
-          },
-          "captation_live": {
-            "name": "Acoustic live capture",
-            "detail": "Ambience + video, recorded live."
-          }
-        }
-      },
-      "admin": {
-        "num": "04",
-        "name": "Admin",
-        "desc": "Everything that steals your creative time:",
-        "items": {
-          "setup_plateformes": {
-            "name": "Platform setup",
-            "detail": "Spotify, Apple, YouTube, social media configured."
-          },
-          "fiche_tech": {
-            "name": "Tech rider + stage plot",
-            "detail": "Clear rider and stage plot."
-          },
-          "droits": {
-            "name": "Rights management",
-            "detail": "Rights management, personal or via label."
-          },
-          "distrib": {
-            "name": "Digital distribution",
-            "detail": "Release on streaming platforms."
-          },
-          "auto": {
-            "name": "Custom automation",
-            "detail": "Workflows and scripts between your tools."
-          },
-          "sync": {
-            "name": "Data sync",
-            "detail": "Sheets, forms, platforms connected."
-          },
-          "notifs": {
-            "name": "Auto notifications & reports",
-            "detail": "Alerts, summaries and scheduled sends."
-          }
-        }
-      }
-    }
-  },
-  "team": {
-    "eyebrow": "The team",
-    "h2": "The faces behind Aubuscule",
-    "lead": "Two people, complementary skills. No middleman: you speak directly to the people doing the work.",
-    "specialties": "Specialties",
-    "members": {
-      "boris": {
-        "alt": "Boris Rorsvort, digital artisan and photographer",
-        "role": "Digital artisan · Photography",
-        "bio": "Musician, digital artisan and photographer. He shapes the web, image and automation around the artist, from website to EPK to social media.",
-        "tags": [
-          "Web",
-          "Design",
-          "Photo",
-          "Automation"
-        ]
-      },
-      "eric": {
-        "alt": "Éric, musician, composer and sound engineer",
-        "role": "Musician · Composition · Sound",
-        "bio": "Musician and composer first, trained sound engineer. Recording, video and music videos hold no secrets for him, from tracking to mastering.",
-        "tags": [
-          "Recording",
-          "Mix / Master",
-          "Video",
-          "Clip"
-        ]
+      "automation": {
+        "label": "Automation",
+        "title": "Automate what eats your time",
+        "desc": "Emails sorted, records filled in, quotes drafted. One fixed price per automation, no forced subscription."
       }
     }
   },
@@ -229,38 +57,6 @@
       "david": "Director (animation)",
       "rakel": "Accordionist, composer",
       "fabrice": "Saxophonist, composer"
-    }
-  },
-  "contact": {
-    "eyebrow": "Contact",
-    "h2": "Let's talk about your project",
-    "lead": "Tell us where you're at. We respond quickly, no jargon.",
-    "emailLabel": "Email",
-    "instagramLabel": "Instagram",
-    "callLabel": "Call",
-    "callValue": "Book a quick call",
-    "mailtoSubject": "Information request - Aubuscule",
-    "mailtoBody": "Hello,\n\nHere's where I'm at:\n\n\nWhat I need:\n\n"
-  },
-  "form": {
-    "labelName": "Name",
-    "placeholderName": "Your artist name",
-    "labelEmail": "Email",
-    "placeholderEmail": "you@example.com",
-    "labelType": "Project type",
-    "labelMessage": "Your project",
-    "placeholderMessage": "In a few words, where you're at and what you need.",
-    "notice": "Response within 48 business hours.",
-    "noticeError": "Error sending. Try again or write to us directly.",
-    "submit": "Send request",
-    "successTitle": "Your mail client just opened.",
-    "successSub": "Check the send, we'll get back to you within 48 business hours.",
-    "typeOptions": {
-      "digital": "Digital, web, EPK, platforms",
-      "audio": "Audio, studio, mix, composition",
-      "video": "Video, editing, clip, capture",
-      "admin": "Admin, tech, rights, distribution",
-      "global": "Full package"
     }
   },
   "remplate": {
@@ -448,25 +244,6 @@
       "mailtoBody": "Hi,\n\nI need help with Remplate.\n\nWhat I was doing:\n\n\nWhat happened:\n\n\nMy device (reMarkable 2 / Paper Pure / Paper Pro / Paper Pro Move):\nmacOS version:\n\n\nThanks!"
     }
   },
-  "products": {
-    "heroTitle": "Our products",
-    "heroLead": "Fixed price, no subscription, no account.",
-    "cardLearnMore": "Learn more",
-    "cardBuy": "Buy",
-    "cardTagDesktop": "Desktop",
-    "ctaTitle": "An application idea?",
-    "ctaText": "If you have a need that a tool could fill, let us know. We study every proposal.",
-    "ctaButton": "Write to us",
-    "ctaCall": "Book a quick call",
-    "listHeading": "List",
-    "cardDesc": "Manage your reMarkable templates. No command line, no risk.",
-    "ztCardTitle": "Tonal Zones",
-    "ztCardDesc": "Cover 99% of Western musical harmony in a single PDF.",
-    "ztCardTag": "PDF",
-    "abCardDesc": "Read your MobileSheets library on a Linux desktop. Read-only, instant page turns, pedal support.",
-    "abCardTag": "Linux",
-    "abCardBuy": "Get it on Gumroad"
-  },
   "zonesTonales": {
     "meta": {
       "title": "Tonal Zones",
@@ -504,118 +281,129 @@
   },
   "dev": {
     "meta": {
-      "title": "Custom Software & Automation",
-      "description": "Cross-platform applications, web tools, and workflow automation to simplify your day-to-day operations.",
-      "ogDescription": "Custom software engineering, cross-platform apps, and workflow automation."
+      "title": "Custom software and apps",
+      "description": "We build custom software and apps for Windows, macOS, Linux and the web. One need, one solution, keys handed over.",
+      "ogDescription": "Custom software and apps for Windows, macOS, Linux and the web, and bridges between your tools."
     },
     "hero": {
-      "eyebrow": "Custom Software & Automation",
-      "h1": "Useful software, built for your everyday work.",
-      "sub": "We build <bold>applications for Windows, macOS, and Linux, web tools, and data bridges</bold> to streamline your operations, without unnecessary complexity.",
-      "ctaShowcase": "Explore work",
+      "eyebrow": "Custom development",
+      "h1": "We write the tools nobody sells.",
+      "sub": "We build <bold>apps for Windows, macOS and Linux, web tools and data bridges</bold> for when you spend more time working around a piece of software than working with it.",
+      "ctaShowcase": "See the work",
       "ctaCall": "Book a quick call"
     },
-    "principles": {
-      "eyebrow": "Working principles",
-      "h2": "How we approach code",
-      "lead": "A few simple rules drawn from twenty years of software engineering and design.",
-      "items": {
-        "kiss": {
-          "num": "01",
-          "title": "KISS — Keep it simple first",
-          "text": "The simplest solution is usually the sturdiest. We avoid unnecessary abstractions when straightforward functions do the job."
-        },
-        "components": {
-          "num": "02",
-          "title": "Modular components",
-          "text": "Break things down into small independent modules. Each piece has a single responsibility, making code easy to test and update without breaking anything else."
-        },
-        "noSurprises": {
-          "num": "03",
-          "title": "Zero surprises",
-          "text": "Readable code over clever tricks. If the implementation is not obvious on first read, it needs to be rewritten."
-        },
-        "yagni": {
-          "num": "04",
-          "title": "YAGNI — No speculation",
-          "text": "We don’t build for hypothetical needs six months down the line. We solve today’s problem, and adapt when requirements evolve."
-        },
-        "lean": {
-          "num": "05",
-          "title": "Short iterations",
-          "text": "A working version in a few days beats a long theoretical spec. We test quickly in real conditions, then refine."
-        },
-        "openSource": {
-          "num": "06",
-          "title": "Open & durable formats",
-          "text": "Simple, stable file formats (SQLite, JSON, Markdown). You keep full ownership of your code and data without vendor lock-in."
-        }
-      }
-    },
     "domains": {
-      "eyebrow": "Services",
+      "eyebrow": "What we do",
       "h2": "What we build",
-      "lead": "Targeted software solutions when off-the-shelf tools are too rigid or ill-fitted for your workflow.",
+      "lead": "For when off-the-shelf software is too rigid for the way you work.",
       "items": {
         "desktop": {
           "num": "01",
-          "title": "Cross-platform desktop apps",
-          "desc": "Fast desktop software for Windows, macOS, and Linux. Instant launch, offline operation, and direct integration with local files or hardware."
+          "title": "Desktop apps",
+          "desc": "Software for Windows, macOS and Linux that starts at once, works offline and talks directly to your files or your hardware."
         },
         "web": {
           "num": "02",
-          "title": "Custom web apps & tools",
-          "desc": "Clean, fast internal tools and portals tailored to your business, with fast and reliable hosting."
+          "title": "Web apps and tools",
+          "desc": "Fast web interfaces that are easy to pick up, for managing your business data. Hosting included."
         },
         "automation": {
           "num": "03",
-          "title": "Workflow automation",
-          "desc": "Connectors between your existing tools (files, databases, spreadsheets, APIs) to eliminate repetitive copy-pasting."
+          "title": "Automations",
+          "desc": "Bridges between your tools (files, databases, spreadsheets, APIs) so the copy-pasting stops."
         },
         "documents": {
           "num": "04",
           "title": "Document generation",
-          "desc": "Automated generation of interactive PDFs, schedules, or technical visualizations straight from your raw data."
+          "desc": "Interactive PDFs, schedules, visualisations or technical maps produced from your raw data."
         }
       }
     },
-    "why": {
-      "eyebrow": "Why custom software",
-      "h2": "What it changes day to day",
-      "lead": "When you spend more time working around software limitations than doing your actual work.",
-      "items": {
-        "fit": {
+    "process": {
+      "eyebrow": "How we work",
+      "h2": "One need, one solution, keys handed over",
+      "lead": "We start from what slows you down, build the tool, then hand you the code and the data. You don’t depend on us afterwards.",
+      "steps": {
+        "s1": {
           "num": "01",
-          "title": "Fitted to your workflow",
-          "text": "The software speaks your language and follows your steps, instead of forcing you into its mold."
+          "title": "The need",
+          "text": "You show us what gets stuck today. Together we pin down the smallest version that will be useful."
         },
-        "noRent": {
+        "s2": {
           "num": "02",
-          "title": "No per-user subscription rent",
-          "text": "You pay for development once, without a recurring monthly bill that inflates with every new hire."
+          "title": "The solution",
+          "text": "We deliver a first working version quickly, and you test it with your real data."
         },
-        "time": {
+        "s3": {
           "num": "03",
-          "title": "Fewer manual tasks",
-          "text": "Daily calculations, exports, and transfers run reliably in the background without manual mistakes."
+          "title": "The keys",
+          "text": "We install the tool, explain how it works and hand over the full source code."
+        }
+      }
+    },
+    "principles": {
+      "eyebrow": "Principles",
+      "h2": "How we write code",
+      "lead": "A few rules drawn from twenty years of development and design.",
+      "items": {
+        "kiss": {
+          "num": "01",
+          "title": "KISS: simple first",
+          "text": "The simplest solution is usually the sturdiest. We don’t stack layers when a few clear functions will do."
         },
-        "control": {
+        "components": {
+          "num": "02",
+          "title": "Independent modules",
+          "text": "We split the code into small modules with one job each. Any one of them can be tested or changed without breaking anything else."
+        },
+        "noSurprises": {
+          "num": "03",
+          "title": "No surprises",
+          "text": "Readable code over clever tricks. If a function isn’t clear on first reading, we rewrite it."
+        },
+        "yagni": {
           "num": "04",
-          "title": "You stay in control",
-          "text": "No sudden vendor updates altering the interface or dropping features you rely on overnight."
+          "title": "YAGNI: nothing in advance",
+          "text": "We don’t code what might be useful in six months. We solve today’s need and adapt when it changes."
+        },
+        "lean": {
+          "num": "05",
+          "title": "Short steps",
+          "text": "A usable first version in a few days beats a long specification. We test quickly in the field, then adjust."
+        },
+        "openSource": {
+          "num": "06",
+          "title": "Open formats",
+          "text": "SQLite, JSON, Markdown: simple, stable formats. You keep the code and the data, with no subscription holding you in."
         }
       }
     },
     "showcase": {
-      "eyebrow": "Showcase",
-      "h2": "Production systems & tools",
-      "lead": "A few examples of tools built by Aubuscule, born from real-world needs.",
+      "eyebrow": "Work",
+      "h2": "Tools in use",
+      "lead": "We designed and built them from real needs, on stage, on a tablet or at a desk.",
       "items": {
-        "aubuscores": {
+        "remplate": {
           "num": "01",
+          "title": "Remplate",
+          "type": "macOS app · reMarkable tablets",
+          "summary": "An app to install your own templates on a reMarkable tablet over Wi-Fi, without touching system files.",
+          "tags": [
+            "macOS",
+            "Tauri",
+            "Rust",
+            "React",
+            "SSH"
+          ],
+          "linkText": "Discover Remplate",
+          "linkHref": "/products/remplate",
+          "external": false
+        },
+        "aubuscores": {
+          "num": "02",
           "title": "Aubuscores",
-          "type": "Desktop App · Linux / Wayland",
-          "summary": "Desktop sheet music companion for MobileSheets. Instant rendering, stage dark mode, and Bluetooth pedal support.",
+          "type": "Desktop app · Linux / Wayland",
+          "summary": "A sheet music reader linked to MobileSheets: instant display, a dark mode for the stage, pages turned with a Bluetooth pedal.",
           "tags": [
             "Rust",
             "Tauri",
@@ -627,27 +415,11 @@
           "linkHref": "https://aubuscule.gumroad.com/l/aubuscores",
           "external": true
         },
-        "remplate": {
-          "num": "02",
-          "title": "Remplate",
-          "type": "macOS App · reMarkable Tablets",
-          "summary": "Mac application to install custom page templates on reMarkable tablets over Wi-Fi without touching system files.",
-          "tags": [
-            "macOS",
-            "Tauri",
-            "Rust",
-            "React",
-            "SSH"
-          ],
-          "linkText": "Explore Remplate",
-          "linkHref": "/products/remplate",
-          "external": false
-        },
-        "tourPlanner": {
+        "detour": {
           "num": "03",
           "title": "Detour",
-          "type": "Web App & Geospatial Routing",
-          "summary": "Tour planner for the venues you already know: plan the route and see which ones are on the way, and which sit just off it.",
+          "type": "Web app · Geospatial routing",
+          "summary": "A tour planner for the venues you already know: draw the route and see which ones are on the way, and which sit just off it.",
           "tags": [
             "Ruby on Rails",
             "Hotwire",
@@ -661,208 +433,226 @@
         "einkPlanner": {
           "num": "04",
           "title": "Aubuscule E-Ink Planner",
-          "type": "Vector Document Generator",
-          "summary": "Interactive vector PDF planner generator with clickable tabs, optimized for high-contrast e-ink screens.",
+          "type": "Vector document generator",
+          "summary": "Planners and notebooks as vector PDFs, with clickable links, made for e-ink screens.",
           "tags": [
             "Python",
             "Typst",
             "Vector PDF",
             "E-Ink"
           ],
-          "linkText": "Contact for info",
-          "linkHref": "#contact",
+          "linkText": "Not online yet. We can show it to you on a call.",
+          "linkHref": null,
           "external": false
         },
-        "epks": {
+        "zonesTonales": {
           "num": "05",
-          "title": "Aubuscule EPKs",
-          "type": "Web Platform & Fast Hosting",
-          "summary": "Electronic press kits for artists and performers, engineered to load in under 50ms on mobile and desktop.",
-          "tags": [
-            "Fast CDN",
-            "Bun",
-            "Static",
-            "Performance"
-          ],
-          "linkText": "Explore platform",
-          "linkHref": "https://epk.aubuscule.com",
-          "external": true
-        },
-        "harmony": {
-          "num": "06",
-          "title": "Harmony Composition Tables",
-          "type": "Algorithmic Tool & Music Rendering",
-          "summary": "Vector engine calculating and visualizing chord progressions and harmonic modulations for composers and educators.",
+          "title": "Zones Tonales",
+          "type": "Interactive PDF · Musical harmony",
+          "summary": "Composition tables that show chord progressions and modulations in every key. We wrote the tool that draws them, based on Alexandre Furnelle’s method.",
           "tags": [
             "Node.js",
             "SVG",
-            "Music Theory",
             "PDF"
           ],
-          "linkText": "Explore Zones Tonales",
+          "linkText": "Discover Zones Tonales",
           "linkHref": "/products/zones-tonales",
           "external": false
         }
       }
     },
+    "contact": {
+      "eyebrow": "Contact",
+      "h2": "Software to build, or a tool holding you back?",
+      "lead": "Tell us what slows you down or the tool you wish you had. We’ll talk it through with you on a call and tell you honestly whether custom work is worth it.",
+      "emailLabel": "Write to us directly",
+      "githubLabel": "GitHub organisation"
+    }
+  },
+  "design": {
+    "meta": {
+      "title": "Visual identity, logo and website",
+      "description": "Visual identity, logo, one-page website and EPK, video and audio: we design how your project looks and sounds, from Brussels.",
+      "ogDescription": "Logo, one-page site, EPK, music video and mix: what people see and hear of your project."
+    },
+    "hero": {
+      "eyebrow": "Identity, website, audio and video",
+      "h1": "We design what people see of your project before they meet you.",
+      "sub": "A logo, a one-page site, an EPK, a music video or a mix: <bold>we design how your project looks and sounds</bold>. We work mostly for musicians and artists, though not only.",
+      "ctaWork": "See the work"
+    },
+    "offers": {
+      "eyebrow": "Offers",
+      "h2": "From logo to master",
+      "lead": "Each offer works on its own or with the others.",
+      "identity": {
+        "num": "01",
+        "title": "Identity and logo",
+        "desc": "A mark and simple rules for using it: colours, typefaces, variants. It has to work small on an avatar and large on a poster.",
+        "items": [
+          "Logo and variants",
+          "Colours and typefaces",
+          "Business cards and stationery",
+          "Visuals for social media",
+          "Photos: portrait, live, selection and retouching"
+        ]
+      },
+      "site": {
+        "num": "02",
+        "title": "One-page site and EPK",
+        "desc": "One page, one link, everything a booker looks for: bio, photos, music, videos, dates, contact.",
+        "items": [
+          "Bio written in the third person",
+          "Press photos, selected and retouched",
+          "Spotify, Apple Music and Bandcamp players",
+          "Calendar linked to a Google Sheet you keep up to date",
+          "Downloadable press pack",
+          "Tech rider and stage plot"
+        ],
+        "priceLabel": "Price",
+        "price": "600 €",
+        "turnaroundLabel": "Turnaround",
+        "turnaround": "Two weeks from the day your materials arrive",
+        "guarantee": "If it is not better than what you have now, you do not pay."
+      },
+      "av": {
+        "num": "03",
+        "title": "Audio and video",
+        "desc": "The sound and images that go into the EPK, or come out of it: recording, mixing and mastering, music videos, live sessions. Éric handles them with us.",
+        "items": [
+          "Multitrack studio day",
+          "Mixing and mastering, per track",
+          "Custom music, no AI",
+          "Edits for social media",
+          "Music video direction",
+          "Acoustic live session"
+        ]
+      }
+    },
     "process": {
-      "eyebrow": "Process",
-      "h2": "How we work together",
-      "lead": "A direct, transparent, and bureaucracy-free process.",
+      "eyebrow": "Method",
+      "h2": "How we work on identity",
+      "lead": "Five steps, in this order.",
       "steps": {
         "s1": {
           "num": "01",
-          "title": "Discussion & scoping",
-          "text": "We identify your friction points and define the minimal useful scope together."
+          "title": "We look at what you already have",
+          "text": "Logo, website, posters, old flyers: we lay out what exists, keep what still holds and flag what no longer looks like you."
         },
         "s2": {
           "num": "02",
-          "title": "Fast prototype",
-          "text": "A working first version delivered quickly to test with your actual data."
+          "title": "We grill you",
+          "text": "A long conversation about where you come from, what you refuse and who should recognise themselves in it. We dig up references: brands you like, and some you can’t stand."
         },
         "s3": {
           "num": "03",
-          "title": "Deployment & handover",
-          "text": "Setup, clear documentation, and full transfer of the source code."
+          "title": "We propose several routes",
+          "text": "Three clearly different directions, shown in use on a website and a poster, not just a logo on a white background."
+        },
+        "s4": {
+          "num": "04",
+          "title": "We dig into the one you pick",
+          "text": "We push the chosen route with more examples: variants, colours, typefaces, a dozen uses, until it holds up small and large."
+        },
+        "s5": {
+          "num": "05",
+          "title": "We apply it everywhere",
+          "text": "Business card, website, social media, stationery, other projects: we roll it out with simple rules so you can carry on without us."
         }
       }
     },
-    "contact": {
-      "eyebrow": "Contact",
-      "h2": "Need a custom tool or automation?",
-      "lead": "Tell us what slows you down or what tool you would like to have. We reply within 48h to evaluate if custom software makes sense.",
-      "emailLabel": "Email us directly",
-      "githubLabel": "GitHub organization",
-      "callLabel": "Call",
-      "callValue": "Book a quick call",
-      "form": {
-        "nameLabel": "Your name or organization",
-        "emailLabel": "Your email address",
-        "typeLabel": "Project type",
-        "typeOptions": {
-          "desktop": "Desktop application (Windows / Mac / Linux)",
-          "web": "Custom web tool or portal",
-          "automation": "Workflow automation & integration",
-          "document": "Document generation or data visualization",
-          "audit": "Codebase audit & tool refactoring"
+    "sheet": {
+      "eyebrow": "Sheet",
+      "h2": "One identity, four routes: the Transversale example",
+      "lead": "We don’t pick for the client: we lay the routes side by side, each one in use. These are the four we proposed to the non-profit Transversale.",
+      "routes": {
+        "trait": {
+          "name": "Le Trait",
+          "desc": "A red felt-tip stroke crossing out the word.",
+          "shot": "Website for a mini-festival",
+          "logoAlt": "Le Trait logo: the word “transversale” in dark handwriting, struck through by a red line.",
+          "shotAlt": "Le Trait mock-up: a mini-festival home page with a bold italic title and a red band under the photo."
         },
-        "messageLabel": "Describe your needs or bottlenecks",
-        "messagePlaceholder": "Tell us about your current workflow and what you want to achieve...",
-        "submit": "Send inquiry",
-        "notice": "Reply within 48h · No commitment",
-        "successTitle": "Your request is ready",
-        "successSub": "Your email client will open with the pre-filled message."
-      }
-    }
-  },
-  "epk": {
-    "meta": {
-      "title": "One-page website + EPK for musicians",
-      "description": "A one-page website and digital press kit for musicians, built around your music. See the live example, the price and what is included.",
-      "ogDescription": "A one-page website and digital EPK for musicians. See a live example."
-    },
-    "hero": {
-      "eyebrow": "For musicians with a deadline",
-      "h1": "They asked for your press kit. What do you send?",
-      "sub": "A programmer, a festival or a venue has just asked for your materials, and what you have is not good enough to send. We write and assemble your press kit as one page with one link, so the answer to that email is something you are proud of.",
-      "ctaPrimary": "Get yours",
-      "ctaExample": "See the live example"
-    },
-    "proof": {
-      "eyebrow": "The proof",
-      "h2": "Shale, a Brussels folk quartet",
-      "lead": "This is the kit we built for Shale. It is live, you can open it and judge for yourself.",
-      "imageAlt": "Home page of the Shale press kit: Celtic traditional and beyond, with listen, media kit and booking buttons.",
-      "link": "Open the Shale EPK"
-    },
-    "included": {
-      "eyebrow": "What is included",
-      "h2": "What a booker expects to find",
-      "lead": "You send us your texts, photos and links. Several of these are services Aubuscule already offers on their own (photo selection and retouching, live photos, tech rider and stage plot). This offer bundles them.",
-      "items": {
-        "bio": {
-          "title": "Bio",
-          "text": "Two to three paragraphs, in the third person."
+        "gaffer": {
+          "name": "Le Gaffer",
+          "desc": "Pieces of gaffer tape stuck over the letters.",
+          "shot": "Business card, front and back",
+          "logoAlt": "Le Gaffer logo: a star of crossed tape strips and the word “transversale” in green capitals.",
+          "shotAlt": "Le Gaffer mock-up: a green business card front and an orange back, with strips of white tape."
         },
-        "photos": {
-          "title": "Press photos",
-          "text": "Three to five high-resolution photos, selected and retouched: a portrait and a live shot at least, in landscape, portrait and square."
+        "placeLibre": {
+          "name": "La Place libre",
+          "desc": "Coloured dots arranged around an empty space.",
+          "shot": "Mark and wordmark, in colour and in black",
+          "logoAlt": "La Place libre logo: coloured dots in a circle, then “transversale” in red.",
+          "shotAlt": "La Place libre sheet: the mark and wordmark in colour, then in black and white."
         },
-        "listen": {
-          "title": "Music to hear at once",
-          "text": "Streaming links or embeds: Spotify, Apple Music, Bandcamp."
-        },
-        "video": {
-          "title": "One or two videos",
-          "text": "Chosen with care, with a live clip among them."
-        },
-        "press": {
-          "title": "Press and notable moments",
-          "text": "Quotes, radio, articles, venues you have played."
-        },
-        "dates": {
-          "title": "Past dates and venues",
-          "text": "Made visible, so a promoter can see you can draw a crowd."
-        },
-        "calendar": {
-          "title": "Synced calendar",
-          "text": "Site agenda linked to a Google Sheet. Bookers look for dates and venues, and you update them yourself, so the page never goes stale."
-        },
-        "contact": {
-          "title": "Contact block",
-          "text": "Artist, manager, label."
-        },
-        "pack": {
-          "title": "Asset pack to download",
-          "text": "Photos and logo that promoters can grab for flyers."
-        },
-        "rider": {
-          "title": "Tech rider and stage plot",
-          "text": "Ready to send to the venue’s sound engineer."
+        "strates": {
+          "name": "Strates",
+          "desc": "Bands of colour stacked like layers.",
+          "shot": "Website for a mini-festival",
+          "logoAlt": "Strates logo: three stacked colour bands and the word “Transversale” in plum.",
+          "shotAlt": "Strates mock-up: a mini-festival home page, the photo cut in an organic shape, and a plum band."
         }
       }
     },
-    "offer": {
-      "eyebrow": "Price and turnaround",
-      "h2": "One offer, one price",
-      "priceLabel": "Price",
-      "price": "600 €",
-      "turnaroundLabel": "Turnaround",
-      "turnaround": "Two weeks from the day your materials arrive",
-      "guarantee": "If it is not better than what you have now, you do not pay."
+    "work": {
+      "eyebrow": "Work",
+      "h2": "What we’ve designed",
+      "lead": "Our own brand first, and press pages you can open right now.",
+      "branding": {
+        "title": "Aubuscule",
+        "type": "Identity · Logo · Design tokens",
+        "summary": "The eclipse mark, the violet palette and the two typefaces of this site: we designed our own identity, and it holds from business card to dark mode.",
+        "linkText": "On this page, light and dark"
+      },
+      "transversale": {
+        "title": "Transversale",
+        "type": "Visual identity · In progress",
+        "summary": "We are currently designing Transversale’s visual identity.",
+        "linkText": "Visuals coming"
+      },
+      "shale": {
+        "title": "Shale",
+        "type": "One-page site · EPK",
+        "summary": "The press kit of a Brussels folk quartet: bio, photos, music, video and dates on a single page.",
+        "linkText": "Open Shale’s EPK",
+        "imageAlt": "Home page of Shale’s press kit: Celtic traditional and beyond, with listen, media kit and booking buttons."
+      },
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "One-page site · EPK",
+        "summary": "The press kit of an Irish session duo: wooden flute, bodhrán, octave mandolin and banjo, with media kit, tech rider and booking.",
+        "linkText": "Open the Just Two Lads EPK",
+        "imageAlt": "Home page of the Just Two Lads press kit: Irish session music, two musicians drawn in pen, one with a flute, the other with a mandolin, and booking and media kit buttons."
+      },
+      "epks": {
+        "title": "Aubuscule EPKs",
+        "type": "Web platform",
+        "summary": "All our press pages for artists and musicians, hosted in one place and built to open instantly on a phone.",
+        "linkText": "Visit epk.aubuscule.com"
+      }
+    },
+    "collaborator": {
+      "eyebrow": "Collaborator",
+      "h2": "Sound and image, with Éric",
+      "name": "Éric",
+      "role": "Musician · Composition · Sound",
+      "bio": "We work with Éric on everything that gets recorded or filmed. A musician and composer first, trained as a sound engineer, he takes a track from tracking to mastering, and a music video from shoot to edit.",
+      "photoAlt": "Éric, musician, composer and sound engineer",
+      "specialties": "Specialties",
+      "tags": [
+        "Recording",
+        "Mix / Master",
+        "Video",
+        "Music video"
+      ]
     },
     "cta": {
-      "eyebrow": "Next step",
-      "h2": "Send us a message",
-      "lead": "Tell us who you are, what you have been asked for and by when.",
-      "button": "Email us",
-      "subject": "One-page website + EPK",
-      "body": "Hello,\n\nI would like a one-page website and EPK.\n\nMy name or band:\nMy current links:\n",
-      "notice": "Nothing to pay if you are not convinced"
-    },
-    "why": {
-      "eyebrow": "Why not a template",
-      "h2": "The template is free. The judgement is not.",
-      "lead": "What we sell is the editorial work, done for you.",
-      "items": {
-        "bio": {
-          "title": "A bio that reads well",
-          "text": "Written in the third person, so a programmer can lift a line of it."
-        },
-        "photos": {
-          "title": "Four photos, not four hundred",
-          "text": "We choose the ones that show who you are, and leave out the rest."
-        },
-        "video": {
-          "title": "The right sixty seconds",
-          "text": "We pick the live moment worth showing, because bookers watch the stage."
-        },
-        "screen": {
-          "title": "Built for ten seconds",
-          "text": "Promoters screen hundreds of kits a day. We write yours to survive a quick look."
-        }
-      },
-      "honest": "Cheap kit builders exist, and some are good. If you enjoy writing your own bio and sorting your own photos, use one. This is for the musician who would rather play, and wants someone with an editor’s eye to make the call on what a booker sees first."
+      "eyebrow": "Contact",
+      "h2": "A logo to draw, a press kit to send?",
+      "text": "Tell us what you’ve been asked for and by when. We’ll talk it through on a call and tell you what’s missing.",
+      "emailLabel": "Write to us directly"
     }
   },
   "forfaitIa": {

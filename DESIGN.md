@@ -4,7 +4,7 @@
 
 ## 1. Visual Theme & Atmosphere
 
-An editorial studio identity for two musician-craftspeople. The visual register is **monochrome print + warm paper** — zero decorative elements, no gradients, no illustration. Cards are white surfaces lifted off a warm off-white ground. Type does most of the work. The eclipse mark (crescent + trame pointilliste) is the only "image". Atmosphere: sober, confident, artisanal. Closer to a music imprint or gallery than a SaaS product. The restraint is intentional — the brand makes room for the artist's content rather than competing with it.
+An editorial studio identity built around three pillars: development, design and automation. The visual register is **monochrome print**, with a light and a dark theme — zero decorative elements, no gradients (except the home page mark and starfield), no illustration. Cards are surfaces lifted off a cool grey ground (deep ink-black in dark mode). Type does most of the work. The eclipse mark (crescent + trame pointilliste) is the only "image". Atmosphere: sober, confident, artisanal. Closer to a music imprint or gallery than a SaaS product. The restraint is intentional: the work shown carries the page.
 
 **Confidence: HIGH**
 
@@ -12,24 +12,26 @@ An editorial studio identity for two musician-craftspeople. The visual register 
 
 ## 2. Color Palette & Roles
 
+Source of truth: `src/styles/tokens.css`. Light theme on `:root`, dark theme on `[data-theme="dark"]` (set before paint from `localStorage.theme` or `prefers-color-scheme`, toggled by `ThemeToggle`).
+
 ```
---bg-paper      #e8e6e0   Main page background (warm off-white)
---ink           #141414   Primary text, marks, buttons
---ink-soft      #55524b   Body text, descriptions
---ink-mute      #8a877f   Secondary labels, captions
---ink-faint     #a8a59c   Eyebrows, mono micro-labels
---ink-dim       #75726b   Footer tertiary text
---hairline      #d8d5cd   Section dividers, borders
---hairline-soft #cfccc4   Input borders, tag borders
---surface       #ffffff   Card surfaces
---surface-dark  #141414   Footer panel background
---quote         #3a3833   Pull-quote text
---footer-body   #9a978f   Footer paragraph text
---accent        #44579c   Buttons, nav CTA, mark ink (rgb(68, 87, 156))
---accent-fg     #e8e6e0   Text on accent backgrounds
+Token            Light      Dark       Role
+--bg             #e1e2e7    #09080c    Page background
+--surface        #ffffff    #1a1b26    Card surfaces
+--surface-dark   #c4c8da    #16161e    Footer panel background
+--ink            #3f3366    #c0caf5    Primary text, marks
+--ink-soft       #5b4f80    #9aa5ce    Body text, descriptions
+--ink-mute       #776c99    #565f89    Secondary labels, captions
+--ink-dim        #9489b3    #292e42    Tertiary text
+--ink-faint      #b1a7cc    #414868    Eyebrows, mono micro-labels
+--hairline       #c4c8da    #1f1d2e    Section dividers, borders
+--hairline-soft  #d0d5e3    #16161e    Input borders, tag borders
+--heading-ink    #593c9d    = --ink    Headings
+--accent         #3c296d    #bb9af7    Buttons, nav CTA, mark ink, active states
+--accent-fg      #ffffff    #1a1b26    Text on accent backgrounds
 ```
 
-The accent is currently set to `#44579c` — a muted blue-indigo. It applies to: the eclipse mark (nav + hero), the primary CTA button, the nav Contact pill, and the contact form submit button. The footer mark remains inversed (white ink on dark background).
+The accent is a deep purple (`#3c296d`) in light mode and a light lavender (`#bb9af7`) in dark mode. It applies to the eclipse mark, the primary buttons, the nav Contact button and the active-link underline.
 
 **Confidence: HIGH**
 
@@ -68,8 +70,8 @@ Letter-spacing: `-0.02em` to `-0.03em` on display type; `+0.1em` to `+0.22em` on
 
 **Button — Primary**
 ```css
-background: var(--accent); /* #44579c */
-color: var(--accent-fg);   /* #e8e6e0 */
+background: var(--accent); /* #3c296d light, #bb9af7 dark */
+color: var(--accent-fg);   /* #ffffff light, #1a1b26 dark */
 font: 500 15px 'Space Grotesk';
 padding: 14px 24px;
 border-radius: 2px;
@@ -97,8 +99,8 @@ border-radius: 2px;
 
 **Nav CTA**
 ```css
-background: var(--accent); /* #44579c */
-color: var(--accent-fg);   /* #e8e6e0 */
+background: var(--accent); /* #3c296d light, #bb9af7 dark */
+color: var(--accent-fg);   /* #ffffff light, #1a1b26 dark */
 font: 400 12px 'JetBrains Mono';
 letter-spacing: 0.08em;
 text-transform: uppercase;
@@ -108,7 +110,7 @@ border-radius: 2px;
 
 **Card**
 ```css
-background: #ffffff;
+background: var(--surface);
 border-radius: 3px;
 box-shadow: 0 1px 3px rgba(0,0,0,0.07);
 padding: 26px–32px;
@@ -169,7 +171,7 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.07);
 border-radius: 3px;
 ```
 
-No Level 2 (modals, dropdowns) defined yet. Separation is handled by hairline borders (`1px solid #d8d5cd`) rather than shadow stacking. The sticky nav uses `backdrop-filter: blur(10px)` as a depth cue — no shadow.
+No Level 2 (modals, dropdowns) defined yet. Separation is handled by hairline borders (`1px solid var(--hairline)`) rather than shadow stacking. The sticky nav uses `backdrop-filter: blur(10px)` as a depth cue — no shadow.
 
 **Confidence: HIGH**
 
@@ -182,17 +184,18 @@ No Level 2 (modals, dropdowns) defined yet. Separation is handled by hairline bo
 - Eyebrows in JetBrains Mono, uppercase, letter-spacing ≥ 0.16em
 - Numbered sections (01, 02…) in mono faint
 - Section dividers via `border-top: 1px` hairline, never a full rule element
-- Italic pull-quotes with `border-left: 2px solid #cfccc4`
+- Italic pull-quotes with `border-left: 2px solid var(--hairline-soft)`
 - Buttons at `border-radius: 2px` (not rounded pill)
 - `border-radius: 3px` on cards only
-- Use `--accent` (`#44579c`) for primary actions and the mark ink
+- Use `--accent` (`#3c296d` light, `#bb9af7` dark) for primary actions and the mark ink
+- Write copy in the first person plural ("on" / "we" / "wij"); only `/automation-ai` keeps the singular ("je" / "I" / "ik")
 
 **Don't:**
-- No gradient backgrounds, gradient text, or glow effects
+- No gradient backgrounds, gradient text, or glow effects. Two exceptions, on the home page only: the animated gradient ink of the eclipse mark and the starfield background
 - No emoji anywhere in UI
 - No deep shadows (`box-shadow` must stay ≤ `0 1px 3px`)
 - No Inter, Roboto, Arial, or system-ui as fallback UI font
-- No coloured accent other than `#44579c` without explicit decision
+- No coloured accent other than `--accent` without explicit decision
 - No decorative SVG illustrations; use the mark or placeholder slots
 
 **Confidence: HIGH**
@@ -201,32 +204,30 @@ No Level 2 (modals, dropdowns) defined yet. Separation is handled by hairline bo
 
 ## 8. Responsive Behavior
 
-No explicit breakpoints are defined in the current system (desktop-first at 1120px). Expected transitions:
+Desktop-first at 1120px, with breakpoints in `src/styles/responsive.css` and the per-section CSS files:
 
-- **< 900px:** Hero grid collapses to single column (mark drops below); ServiceCategory grid `300px 1fr` → stacked
-- **< 720px:** Testimonial `repeat(3,1fr)` → `1fr`; Contact `0.8fr 1.2fr` → stacked; PersonCard portrait row → stacked column
-- **< 480px:** Nav links hide or collapse to a burger; hero H1 scales down from 58px; padding reduces from 40px to 16–20px
+- **≤ 899px:** hero grids collapse to a single column
+- **≤ 719px:** multi-column grids stack; page padding drops to 24px
+- **≤ 479px:** nav links and the nav Contact button hide; a fixed bottom tab bar (Développement, Design, Automation, Contact) takes over; padding drops to 20px
 
-None of this is currently implemented — the system is desktop-only.
-
-**Confidence: LOW** *(inferred, not implemented)*
+**Confidence: HIGH**
 
 ---
 
 ## 9. Agent Prompt Guide
 
 **When generating UI for Aubuscule:**
-- Accent color is `#44579c` (rgb(68,87,156)) — use for primary buttons, nav CTA, and mark ink
-- Accent foreground text: `#e8e6e0` (computed luminance < 0.35 → light text on dark bg)
-- Default palette is `#e8e6e0` bg / `#141414` ink — do not invent new colors
+- Accent is `var(--accent)`: `#3c296d` light, `#bb9af7` dark — use for primary buttons, nav CTA, and mark ink
+- Accent foreground text: `var(--accent-fg)`: `#ffffff` light, `#1a1b26` dark
+- Use the tokens of `src/styles/tokens.css` (`--bg`, `--ink`, …) — do not invent new colors
 - Use `Space Grotesk` for all text; `JetBrains Mono` for labels, numbers, tags only
 - Every section gets a mono eyebrow (uppercase, letter-spacing 0.22em) above the heading
 - Cards: white, `border-radius: 3px`, `box-shadow: 0 1px 3px rgba(0,0,0,.07)` — nothing heavier
 - Buttons: `border-radius: 2px`, never pill-shaped
-- Eclipse mark (trame treatment, dotScale 0.45): ink = `#44579c` in nav/hero; ink = `#ffffff` in footer (inverse on dark)
+- Eclipse mark (trame treatment, dotScale 0.45): ink = `var(--accent)` in nav/hero
 
 **Reject / Avoid:**
-- Gradient backgrounds or `background: linear-gradient(…)` anywhere
+- Gradient backgrounds or `background: linear-gradient(…)` anywhere (except the home page mark and starfield)
 - Emojis as UI decoration
 - `border-radius > 4px` on any non-circular element
 - `font-family: Inter`, Roboto, or system-ui

@@ -2,220 +2,48 @@
   "skipLink": "Ga naar hoofdinhoud",
   "meta": {
     "siteTitle": "Aubuscule",
-    "homeTitle": "Aubuscule, Websites, Maatwerk Apps & Audio/Videostudio",
-    "siteDescription": "Websites, maatwerk apps, automatisering en een volledig audio/videostudio, voor bedrijven, creatieven, artiesten en iedereen die liever focust op zijn echte werk.",
-    "agencyTitle": "Aubuscule, Digitale Ambachtslieden voor Artiesten",
-    "agencyDescription": "Aubuscule begeleidt artiesten, digitaal, audio, video en administratief. Muzikanten, beeldende kunstenaars, performers: twee ambachtslieden ten dienste van uw project.",
-    "agencyOgDescription": "Digitale, audio-, video- en administratieve begeleiding voor muzikanten, beeldende kunstenaars en artiesten.",
+    "homeTitle": "Aubuscule · Software op maat, visuele identiteit, AI-automatisering",
+    "siteDescription": "Software op maat, visuele identiteit en AI-automatisering: wij bouwen uw apps, ontwerpen uw beeld en automatiseren de administratie van uw team, vanuit Brussel.",
     "ogImageAlt": "Aubuscule"
   },
   "nav": {
     "ariaLabel": "Hoofdnavigatie",
-    "home": "Home",
-    "agency": "Bureau",
     "blog": "Blog",
     "openMenu": "Menu openen",
     "closeMenu": "Menu sluiten",
     "themeLight": "Activeer lichte modus",
     "themeDark": "Activeer donkere modus",
-    "products": "Producten",
-    "dev": "Engineering & Dev"
+    "dev": "Ontwikkeling",
+    "contact": "Contact",
+    "contactCta": "Vertel over uw project",
+    "design": "Design",
+    "automation": "Automation"
   },
   "footer": {
-    "tagline": "We leveren geen projecten op. We verduidelijken een nood, bouwen een oplossing, geven de sleutels door.",
+    "tagline": "We leveren geen projecten op. We verduidelijken een nood, bouwen een oplossing, automatiseren de rest en geven de sleutels door.",
     "ariaLabel": "Secundaire navigatie",
     "colNavigate": "Navigeren",
     "colContact": "Contact",
-    "bookCall": "Plan een gesprek",
-    "artists": "Muzikanten · Beeldende kunstenaars · Performers"
+    "linkedin": "LinkedIn"
   },
   "home": {
-    "subtitle": "We bouwen websites, apps op maat en automatiseringen, en runnen een volledig audio/videostudio, voor bedrijven, makers, artiesten, of iedereen die liever focust op zijn echte werk.",
-    "cardsSectionLabel": "Secties",
-    "cards": {
-      "agency": {
-        "label": "Bureau",
-        "title": "Diensten voor artiesten",
-        "desc": "Website, EPK, foto, opname, mix, clip, live-opname, distributie, automatisering, vier domeinen, één team."
-      },
-      "products": {
-        "label": "Producten",
-        "title": "Software",
-        "desc": "Maatwerksoftware die uw leven makkelijker maakt."
-      },
+    "subtitle": "Wij ontwerpen uw visuele identiteit, geven uw softwareideeën vorm en automatiseren uw saaie taken.",
+    "pillarsSectionLabel": "Wat wij doen",
+    "pillars": {
       "dev": {
-        "label": "Engineering",
-        "title": "Maatwerk & Automatisering",
-        "desc": "Gespecialiseerde software, systeemintegratie en workflowautomatisering zonder overtollige schuld."
-      }
-    }
-  },
-  "hero": {
-    "eyebrow": "Muzikanten · Beeldende kunstenaars · Performers",
-    "h1": "Concentreer u op uw kunst. Wij regelen de rest.",
-    "strong": "digitaal, audio, video",
-    "sub": "Aubuscule begeleidt artiesten op vier fronten, <bold>digitaal, audio, video en administratief</bold>.",
-    "ctaServices": "Onze diensten ontdekken",
-    "ctaContact": "Neem contact op"
-  },
-  "services": {
-    "eyebrow": "Diensten · 01—04",
-    "h2": "Vier domeinen, één team",
-    "lead": "Elke dienst is beschikbaar à la carte of als volledig pakket. Alles is ontworpen om licht en herbruikbaar te blijven.",
-    "categories": {
-      "digital": {
-        "num": "01",
-        "name": "Digitaal",
-        "desc": "De online basis van de artiest: website, EPK, platformen en imago.",
-        "items": {
-          "onepage": {
-            "name": "One-page website",
-            "detail": "Lichte, snelle presentatiesite, op maat van uw imago."
-          },
-          "epk": {
-            "name": "Digitaal EPK",
-            "detail": "Online persdossier, klaar om te delen."
-          },
-          "calendrier": {
-            "name": "Gesynchroniseerde agenda",
-            "detail": "Siteagenda gekoppeld aan een Google Sheet."
-          },
-          "mises_a_jour": {
-            "name": "Updates",
-            "detail": "Site, EPK en sociale media bijgehouden."
-          },
-          "comm_av": {
-            "name": "Audiovisuele communicatie",
-            "detail": "Visuele formats en redactionele strategie."
-          },
-          "mini_seance": {
-            "name": "Mini portretshoot",
-            "detail": "Korte shoot, afgestemd op uw behoeften."
-          },
-          "photos_live": {
-            "name": "Live foto's",
-            "detail": "Fotoverslag van uw concerten."
-          },
-          "retouche": {
-            "name": "Selectie + retouche",
-            "detail": "Selectie en retouche van uw bestaand fotomateriaal."
-          },
-          "pack_photo": {
-            "name": "Sociale media fotopakket",
-            "detail": "Format ontworpen voor Instagram & co."
-          }
-        }
+        "label": "Ontwikkeling",
+        "title": "Software en apps op maat",
+        "desc": "Apps voor Windows, macOS, Linux en het web, en koppelingen tussen uw tools. U krijgt de code en de sleutels."
       },
-      "audio": {
-        "num": "02",
-        "name": "Audio",
-        "desc": "Van studio tot release: opname, mix, mastering, compositie.",
-        "items": {
-          "mix_master": {
-            "name": "Mixing / Mastering",
-            "detail": "Per track, klaar voor release."
-          },
-          "prod_radio": {
-            "name": "Radioformat productie",
-            "detail": "Productie gekalibreerd voor radioformat."
-          },
-          "studio_mp": {
-            "name": "Multispoor studiodag",
-            "detail": "Multispoor opnamesessie."
-          },
-          "compo": {
-            "name": "Maatwerk muziekcompositie",
-            "detail": "Originele compositie, zonder AI."
-          },
-          "setup_scene": {
-            "name": "Scène tech setup",
-            "detail": "Configuratie van uw scène-rig."
-          }
-        }
+      "design": {
+        "label": "Design",
+        "title": "Identiteit, logo, website, audio en video",
+        "desc": "Een logo, een website van één pagina, een EPK of een videoclip: alles wat mensen van uw project zien."
       },
-      "videos": {
-        "num": "03",
-        "name": "Video",
-        "desc": "Bewegend beeld: sociale media montage, videoclip, live opname.",
-        "items": {
-          "montage_rs": {
-            "name": "Sociale media videomontage",
-            "detail": "Sociale formats, gemonteerd op FCPX."
-          },
-          "clip": {
-            "name": "Videoclip realisatie",
-            "detail": "Clip gerealiseerd op FCPX / Motion."
-          },
-          "captation_live": {
-            "name": "Akoestische live-opname",
-            "detail": "Sfeer + video, live opgenomen."
-          }
-        }
-      },
-      "admin": {
-        "num": "04",
-        "name": "Admin",
-        "desc": "Alles wat uw creatieve tijd steelt:",
-        "items": {
-          "setup_plateformes": {
-            "name": "Platform setup",
-            "detail": "Spotify, Apple, YouTube, sociale media geconfigureerd."
-          },
-          "fiche_tech": {
-            "name": "Tech rider + scenarioplan",
-            "detail": "Duidelijke rider en scenarioplan."
-          },
-          "droits": {
-            "name": "Rechtenbeheer",
-            "detail": "Rechtenbeheer, persoonlijk of via label."
-          },
-          "distrib": {
-            "name": "Digitale distributie",
-            "detail": "Release op streamingplatformen."
-          },
-          "auto": {
-            "name": "Maatwerk automatisering",
-            "detail": "Workflows en scripts tussen uw tools."
-          },
-          "sync": {
-            "name": "Datasynchronisatie",
-            "detail": "Sheets, formulieren, platformen verbonden."
-          },
-          "notifs": {
-            "name": "Automatische meldingen & rapporten",
-            "detail": "Alerts, samenvattingen en geplande verzendingen."
-          }
-        }
-      }
-    }
-  },
-  "team": {
-    "eyebrow": "Het team",
-    "h2": "De gezichten achter Aubuscule",
-    "lead": "Twee mensen, complementaire vaardigheden. Geen tussenpersoon: u spreekt rechtstreeks met degenen die het werk doen.",
-    "specialties": "Specialiteiten",
-    "members": {
-      "boris": {
-        "alt": "Boris Rorsvort, digitale ambachtsman en fotograaf",
-        "role": "Digitale ambachtsman · Fotografie",
-        "bio": "Muzikant, digitale ambachtsman en fotograaf. Hij vormt het web, beeld en automatisering rond de artiest, van website tot EPK tot sociale media.",
-        "tags": [
-          "Web",
-          "Design",
-          "Foto",
-          "Automatisering"
-        ]
-      },
-      "eric": {
-        "alt": "Éric, muzikant, componist en geluidsingenieur",
-        "role": "Muzikant · Compositie · Geluid",
-        "bio": "Muzikant en componist in de eerste plaats, opgeleid geluidsingenieur. Opname, video en videoclips houden geen geheimen voor hem, van tracking tot mastering.",
-        "tags": [
-          "Opname",
-          "Mix / Master",
-          "Video",
-          "Clip"
-        ]
+      "automation": {
+        "label": "Automation",
+        "title": "Automatiseer wat uw tijd opslorpt",
+        "desc": "E-mails gesorteerd, fiches aangevuld, offertes ingevuld. Eén vaste prijs per automatisering, zonder verplicht abonnement."
       }
     }
   },
@@ -229,38 +57,6 @@
       "david": "Regisseur (animatie)",
       "rakel": "Accordeoniste, componiste",
       "fabrice": "Saxofonist, componist"
-    }
-  },
-  "contact": {
-    "eyebrow": "Contact",
-    "h2": "Laten we over uw project praten",
-    "lead": "Vertel ons waar u staat. We reageren snel, zonder jargon.",
-    "emailLabel": "E-mail",
-    "instagramLabel": "Instagram",
-    "callLabel": "Gesprek",
-    "callValue": "Plan een gesprek",
-    "mailtoSubject": "Informatieverzoek - Aubuscule",
-    "mailtoBody": "Hallo,\n\nHier sta ik:\n\n\nWat ik nodig heb:\n\n"
-  },
-  "form": {
-    "labelName": "Naam",
-    "placeholderName": "Uw artiestennaam",
-    "labelEmail": "E-mail",
-    "placeholderEmail": "u@voorbeeld.com",
-    "labelType": "Type project",
-    "labelMessage": "Uw project",
-    "placeholderMessage": "In een paar woorden, waar u staat en wat u nodig heeft.",
-    "notice": "Reactie binnen 48 werkuren.",
-    "noticeError": "Fout bij verzenden. Probeer opnieuw of schrijf ons rechtstreeks.",
-    "submit": "Verzoek verzenden",
-    "successTitle": "Uw e-mailprogramma is zojuist geopend.",
-    "successSub": "Controleer de verzending, we komen binnen 48 werkuren terug.",
-    "typeOptions": {
-      "digital": "Digitaal, web, EPK, platformen",
-      "audio": "Audio, studio, mix, compositie",
-      "video": "Video, montage, clip, opname",
-      "admin": "Admin, tech, rechten, distributie",
-      "global": "Volledig pakket"
     }
   },
   "remplate": {
@@ -448,25 +244,6 @@
       "mailtoBody": "Hallo,\n\nIk heb hulp nodig met Remplate.\n\nWat ik aan het doen was :\n\n\nWat er gebeurde :\n\n\nMijn apparaat (reMarkable 2 / Paper Pure / Paper Pro / Paper Pro Move) :\nmacOS-versie :\n\n\nBedankt!"
     }
   },
-  "products": {
-    "heroTitle": "Onze producten",
-    "heroLead": "Vaste prijs, geen abonnement, geen account.",
-    "cardLearnMore": "Meer informatie",
-    "cardBuy": "Kopen",
-    "cardTagDesktop": "Desktop",
-    "ctaTitle": "Een app-idee?",
-    "ctaText": "Als je een behoefte hebt die een tool kan invullen, laat het ons weten. We bestuderen elk voorstel.",
-    "ctaButton": "Schrijf ons",
-    "ctaCall": "Plan een gesprek",
-    "listHeading": "Lijst",
-    "cardDesc": "Beheer je reMarkable-sjablonen. Geen commandoregel, geen risico.",
-    "ztCardTitle": "Tonale Zones",
-    "ztCardDesc": "Behandel 99% van de westerse muzikale harmonie in een enkele PDF.",
-    "ztCardTag": "PDF",
-    "abCardDesc": "Lees je MobileSheets-bibliotheek op een Linux-desktop. Alleen-lezen, directe paginawissels, pedaalondersteuning.",
-    "abCardTag": "Linux",
-    "abCardBuy": "Koop op Gumroad"
-  },
   "zonesTonales": {
     "meta": {
       "title": "Tonale Zones",
@@ -504,134 +281,113 @@
   },
   "dev": {
     "meta": {
-      "title": "Software op maat & Automatisering",
-      "description": "Multiplatform applicaties, webtools en workflow-automatisering om uw dagelijkse werking te vereenvoudigen.",
-      "ogDescription": "Softwareontwikkeling op maat, multiplatform apps en procesautomatisering."
+      "title": "Software op maat en apps",
+      "description": "We ontwikkelen software en apps op maat voor Windows, macOS, Linux en het web. Eén behoefte, één oplossing, de sleutels overgedragen.",
+      "ogDescription": "Software en apps op maat voor Windows, macOS, Linux en het web, en koppelingen tussen uw tools."
     },
     "hero": {
-      "eyebrow": "Software op maat & Automatisering",
-      "h1": "Nuttige software, gebouwd voor uw dagelijkse werk.",
-      "sub": "Wij bouwen <bold>applicaties voor Windows, macOS en Linux, webtools en gegevenskoppelingen</bold> om uw processen te stroomlijnen, zonder overbodige complexiteit.",
-      "ctaShowcase": "Bekijk projecten",
+      "eyebrow": "Ontwikkeling op maat",
+      "h1": "We schrijven de tools die niemand verkoopt.",
+      "sub": "We bouwen <bold>apps voor Windows, macOS en Linux, webtools en datakoppelingen</bold> voor wanneer u meer tijd kwijt bent aan het omzeilen van software dan aan het werken ermee.",
+      "ctaShowcase": "Bekijk het werk",
       "ctaCall": "Plan een gesprek"
     },
-    "principles": {
-      "eyebrow": "Werkprincipes",
-      "h2": "Hoe we code benaderen",
-      "lead": "Enkele eenvoudige regels, gevormd door twintig jaar software-engineering en design.",
-      "items": {
-        "kiss": {
-          "num": "01",
-          "title": "KISS — Eerst eenvoudig houden",
-          "text": "De eenvoudigste oplossing is meestal de meest robuuste. We vermijden overbodige abstracties wanneer heldere functies volstaan."
-        },
-        "components": {
-          "num": "02",
-          "title": "Modulaire componenten",
-          "text": "Opsplitsen in kleine, onafhankelijke modules. Elk onderdeel heeft één duidelijke taak, waardoor code makkelijk te testen en aan te passen is zonder de rest te breken."
-        },
-        "noSurprises": {
-          "num": "03",
-          "title": "Geen verrassingen",
-          "text": "Leesbare code boven slimme trucjes. Als de implementatie bij de eerste lezing niet vanzelfsprekend is, moet ze herschreven worden."
-        },
-        "yagni": {
-          "num": "04",
-          "title": "YAGNI — Geen speculatie",
-          "text": "We bouwen niet voor hypothetische behoeften over zes maanden. We lossen het probleem van vandaag op en passen aan wanneer de vereisten evolueren."
-        },
-        "lean": {
-          "num": "05",
-          "title": "Korte iteraties",
-          "text": "Een werkende versie in enkele dagen wint het altijd van een lange theoretische specificatie. We testen snel in reële omstandigheden en verfijnen daarna."
-        },
-        "openSource": {
-          "num": "06",
-          "title": "Open & duurzame formaten",
-          "text": "Eenvoudige, stabiele bestandsformaten (SQLite, JSON, Markdown). U behoudt de volledige eigendom over uw code en data, zonder vendor lock-in."
-        }
-      }
-    },
     "domains": {
-      "eyebrow": "Diensten",
+      "eyebrow": "Vakmanschap",
       "h2": "Wat we bouwen",
-      "lead": "Gerichte softwareoplossingen wanneer standaardpakketten te rigide of niet afgestemd zijn op uw werkwijze.",
+      "lead": "Voor wanneer standaardsoftware te stroef is voor uw manier van werken.",
       "items": {
         "desktop": {
           "num": "01",
-          "title": "Multiplatform desktop-apps",
-          "desc": "Snelle desktopsoftware voor Windows, macOS en Linux. Start direct op, werkt offline en integreert naadloos met lokale bestanden of apparatuur."
+          "title": "Desktop-apps",
+          "desc": "Software voor Windows, macOS en Linux die meteen opstart, offline werkt en rechtstreeks met uw bestanden of apparatuur praat."
         },
         "web": {
           "num": "02",
-          "title": "Webapplicaties & interne tools op maat",
-          "desc": "Heldere, snelle interne tools en portals afgestemd op uw bedrijf, met snelle en betrouwbare hosting."
+          "title": "Webapps en tools",
+          "desc": "Snelle webinterfaces die u meteen onder de knie hebt, om uw bedrijfsgegevens te beheren. Hosting inbegrepen."
         },
         "automation": {
           "num": "03",
-          "title": "Workflow-automatisering",
-          "desc": "Koppelingen tussen uw bestaande tools (bestanden, databases, spreadsheets, API’s) om repetitief knip- en plakwerk te elimineren."
+          "title": "Automatiseringen",
+          "desc": "Koppelingen tussen uw tools (bestanden, databases, spreadsheets, API’s) zodat het knip- en plakwerk stopt."
         },
         "documents": {
           "num": "04",
           "title": "Documentgeneratie",
-          "desc": "Geautomatiseerde generatie van interactieve pdf’s, planningen of technische visualisaties rechtstreeks vanuit uw ruwe gegevens."
+          "desc": "Interactieve pdf’s, planningen, visualisaties of technische kaarten, gemaakt uit uw ruwe gegevens."
         }
       }
     },
-    "why": {
-      "eyebrow": "Waarom software op maat",
-      "h2": "Wat het verandert in de praktijk",
-      "lead": "Wanneer u meer tijd besteedt aan het omzeilen van softwarebeperkingen dan aan uw eigenlijke werk.",
-      "items": {
-        "fit": {
+    "process": {
+      "eyebrow": "Werkwijze",
+      "h2": "Eén behoefte, één oplossing, de sleutels overgedragen",
+      "lead": "We vertrekken van wat u afremt, bouwen de tool en geven u daarna de code en de gegevens. U hangt daarna niet van ons af.",
+      "steps": {
+        "s1": {
           "num": "01",
-          "title": "Afgestemd op uw workflow",
-          "text": "De software spreekt uw taal en volgt uw logica, in plaats van u in een keurslijf te dwingen."
+          "title": "De behoefte",
+          "text": "U toont ons wat vandaag vastloopt. Samen met u bepalen we de kleinste versie die u echt helpt."
         },
-        "noRent": {
+        "s2": {
           "num": "02",
-          "title": "Geen abonnementskosten per gebruiker",
-          "text": "U betaalt de ontwikkeling eenmalig, zonder een steeds oplopende factuur bij elke nieuwe medewerker."
+          "title": "De oplossing",
+          "text": "We leveren snel een eerste werkende versie, en u test die met uw echte gegevens."
         },
-        "time": {
+        "s3": {
           "num": "03",
-          "title": "Minder manuele taken",
-          "text": "Dagelijkse berekeningen, exports en overdrachten draaien betrouwbaar op de achtergrond zonder menselijke fouten."
+          "title": "De sleutels",
+          "text": "We installeren de tool, leggen uit hoe hij werkt en geven u de volledige broncode."
+        }
+      }
+    },
+    "principles": {
+      "eyebrow": "Principes",
+      "h2": "Hoe we code schrijven",
+      "lead": "Een paar regels uit twintig jaar ontwikkeling en design.",
+      "items": {
+        "kiss": {
+          "num": "01",
+          "title": "KISS: eerst eenvoudig",
+          "text": "De eenvoudigste oplossing is meestal de stevigste. We stapelen geen lagen als een paar heldere functies volstaan."
         },
-        "control": {
+        "components": {
+          "num": "02",
+          "title": "Losse modules",
+          "text": "We delen de code op in kleine modules met elk één taak. Elke module kan getest of aangepast worden zonder elders iets te breken."
+        },
+        "noSurprises": {
+          "num": "03",
+          "title": "Geen verrassingen",
+          "text": "Leesbare code boven slimme trucjes. Als een functie niet bij de eerste lezing duidelijk is, herschrijven we ze."
+        },
+        "yagni": {
           "num": "04",
-          "title": "U behoudt de controle",
-          "text": "Geen plotse vendor-updates die de interface omgooien of functies schrappen waar u dagelijks op rekent."
+          "title": "YAGNI: niets op voorhand",
+          "text": "We bouwen niet wat over zes maanden misschien nodig is. We lossen de behoefte van vandaag op en passen aan wanneer ze verandert."
+        },
+        "lean": {
+          "num": "05",
+          "title": "Korte stappen",
+          "text": "Een bruikbare eerste versie in een paar dagen is beter dan een lang lastenboek. We testen snel in de praktijk en sturen dan bij."
+        },
+        "openSource": {
+          "num": "06",
+          "title": "Open formaten",
+          "text": "SQLite, JSON, Markdown: eenvoudige, stabiele formaten. U houdt de code en de gegevens, zonder abonnement dat u vasthoudt."
         }
       }
     },
     "showcase": {
       "eyebrow": "Realisaties",
-      "h2": "Productiesystemen & tools",
-      "lead": "Enkele voorbeelden van door Aubuscule gebouwde tools, ontstaan uit concrete noden.",
+      "h2": "Tools die in gebruik zijn",
+      "lead": "We hebben ze ontworpen en gebouwd vanuit echte behoeften, op het podium, op een tablet of aan het bureau.",
       "items": {
-        "aubuscores": {
-          "num": "01",
-          "title": "Aubuscores",
-          "type": "Desktop App · Linux / Wayland",
-          "summary": "Desktop partituurbegeleider voor MobileSheets. Vloeiende rendering, podium-donkere modus en ondersteuning voor bluetooth-pedalen.",
-          "tags": [
-            "Rust",
-            "Tauri",
-            "TypeScript",
-            "SQLite",
-            "Wayland"
-          ],
-          "linkText": "Koop op Gumroad",
-          "linkHref": "https://aubuscule.gumroad.com/l/aubuscores",
-          "external": true
-        },
         "remplate": {
-          "num": "02",
+          "num": "01",
           "title": "Remplate",
-          "type": "macOS App · reMarkable Tablets",
-          "summary": "Mac-applicatie om eigen sjablonen draadloos via wifi op reMarkable-tablets te installeren zonder systeembestanden te wijzigen.",
+          "type": "macOS-app · reMarkable-tablets",
+          "summary": "Een app om uw eigen sjablonen via wifi op een reMarkable-tablet te zetten, zonder aan systeembestanden te komen.",
           "tags": [
             "macOS",
             "Tauri",
@@ -643,11 +399,27 @@
           "linkHref": "/products/remplate",
           "external": false
         },
-        "tourPlanner": {
+        "aubuscores": {
+          "num": "02",
+          "title": "Aubuscores",
+          "type": "Desktop-app · Linux / Wayland",
+          "summary": "Een partituurlezer gekoppeld aan MobileSheets: meteen beeld, een donkere modus voor het podium, bladzijden omslaan met een bluetooth-pedaal.",
+          "tags": [
+            "Rust",
+            "Tauri",
+            "TypeScript",
+            "SQLite",
+            "Wayland"
+          ],
+          "linkText": "Koop op Gumroad",
+          "linkHref": "https://aubuscule.gumroad.com/l/aubuscores",
+          "external": true
+        },
+        "detour": {
           "num": "03",
           "title": "Detour",
-          "type": "Web App & Geospatiale Routing",
-          "summary": "Tourplanner voor de zalen die je al kent: plan de route en zie welke op de weg liggen, en welke er net naast.",
+          "type": "Webapp · Geospatiale routing",
+          "summary": "Een tourplanner voor de zalen die u al kent: teken de route en zie welke op de weg liggen, en welke er net naast.",
           "tags": [
             "Ruby on Rails",
             "Hotwire",
@@ -661,42 +433,26 @@
         "einkPlanner": {
           "num": "04",
           "title": "Aubuscule E-Ink Planner",
-          "type": "Vectoriële Documentgenerator",
-          "summary": "Generator van interactieve vectoriële pdf-planners met klikbare tabbladen, geoptimaliseerd voor e-ink schermen.",
+          "type": "Generator van vectordocumenten",
+          "summary": "Planners en notitieboeken als vector-pdf, met klikbare links, gemaakt voor e-inkschermen.",
           "tags": [
             "Python",
             "Typst",
-            "Vector PDF",
+            "Vector-pdf",
             "E-Ink"
           ],
-          "linkText": "Contact voor meer info",
-          "linkHref": "#contact",
+          "linkText": "Nog niet online. We tonen hem u graag in een gesprek.",
+          "linkHref": null,
           "external": false
         },
-        "epks": {
+        "zonesTonales": {
           "num": "05",
-          "title": "Aubuscule EPKs",
-          "type": "Webplatform & Snelle Hosting",
-          "summary": "Elektronische persmappen voor artiesten en muzikanten, gebouwd om binnen 50 ms te laden op mobiel en desktop.",
-          "tags": [
-            "Snelle CDN",
-            "Bun",
-            "Static",
-            "Performance"
-          ],
-          "linkText": "Platform verkennen",
-          "linkHref": "https://epk.aubuscule.com",
-          "external": true
-        },
-        "harmony": {
-          "num": "06",
-          "title": "Harmonische Compositietabellen",
-          "type": "Algoritmische Tool & Muziekrendering",
-          "summary": "Vectoriële rekenmodule voor het berekenen en visualiseren van akkoordprogressies en harmonische modulaties.",
+          "title": "Zones Tonales",
+          "type": "Interactieve pdf · Muzikale harmonie",
+          "summary": "Compositietabellen die akkoordprogressies en modulaties in alle toonaarden tonen. We schreven de tool die ze tekent, op basis van de methode van Alexandre Furnelle.",
           "tags": [
             "Node.js",
             "SVG",
-            "Muziektheorie",
             "PDF"
           ],
           "linkText": "Ontdek Zones Tonales",
@@ -705,164 +461,198 @@
         }
       }
     },
+    "contact": {
+      "eyebrow": "Contact",
+      "h2": "Software te bouwen, of een tool die u afremt?",
+      "lead": "Vertel ons wat u vertraagt of welke tool u zou willen hebben. We bespreken het met u in een gesprek en zeggen u eerlijk of maatwerk de moeite loont.",
+      "emailLabel": "Schrijf ons rechtstreeks",
+      "githubLabel": "GitHub-organisatie"
+    }
+  },
+  "design": {
+    "meta": {
+      "title": "Visuele identiteit, logo en website",
+      "description": "Visuele identiteit, logo, website van één pagina en EPK, video en audio: we ontwerpen hoe uw project eruitziet en klinkt, vanuit Brussel.",
+      "ogDescription": "Logo, website van één pagina, EPK, videoclip en mix: wat mensen van uw project zien en horen."
+    },
+    "hero": {
+      "eyebrow": "Identiteit, website, audio en video",
+      "h1": "We ontwerpen wat mensen van uw project zien voordat ze u ontmoeten.",
+      "sub": "Een logo, een website van één pagina, een EPK, een videoclip of een mix: <bold>we ontwerpen hoe uw project eruitziet en klinkt</bold>. We werken vooral voor muzikanten en artiesten, maar niet alleen.",
+      "ctaWork": "Bekijk het werk"
+    },
+    "offers": {
+      "eyebrow": "Aanbod",
+      "h2": "Van logo tot master",
+      "lead": "Elk aanbod staat op zichzelf of gaat samen met de andere.",
+      "identity": {
+        "num": "01",
+        "title": "Identiteit en logo",
+        "desc": "Een beeldmerk en eenvoudige regels om het te gebruiken: kleuren, lettertypes, varianten. Het moet klein werken als avatar en groot op een affiche.",
+        "items": [
+          "Logo en varianten",
+          "Kleuren en lettertypes",
+          "Visitekaartjes en briefpapier",
+          "Beelden voor sociale media",
+          "Foto’s: portret, live, selectie en retouche"
+        ]
+      },
+      "site": {
+        "num": "02",
+        "title": "Website van één pagina en EPK",
+        "desc": "Eén pagina, één link, alles wat een programmator zoekt: bio, foto’s, muziek, video’s, data, contact.",
+        "items": [
+          "Bio in de derde persoon",
+          "Persfoto’s, geselecteerd en geretoucheerd",
+          "Spelers voor Spotify, Apple Music en Bandcamp",
+          "Agenda gekoppeld aan een Google Sheet die u zelf bijwerkt",
+          "Perspakket om te downloaden",
+          "Technische fiche en podiumplan"
+        ],
+        "priceLabel": "Prijs",
+        "price": "600 €",
+        "turnaroundLabel": "Doorlooptijd",
+        "turnaround": "Twee weken vanaf de dag dat uw materiaal binnenkomt",
+        "guarantee": "Is het niet beter dan wat u nu hebt, dan betaalt u niets."
+      },
+      "av": {
+        "num": "03",
+        "title": "Audio en video",
+        "desc": "Het geluid en de beelden die in de EPK gaan, of eruit komen: opname, mix en master, videoclip, livesessie. Éric doet ze samen met ons.",
+        "items": [
+          "Multitrack-studiodag",
+          "Mix en mastering, per nummer",
+          "Muziek op maat, zonder AI",
+          "Montage voor sociale media",
+          "Regie van videoclips",
+          "Akoestische livesessie"
+        ]
+      }
+    },
     "process": {
       "eyebrow": "Werkwijze",
-      "h2": "Hoe we samenwerken",
-      "lead": "Een directe, transparante aanpak zonder bureaucratie.",
+      "h2": "Hoe we met identiteit werken",
+      "lead": "Vijf stappen, in deze volgorde.",
       "steps": {
         "s1": {
           "num": "01",
-          "title": "Afstemming & afbakening",
-          "text": "We brengen uw knelpunten in kaart en bepalen samen de minimale nuttige scope."
+          "title": "We bekijken wat u al heeft",
+          "text": "Logo, website, affiches, oude flyers: we zetten op een rij wat er bestaat, houden wat nog standhoudt en merken op wat u niet meer weerspiegelt."
         },
         "s2": {
           "num": "02",
-          "title": "Snel prototype",
-          "text": "Een eerste werkende versie, snel opgeleverd om direct met uw echte data te testen."
+          "title": "We vragen u uit",
+          "text": "Een lang gesprek over waar u vandaan komt, wat u afwijst en wie zich erin moet herkennen. We zoeken referenties: merken die u mooi vindt en andere die u niet kunt uitstaan."
         },
         "s3": {
           "num": "03",
-          "title": "Oplevering & overdracht",
-          "text": "Installatie, heldere uitleg en volledige overdracht van de broncode."
+          "title": "We doen meerdere voorstellen",
+          "text": "Drie duidelijk verschillende richtingen, getoond in gebruik op een website en een affiche, niet alleen een logo op een witte achtergrond."
+        },
+        "s4": {
+          "num": "04",
+          "title": "We graven dieper in uw keuze",
+          "text": "We werken het gekozen spoor uit met meer voorbeelden: varianten, kleuren, lettertypes, een tiental toepassingen, tot het klein en groot standhoudt."
+        },
+        "s5": {
+          "num": "05",
+          "title": "We passen het overal toe",
+          "text": "Visitekaartje, website, sociale media, briefpapier, andere projecten: we werken het uit met eenvoudige regels zodat u zonder ons verder kunt."
         }
       }
     },
-    "contact": {
-      "eyebrow": "Contact",
-      "h2": "Een softwareproject of automatisering?",
-      "lead": "Vertel ons wat uw werking vertraagt of welke tool u nodig heeft. We reageren binnen 48 uur om te bekijken of maatwerk zinvol is.",
-      "emailLabel": "Stuur ons rechtstreeks een e-mail",
-      "githubLabel": "GitHub-organisatie",
-      "callLabel": "Gesprek",
-      "callValue": "Plan een gesprek",
-      "form": {
-        "nameLabel": "Uw naam of organisatie",
-        "emailLabel": "Uw e-mailadres",
-        "typeLabel": "Type project",
-        "typeOptions": {
-          "desktop": "Desktop applicatie (Windows / Mac / Linux)",
-          "web": "Webapplicatie of portaal op maat",
-          "automation": "Workflow-automatisering & integratie",
-          "document": "Documentgeneratie of visualisaties",
-          "audit": "Audit & modernisering van bestaande tool"
+    "sheet": {
+      "eyebrow": "Plaat",
+      "h2": "Eén identiteit, vier sporen: het voorbeeld Transversale",
+      "lead": "We kiezen niet in de plaats van de klant: we leggen de sporen naast elkaar, elk in gebruik. Dit zijn de vier die we aan de vzw Transversale voorstelden.",
+      "routes": {
+        "trait": {
+          "name": "Le Trait",
+          "desc": "Een rode viltstiftstreep die het woord doorhaalt.",
+          "shot": "Website van een minifestival",
+          "logoAlt": "Logo van Le Trait: het woord “transversale” in donker handschrift, doorgestreept met een rode lijn.",
+          "shotAlt": "Mock-up van Le Trait: startpagina van een minifestival met vette cursieve titel en een rode band onder de foto."
         },
-        "messageLabel": "Beschrijf uw nood of knelpunten",
-        "messagePlaceholder": "Vertel ons over uw huidige werkwijze en het gewenste resultaat...",
-        "submit": "Aanvraag versturen",
-        "notice": "Reactie binnen 48 uur · Vrijblijvend",
-        "successTitle": "Uw aanvraag is klaar",
-        "successSub": "Uw e-mailprogramma opent met het vooraf ingevulde bericht."
-      }
-    }
-  },
-  "epk": {
-    "meta": {
-      "title": "Website van één pagina + EPK voor muzikanten",
-      "description": "Een website van één pagina en een digitale perskit voor muzikanten, opgebouwd rond jouw muziek. Bekijk het live voorbeeld, de prijs en wat erbij zit.",
-      "ogDescription": "Een website van één pagina en een digitale EPK voor muzikanten. Bekijk een live voorbeeld."
-    },
-    "hero": {
-      "eyebrow": "Voor muzikanten met een deadline",
-      "h1": "Ze vroegen om je perskit. Wat stuur je?",
-      "sub": "Een programmator, een festival of een zaal heeft net om je materiaal gevraagd, en wat je hebt is niet goed genoeg om te sturen. Wij schrijven en stellen je perskit samen op één pagina met één link, zodat je antwoord iets is waar je trots op bent.",
-      "ctaPrimary": "Vraag de jouwe aan",
-      "ctaExample": "Bekijk het live voorbeeld"
-    },
-    "proof": {
-      "eyebrow": "Het bewijs",
-      "h2": "Shale, een folkkwartet uit Brussel",
-      "lead": "Dit is de kit die we voor Shale maakten. Hij staat online, open hem en oordeel zelf.",
-      "imageAlt": "Startpagina van de perskit van Shale: Celtic traditional and beyond, met knoppen voor luisteren, mediakit en boekingen.",
-      "link": "Open de EPK van Shale"
-    },
-    "included": {
-      "eyebrow": "Wat erbij zit",
-      "h2": "Wat een boeker verwacht te vinden",
-      "lead": "Jij stuurt ons je teksten, foto’s en links. Verschillende hiervan zijn diensten die Aubuscule al los aanbiedt (fotoselectie en retouchering, livefoto’s, techrider en podiumplan). Dit aanbod bundelt ze.",
-      "items": {
-        "bio": {
-          "title": "Bio",
-          "text": "Twee tot drie alinea’s, in de derde persoon."
+        "gaffer": {
+          "name": "Le Gaffer",
+          "desc": "Stukken plakband over de letters geplakt.",
+          "shot": "Visitekaartje, voor- en achterkant",
+          "logoAlt": "Logo van Le Gaffer: een ster van gekruiste plakbandstroken en het woord “transversale” in groene hoofdletters.",
+          "shotAlt": "Mock-up van Le Gaffer: een groen visitekaartje en een oranje achterkant, met stroken wit plakband."
         },
-        "photos": {
-          "title": "Persfoto’s",
-          "text": "Drie tot vijf foto’s in hoge resolutie, geselecteerd en geretoucheerd: minstens een portret en een livefoto, in liggend, staand en vierkant formaat."
+        "placeLibre": {
+          "name": "La Place libre",
+          "desc": "Gekleurde stippen rond een lege plek.",
+          "shot": "Merkteken en woordmerk, in kleur en in zwart",
+          "logoAlt": "Logo van La Place libre: gekleurde stippen in een cirkel, daarna “transversale” in rood.",
+          "shotAlt": "Plaat van La Place libre: het merkteken en woordmerk in kleur, daarna in zwart-wit."
         },
-        "listen": {
-          "title": "Muziek die meteen te horen is",
-          "text": "Streaminglinks of spelers: Spotify, Apple Music, Bandcamp."
-        },
-        "video": {
-          "title": "Eén of twee video’s",
-          "text": "Zorgvuldig gekozen, met een liveclip erbij."
-        },
-        "press": {
-          "title": "Pers en bijzondere momenten",
-          "text": "Citaten, radio, artikels, zalen waar je speelde."
-        },
-        "dates": {
-          "title": "Eerdere data en zalen",
-          "text": "Zichtbaar gemaakt, zodat een promotor ziet dat je publiek trekt."
-        },
-        "calendar": {
-          "title": "Gesynchroniseerde agenda",
-          "text": "Siteagenda gekoppeld aan een Google Sheet. Boekers zoeken data en zalen, en jij werkt ze zelf bij, zodat de pagina nooit verouderd raakt."
-        },
-        "contact": {
-          "title": "Contactblok",
-          "text": "Artiest, manager, label."
-        },
-        "pack": {
-          "title": "Downloadbaar pakket",
-          "text": "Foto’s en logo die promotors kunnen gebruiken voor affiches."
-        },
-        "rider": {
-          "title": "Techrider en podiumplan",
-          "text": "Klaar om naar de geluidsman van de zaal te sturen."
+        "strates": {
+          "name": "Strates",
+          "desc": "Kleurbanden op elkaar gestapeld als lagen.",
+          "shot": "Website van een minifestival",
+          "logoAlt": "Logo van Strates: drie gestapelde kleurbanden en het woord “Transversale” in pruim.",
+          "shotAlt": "Mock-up van Strates: startpagina van een minifestival, de foto in een organische vorm en een pruimkleurige band."
         }
       }
     },
-    "offer": {
-      "eyebrow": "Prijs en doorlooptijd",
-      "h2": "Eén aanbod, één prijs",
-      "priceLabel": "Prijs",
-      "price": "600 €",
-      "turnaroundLabel": "Doorlooptijd",
-      "turnaround": "Twee weken vanaf de dag dat je materiaal binnenkomt",
-      "guarantee": "Is het niet beter dan wat je nu hebt, dan betaal je niets."
+    "work": {
+      "eyebrow": "Realisaties",
+      "h2": "Wat we ontwierpen",
+      "lead": "Eerst ons eigen merk, en perspagina’s die u meteen kunt openen.",
+      "branding": {
+        "title": "Aubuscule",
+        "type": "Identiteit · Logo · Designtokens",
+        "summary": "Het eclipsmerk, het violette palet en de twee lettertypes van deze site: we ontwierpen onze eigen identiteit, en ze houdt stand van visitekaartje tot donkere modus.",
+        "linkText": "Op deze pagina, licht en donker"
+      },
+      "transversale": {
+        "title": "Transversale",
+        "type": "Visuele identiteit · Bezig",
+        "summary": "We ontwerpen op dit moment de visuele identiteit van Transversale.",
+        "linkText": "Beelden volgen"
+      },
+      "shale": {
+        "title": "Shale",
+        "type": "Website van één pagina · EPK",
+        "summary": "De perskit van een Brussels folkkwartet: bio, foto’s, muziek, video en data op één pagina.",
+        "linkText": "Open de EPK van Shale",
+        "imageAlt": "Startpagina van de perskit van Shale: Celtic traditional and beyond, met knoppen om te luisteren, voor de mediakit en voor booking."
+      },
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "Eenpagina-site · EPK",
+        "summary": "Het perskit van een Iers sessieduo: houten fluit, bodhrán, octaafmandoline en banjo, met mediakit, technische rider en booking.",
+        "linkText": "Open de EPK van Just Two Lads",
+        "imageAlt": "Startpagina van het perskit van Just Two Lads: Irish session music, twee muzikanten in penseeltekening, de ene met fluit, de andere met mandoline, en knoppen voor booking en mediakit."
+      },
+      "epks": {
+        "title": "Aubuscule EPKs",
+        "type": "Webplatform",
+        "summary": "Al onze perspagina’s voor artiesten en muzikanten, op één plek gehost en gebouwd om meteen te openen op een telefoon.",
+        "linkText": "Naar epk.aubuscule.com"
+      }
+    },
+    "collaborator": {
+      "eyebrow": "Medewerker",
+      "h2": "Geluid en beeld, met Éric",
+      "name": "Éric",
+      "role": "Muzikant · Compositie · Geluid",
+      "bio": "We werken met Éric aan alles wat opgenomen of gefilmd wordt. Muzikant en componist in de eerste plaats, opgeleid geluidsingenieur: hij begeleidt een nummer van opname tot mastering, en een videoclip van draaien tot montage.",
+      "photoAlt": "Éric, muzikant, componist en geluidsingenieur",
+      "specialties": "Specialiteiten",
+      "tags": [
+        "Opname",
+        "Mix / Master",
+        "Video",
+        "Videoclip"
+      ]
     },
     "cta": {
-      "eyebrow": "Volgende stap",
-      "h2": "Stuur ons een bericht",
-      "lead": "Vertel wie je bent, wat er van je gevraagd is en tegen wanneer.",
-      "button": "Mail ons",
-      "subject": "Website van één pagina + EPK",
-      "body": "Hallo,\n\nIk wil graag een website van één pagina en een EPK.\n\nMijn naam of band:\nMijn huidige links:\n",
-      "notice": "Niets te betalen als je niet overtuigd bent"
-    },
-    "why": {
-      "eyebrow": "Waarom geen sjabloon",
-      "h2": "Het sjabloon is gratis. Het oordeel niet.",
-      "lead": "Wat wij verkopen is het redactionele werk, voor jou gedaan.",
-      "items": {
-        "bio": {
-          "title": "Een bio die goed leest",
-          "text": "Geschreven in de derde persoon, zodat een programmator er een zin uit kan overnemen."
-        },
-        "photos": {
-          "title": "Vier foto’s, geen vierhonderd",
-          "text": "We kiezen de foto’s die laten zien wie je bent en laten de rest weg."
-        },
-        "video": {
-          "title": "De juiste zestig seconden",
-          "text": "We kiezen het live moment dat het waard is om te tonen, want boekers kijken naar het podium."
-        },
-        "screen": {
-          "title": "Gemaakt voor tien seconden",
-          "text": "Promotors bekijken honderden kits per dag. We schrijven die van jou zodat hij een snelle blik overleeft."
-        }
-      },
-      "honest": "Goedkope kitbouwers bestaan, en sommige zijn goed. Als je graag je eigen bio schrijft en je eigen foto’s sorteert, gebruik er dan een. Dit is voor de muzikant die liever speelt en iemand met een redactioneel oog wil laten bepalen wat een boeker eerst ziet."
+      "eyebrow": "Contact",
+      "h2": "Een logo te tekenen, een perskit te versturen?",
+      "text": "Vertel ons wat er van u gevraagd wordt en tegen wanneer. We bespreken het in een gesprek en zeggen u wat er ontbreekt.",
+      "emailLabel": "Schrijf ons rechtstreeks"
     }
   },
   "forfaitIa": {

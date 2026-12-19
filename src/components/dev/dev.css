@@ -180,48 +180,11 @@
 }
 
 /* 03. Why Custom Software & Automation */
-.dev-why-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--sp-6);
-  list-style: none;
-}
 
-.dev-why-card {
-  padding: var(--sp-7);
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-3_5);
-  background: var(--surface);
-  border-radius: 3px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
-}
 
-.dev-why-header {
-  display: flex;
-  align-items: baseline;
-  gap: var(--sp-3);
-}
 
-.dev-why-num {
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  color: var(--ink-faint);
-}
 
-.dev-why-title {
-  font-size: 21px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-  color: var(--ink);
-}
 
-.dev-why-text {
-  font-size: 15px;
-  line-height: 1.6;
-  color: var(--ink-soft);
-}
 
 /* 04. Showcase Gallery */
 .dev-showcase-grid {
@@ -244,7 +207,6 @@
 
 .dev-project-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .dev-project-visual {
@@ -315,11 +277,18 @@
 
 .dev-project-footer {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: var(--sp-3);
   padding-top: var(--sp-2);
   border-top: 1px solid var(--hairline);
+}
+
+.dev-project-note {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-soft);
 }
 
 .dev-project-link {
@@ -391,15 +360,18 @@
 /* 06. Contact Section */
 .dev-contact-grid {
   display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
+  grid-template-columns: 1.2fr 0.8fr;
   gap: var(--sp-14);
-  align-items: start;
+  align-items: end;
 }
 
 .dev-contact-col {
   display: flex;
   flex-direction: column;
-  gap: var(--sp-6);
+}
+
+.dev-contact-cta {
+  margin-top: var(--sp-6);
 }
 
 .dev-contact-eyebrow {
@@ -448,102 +420,6 @@
   align-items: center;
   gap: var(--sp-2);
 }
-
-.dev-contact-form {
-  padding: var(--sp-8);
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-6);
-}
-
-/* Form controls matching agency */
-.dev-form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--sp-6);
-}
-
-.dev-form-field {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-
-.dev-form-label {
-  color: var(--ink-mute);
-}
-
-.dev-form-input,
-.dev-form-select,
-.dev-form-textarea {
-  font-family: var(--font-space-grotesk), 'Space Grotesk', sans-serif;
-  font-size: 15px;
-  color: var(--ink);
-  background: transparent;
-  border: none;
-  border-bottom: 1px solid var(--hairline-soft);
-  padding: var(--sp-2) 0;
-  outline: none;
-  width: 100%;
-  border-radius: 0;
-}
-
-.dev-form-input:focus,
-.dev-form-select:focus,
-.dev-form-textarea:focus {
-  border-bottom-color: var(--ink);
-}
-
-.dev-form-select {
-  appearance: none;
-  cursor: pointer;
-}
-
-.dev-form-textarea {
-  resize: vertical;
-}
-
-.dev-form-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sp-4);
-  flex-wrap: wrap;
-  margin-top: var(--sp-1);
-}
-
-.dev-form-notice {
-  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.04em;
-  color: var(--ink-faint);
-}
-
-.dev-form-submit {
-  font-family: var(--font-space-grotesk), 'Space Grotesk', sans-serif;
-  font-size: 15px;
-  font-weight: 500;
-  color: var(--accent-fg);
-  background: var(--accent);
-  border: none;
-  padding: var(--sp-3_5) var(--sp-7);
-  border-radius: 2px;
-  cursor: pointer;
-}
-
-.dev-form-submit:hover {
-  opacity: 0.85;
-}
-
-/* Dark mode overrides for form options */
-[data-theme="dark"] .dev-form-select option {
-  background: var(--surface);
-  color: var(--ink);
-}
-
-/* ==========================================================================
-   Responsive Adaptations
-   ========================================================================== */
 
 @media (max-width: 899px) {
   .dev-hero {
@@ -599,9 +475,6 @@
     grid-template-columns: 1fr;
   }
 
-  .dev-why-grid {
-    grid-template-columns: 1fr;
-  }
 
   .dev-contact-grid {
     grid-template-columns: 1fr;
@@ -640,10 +513,5 @@
 
   .dev-section-header {
     margin-bottom: var(--sp-9);
-  }
-
-  .dev-form-row {
-    grid-template-columns: 1fr;
-    gap: var(--sp-4);
   }
 }

@@ -7,15 +7,13 @@ import sitemapDates from '@/lib/sitemap-dates.json'
 // Route inputs and dates are derived automatically (npm run sitemap:stamp).
 export const sitemapPaths = [
   '',
-  '/agency',
-  '/products',
+  '/dev',
+  '/design',
+  '/automation-ai',
   '/products/remplate',
   '/products/remplate/templates',
   '/products/remplate/faq',
   '/products/zones-tonales',
-  '/dev',
-  '/epk',
-  '/automation-ai',
 ] as const
 
 // Only publicly-linked, ready pages.

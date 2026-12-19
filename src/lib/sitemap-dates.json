@@ -1,14 +1,18 @@
 {
   "": {
-    "hash": "796a1f66babcc1855a9680a0911ae8fbfbf249af0a2d5b0480526d5b75dce901",
+    "hash": "df87a50877a2c8ca58e363172fa5a3c4dacb542da377cd944dd141d42edf0901",
     "date": "2026-12-19"
   },
-  "/agency": {
-    "hash": "39eb2e2a96f65269e3f4c86b2fdbbb11aba59e59946c3b22761110415737e954",
+  "/dev": {
+    "hash": "fbf9a83cbda9db69f42a80ef94a9308829673f0056458da38e0b0a10925096ce",
     "date": "2026-12-19"
   },
-  "/products": {
-    "hash": "9754f786f457873468ab9b1254b113c3137bfee70aafcd1ab3820a804cdcf922",
+  "/design": {
+    "hash": "1e1cefbfdcc9bab2ee329f46c30e0b884bfb21965b4fb46ed937be530ddfe761",
+    "date": "2026-12-19"
+  },
+  "/automation-ai": {
+    "hash": "58b84472cf7f00774246af2924c95380a2d68be88ad2488820c0f4801a18b6dc",
     "date": "2026-12-19"
   },
   "/products/remplate": {
@@ -25,18 +29,6 @@
   },
   "/products/zones-tonales": {
     "hash": "5102d5e39e539a79cb0c9970dcf28abfa86fd52bbf4400f9ec8dd23583ff2f70",
-    "date": "2026-12-19"
-  },
-  "/dev": {
-    "hash": "ae9639561a1cdc9a17011401c7e78d9dccd14d2086067af9a864a479d8ec5e54",
-    "date": "2026-12-19"
-  },
-  "/epk": {
-    "hash": "8d2dc2c81e48e68d23e3dd961fbb14ca5ef08434cf2bcfb29063ead1cfcc3401",
-    "date": "2026-12-19"
-  },
-  "/automation-ai": {
-    "hash": "2dfcd5c03113e46550451e722cd2c9bfba9741fc71b995b7d36b24d2557e8bfc",
     "date": "2026-12-19"
   }
 }
