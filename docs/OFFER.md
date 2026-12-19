@@ -1,6 +1,6 @@
 # Offre : Forfait IA
 
-Skill `hundred-million-offers`, appliqué le 18/12/2026 à partir des réponses de Boris du même jour, revu le 19/12 (exemples au lieu d'une liste fermée, AF Booking nommé, prix affichés). Ce document sert de base aux textes de la page `/fr/forfait-ia` (WEBSITE.md).
+Skill `hundred-million-offers`, appliqué le 18/12/2026 à partir des réponses de Boris du même jour, revu le 19/12 (exemples au lieu d'une liste fermée, AF Booking nommé, prix affichés). Ce document sert de base aux textes de la page `/fr/automation-ai` (WEBSITE.md).
 
 Ce que Boris a fixé et que l'offre ne discute pas :
 - six exemples d'automatisation, pas une liste fermée : tri des e-mails, enrichissement de base de données, recherche et prospection, création automatique de documents, synchronisation de données, répondeur automatique ; on part de ce qui fait perdre du temps chez le client, même hors liste ;

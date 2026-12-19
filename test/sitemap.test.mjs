@@ -33,7 +33,7 @@ test('sitemapRoutes: all 10 routes are automatically derived with page, files, a
     '/products/zones-tonales',
     '/dev',
     '/epk',
-    '/forfait-ia',
+    '/automation-ai',
   ];
 
   const derived = deriveSitemapRoutes({ rootDir: REPO_ROOT });

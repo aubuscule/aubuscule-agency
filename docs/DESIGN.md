@@ -1,6 +1,6 @@
 # Design System
 
-Périmètre : la page Forfait IA (`/fr/forfait-ia`). Toutes les sections décrivent la refonte du 18/12.
+Périmètre : la page Forfait IA (`/fr/automation-ai`). Toutes les sections décrivent la refonte du 18/12.
 
 ## Design Direction
 

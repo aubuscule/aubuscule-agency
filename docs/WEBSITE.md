@@ -1,5 +1,7 @@
 # Website
 
+> **19/12, mise en ligne** : la page est publiée sur `/fr/automation-ai`, `/en/automation-ai` et `/nl/automation-ai` (hreflang entre les trois), sans lien dans le menu ni le pied de page. Titre retenu : « Automatisation IA de l'admin pour PME de service ». Prix acceptés par Boris tels quels.
+>
 > **19/12 : le premier appel passe de 45 à 20 minutes, et le formulaire est remplacé par le lien cal.com** (décisions de Boris ; elles remplacent la règle 8D « pas de lien d'agenda seul ») ; les briefs historiques plus bas gardent l'ancienne durée.
 >
 > **Refonte du 18/12.** Les textes en ligne sont ceux de `src/i18n/messages/fr.json` (espace `forfaitIa`), réécrits à partir de `docs/OFFER.md`. Les briefs plus bas décrivent la version du 16/12 et servent d'historique.
@@ -18,7 +20,7 @@ Une seule page, à part du reste du site :
 
 | Page | Adresse (recommandée) | Langue | But |
 |---|---|---|---|
-| Forfait IA | `/fr/forfait-ia` (`/en` et `/nl` répondent 404) | français seulement au lancement (cible : Belgique francophone) | Une demande d'appel de 45 minutes |
+| Forfait IA | `/fr/automation-ai` (`/en` et `/nl` répondent 404) | français seulement au lancement (cible : Belgique francophone) | Une demande d'appel de 45 minutes |
 
 - Lien depuis : le profil LinkedIn, les posts, la signature mail si Boris le veut. Pas de lien dans les premiers messages de prospection (cerveau, section 5).
 - Pas de navigation vers le studio audio/vidéo dans l'en-tête de la page ; seulement le logo et le pied de page.
@@ -27,7 +29,7 @@ Une seule page, à part du reste du site :
 
 ## Page Briefs
 
-### /fr/forfait-ia
+### /fr/automation-ai
 
 - **Purpose & primary conversion action** : obtenir une demande d'appel de 45 minutes, d'une personne qui décide, dans une PME de service de 20 à 200.
 - **Message (POSITIONING.md)** : one-liner « Je suis expert IA pour faire disparaître l'admin des PME de service. » ; pointe en sous-titre.

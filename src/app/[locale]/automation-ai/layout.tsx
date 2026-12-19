@@ -1,10 +1,8 @@
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
 import { getTranslations } from 'next-intl/server'
 import { SITE_URL } from '@/lib/site'
 
-// The Forfait IA page targets French-speaking Belgium: it exists in French only.
-const PAGE_LOCALE = 'fr'
+const PATH = '/automation-ai'
 
 export async function generateMetadata({
   params,
@@ -12,7 +10,6 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>
 }): Promise<Metadata> {
   const { locale } = await params
-  if (locale !== PAGE_LOCALE) return {}
   const t = await getTranslations({ locale, namespace: 'forfaitIa.meta' })
 
   return {
@@ -20,16 +17,22 @@ export async function generateMetadata({
     title: { absolute: `${t('title')} · Aubuscule` },
     description: t('description'),
     alternates: {
-      canonical: '/fr/forfait-ia',
+      canonical: `/${locale}${PATH}`,
+      languages: {
+        fr: `/fr${PATH}`,
+        en: `/en${PATH}`,
+        nl: `/nl${PATH}`,
+        'x-default': `/fr${PATH}`,
+      },
     },
     // tasteskill page kind (design-taste-frontend): a service, site-kind other
     other: { 'site-kind': 'other', 'page-type': 'service' },
     openGraph: {
       title: t('title'),
       description: t('description'),
-      locale: 'fr_BE',
+      locale: locale === 'fr' ? 'fr_BE' : locale === 'nl' ? 'nl_BE' : 'en_US',
       type: 'website',
-      url: `${SITE_URL}/fr/forfait-ia`,
+      url: `${SITE_URL}/${locale}${PATH}`,
       siteName: 'Aubuscule',
       images: [{ url: '/img/og-image.png', width: 1200, height: 630, alt: 'Aubuscule' }],
     },
@@ -42,14 +45,6 @@ export async function generateMetadata({
   }
 }
 
-export default async function ForfaitIaLayout({
-  children,
-  params,
-}: {
-  children: React.ReactNode
-  params: Promise<{ locale: string }>
-}) {
-  const { locale } = await params
-  if (locale !== PAGE_LOCALE) notFound()
+export default function AutomationAiLayout({ children }: { children: React.ReactNode }) {
   return children
 }
