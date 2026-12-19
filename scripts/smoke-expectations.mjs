@@ -69,3 +69,10 @@ expectations.push(
   ok('/nl', { label: 'accueil nl', contains: ['Ontwikkeling', 'Software en apps op maat'] }),
   ok('/icon.svg', { label: 'logo JSON-LD' }),
 )
+
+// Devise du pied de page (version A, validée par Boris)
+expectations.push(
+  ok('/fr', { label: 'devise', match: /class="footer-tagline">On ne livre pas des projets\. [^<]*on automatise le reste, on transmet les clés\.</ }),
+  ok('/en', { label: 'devise', match: /class="footer-tagline">We don’t deliver projects\. [^<]*automate the rest and hand over the keys\.</ }),
+  ok('/nl', { label: 'devise', match: /class="footer-tagline">We leveren geen projecten op\. [^<]*automatiseren de rest en geven de sleutels door\.</ }),
+)
