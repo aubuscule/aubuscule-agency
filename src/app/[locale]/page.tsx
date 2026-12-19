@@ -67,7 +67,7 @@ export default async function HubPage({ params }: { params: Promise<{ locale: st
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
       />
-      <NextIntlClientProvider locale={locale} messages={pickMessages(messages, ['home'])}>
+      <NextIntlClientProvider locale={locale} messages={pickMessages(messages, ['home', 'nav'])}>
         <HubHome />
       </NextIntlClientProvider>
     </>
