@@ -28,24 +28,46 @@ const FAQ_KEYS = ['who', 'price', 'data', 'tools'] as const
 // paragraph (LCP 1.7 s throttled against 0.6 s on /dev): below 900 px the hero is simply shown.
 const HEAD_LINES = `(function(){var h=document.documentElement;h.setAttribute('data-motion','');h.setAttribute('data-type','service');h.classList.add('mo-js');if(matchMedia('(min-width:900px)').matches){h.classList.add('m-enter');setTimeout(function(){h.classList.add('m-enter-done')},700)}setTimeout(function(){h.classList.add('mo-safe')},2500)})()`
 
-// The steps' one still diagram (kit preset hub-tools, held still on a service page): the
-// automation in the middle, the team's usual kinds of tools around it. Generic glyphs, no brand.
+// The steps' one still diagram (kit layout free, with its flow animation): a mail in on the left, the
+// automation in the middle, the team's usual tools on the right, and the reply looping back to the inbox. Generic glyphs, no brand.
 type T = ReturnType<typeof useTranslations<'forfaitIa'>>
 function diagramSpec(t: T) {
   return {
-    layout: 'hub',
+    layout: 'free',
     ground: 'none',
-    motion: { pulse: 'none' },
+    // One loop, left to right: a mail comes in, goes through the automation, which updates the tools
+    // on the right and writes the next mail, which comes back round to the start. The light runs the
+    // three beats in turn (in, out to the tools and to the reply, back to the inbox). Reduced motion
+    // holds one still (kit behaviour); flow overrides the kit's still for service pages (local patch
+    // in diagram.js) and phoneLoop keeps it moving under 640 px.
+    motion: { cycle: 3.8, flow: true },
+    phoneLoop: true,
     alt: t('diagram.alt'),
-    center: { label: t('diagram.center'), icon: 'ui:bot' },
-    spokes: [
-      { label: t('diagram.mail'), icon: 'ui:mail' },
-      { label: t('diagram.sheet'), icon: 'ui:table' },
-      { label: t('diagram.contacts'), icon: 'ui:users' },
-      { label: t('diagram.quote'), icon: 'ui:file-text' },
-      { label: t('diagram.planning'), icon: 'ui:calendar' },
-      { label: t('diagram.invoice'), icon: 'ui:receipt-euro' },
+    nodes: [
+      { id: 'mail', label: t('diagram.mail'), icon: 'ui:mail', at: [0.12, 0.3], atCompact: [0.2, 0.08] },
+      { id: 'auto', label: t('diagram.center'), icon: 'ui:bot', role: 'core', at: [0.44, 0.5], atCompact: [0.5, 0.36] },
+      { id: 'quote', label: t('diagram.quote'), icon: 'ui:file-text', at: [0.84, 0.1], atCompact: [0.17, 0.64] },
+      { id: 'invoice', label: t('diagram.invoice'), icon: 'ui:receipt-euro', at: [0.84, 0.3], atCompact: [0.5, 0.64] },
+      { id: 'planning', label: t('diagram.planning'), icon: 'ui:calendar', at: [0.84, 0.5], atCompact: [0.83, 0.64] },
+      { id: 'contacts', label: t('diagram.contacts'), icon: 'ui:users', at: [0.84, 0.7], atCompact: [0.3, 0.84] },
+      { id: 'sheet', label: t('diagram.sheet'), icon: 'ui:table', at: [0.84, 0.9], atCompact: [0.74, 0.84] },
+      { id: 'reply', label: t('diagram.reply'), icon: 'ui:message-square', at: [0.12, 0.78], atCompact: [0.8, 0.08] },
     ],
+    edges: [
+      { from: 'mail', to: 'auto' },
+      { from: 'auto', to: 'quote' },
+      { from: 'auto', to: 'invoice' },
+      { from: 'auto', to: 'planning' },
+      { from: 'auto', to: 'contacts' },
+      { from: 'auto', to: 'sheet' },
+      { from: 'auto', to: 'reply' },
+      { from: 'reply', to: 'mail', axis: 'y' },
+    ],
+    shots: [[
+      'mail>auto',
+      ['auto>quote', 'auto>invoice', 'auto>planning', 'auto>contacts', 'auto>sheet', 'auto>reply'],
+      'reply>mail',
+    ]],
   }
 }
 
