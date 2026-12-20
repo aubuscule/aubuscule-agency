@@ -62,7 +62,7 @@ test('i18n: /design', () => {
   for (const l of LOCALES) {
     const d = load(l).design
     assert.deepEqual(Object.keys(d.offers).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['identity', 'site'], l)
-    assert.deepEqual(Object.keys(d.epk).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['shale', 'justTwoLads'], l)
+    assert.deepEqual(Object.keys(d.epk).filter((k) => !['eyebrow', 'newTab', 'h2', 'lead'].includes(k)), ['shale', 'justTwoLads'], l)
     assert.equal(d.work, undefined, l)
     assert.deepEqual(Object.keys(d.process.steps), ['s1', 's2', 's3', 's4', 's5'], l)
     assert.deepEqual(Object.keys(d.sheet.routes), ['trait', 'gaffer', 'placeLibre', 'strates'], l)

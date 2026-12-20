@@ -66,7 +66,6 @@ export default async function DesignLayout({
     description: t('description'),
     url: `${SITE_URL}/${locale}/design`,
     image: `${SITE_URL}/img/og-image.png`,
-    priceRange: '€€',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Bruxelles',

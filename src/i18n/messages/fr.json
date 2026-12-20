@@ -8,6 +8,7 @@
   },
   "nav": {
     "ariaLabel": "Navigation principale",
+    "languageLabel": "Langue",
     "blog": "Blog",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
@@ -49,7 +50,7 @@
   },
   "testimonials": {
     "eyebrow": "La parole aux artistes",
-    "h2": "Ce qu'ils en disent",
+    "h2": "Ce qu’ils en disent",
     "roles": {
       "yovanny": "Créateur des UDU",
       "guy": "Producteur",
@@ -582,6 +583,7 @@
     },
     "epk": {
       "eyebrow": "Exemple",
+      "newTab": "(s’ouvre dans un nouvel onglet)",
       "h2": "Un exemple : l’Electronic press kit",
       "lead": "Un EPK est le dossier de presse d’un artiste ou d’une PME, mis en ligne sur une seule page : présentation, photos, extraits à écouter ou à voir, dates, contact. On l’envoie par un simple lien à un programmateur, un journaliste ou un client, et il s’ouvre tout de suite sur un téléphone.",
       "shale": {

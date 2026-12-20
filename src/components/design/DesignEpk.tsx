@@ -4,7 +4,7 @@ import Image from 'next/image'
 type EpkKey = 'shale' | 'justTwoLads'
 
 const EPKS: { key: EpkKey; href: string; src: string }[] = [
-  { key: 'shale', href: 'https://epk.aubuscule.com/shale/', src: '/img/shale-epk.jpg' },
+  { key: 'shale', href: 'https://epk.aubuscule.com/shale/', src: '/img/shale-epk.webp' },
   { key: 'justTwoLads', href: 'https://epk.aubuscule.com/just-two-lads/', src: '/img/just-two-lads-epk.webp' },
 ]
 
@@ -33,7 +33,7 @@ export function DesignEpk() {
         {EPKS.map(({ key, href, src }) => (
           <li key={key} className="dev-project-card">
             <a href={href} target="_blank" rel="noopener noreferrer" className="dev-project-visual design-epk-shot" tabIndex={-1} aria-hidden="true">
-              <Image src={src} alt="" width={1280} height={800} sizes="(max-width: 899px) 100vw, 540px" />
+              <Image src={src} alt="" width={1000} height={625} sizes="(max-width: 899px) 100vw, 540px" />
             </a>
 
             <div className="dev-project-body">
@@ -46,6 +46,7 @@ export function DesignEpk() {
               <div className="dev-project-footer">
                 <a href={href} target="_blank" rel="noopener noreferrer" className="dev-project-link">
                   {t(`${key}.linkText`)}
+                  <span className="sr-only"> {t('newTab')}</span>
                   {EXTERNAL_ICON}
                 </a>
               </div>

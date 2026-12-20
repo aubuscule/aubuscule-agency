@@ -8,6 +8,7 @@
   },
   "nav": {
     "ariaLabel": "Hoofdnavigatie",
+    "languageLabel": "Taal",
     "blog": "Blog",
     "openMenu": "Menu openen",
     "closeMenu": "Menu sluiten",
@@ -582,6 +583,7 @@
     },
     "epk": {
       "eyebrow": "Voorbeeld",
+      "newTab": "(opent in een nieuw tabblad)",
       "h2": "Een voorbeeld: de electronic press kit",
       "lead": "Een EPK is het persdossier van een artiest of kmo, online op één pagina: voorstelling, foto’s, muziek of video om af te spelen, data, contact. U stuurt het als gewone link naar een programmator, een journalist of een klant, en het opent meteen op een telefoon.",
       "shale": {
@@ -599,7 +601,7 @@
     },
     "cta": {
       "eyebrow": "Contact",
-      "h2": "Een logo te tekenen, een perskit te versturen?",
+      "h2": "Een logo te tekenen, een persdossier te versturen?",
       "text": "Vertel ons wat er van u gevraagd wordt en tegen wanneer. We bespreken het in een gesprek en zeggen u wat er ontbreekt.",
       "emailLabel": "Schrijf ons rechtstreeks"
     }

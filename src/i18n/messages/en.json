@@ -8,6 +8,7 @@
   },
   "nav": {
     "ariaLabel": "Main navigation",
+    "languageLabel": "Language",
     "blog": "Blog",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
@@ -582,6 +583,7 @@
     },
     "epk": {
       "eyebrow": "Example",
+      "newTab": "(opens in a new tab)",
       "h2": "An example: the electronic press kit",
       "lead": "An EPK is the press kit of an artist or a small business, put online on a single page: introduction, photos, music or video to play, dates, contact. You send it as a plain link to a promoter, a journalist or a client, and it opens at once on a phone.",
       "shale": {

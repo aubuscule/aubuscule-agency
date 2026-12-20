@@ -130,7 +130,7 @@ expectations.push(
         `<title>${designTitle[l]}`,
         '/img/sheet/gaffer-affiche.webp',
         '/img/sheet/place-libre-affiche.webp',
-        '/img/shale-epk.jpg',
+        '/img/shale-epk.webp',
         '/img/just-two-lads-epk.webp',
         'https://epk.aubuscule.com/shale/',
         'https://epk.aubuscule.com/just-two-lads/',

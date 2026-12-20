@@ -47,11 +47,14 @@
   list-style: none;
 }
 
+/* Each card shares its four rows with its neighbour, so the lists start on the same line */
 .design-offer-card {
   padding: var(--sp-7);
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-3_5);
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  row-gap: var(--sp-3_5);
+  align-content: start;
 }
 
 .design-offer-items {
@@ -79,6 +82,10 @@
   padding: 0;
 }
 
+.design-epk-grid .dev-project-footer {
+  margin-top: auto;
+}
+
 .design-epk-shot img {
   width: 100%;
   height: 100%;
@@ -89,7 +96,8 @@
 .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-5); list-style: none; }
 .testimonial-card { padding: var(--sp-7); display: flex; flex-direction: column; gap: var(--sp-5); justify-content: space-between; }
 .testimonial-quote { font-style: italic; font-size: 15.5px; line-height: 1.6; color: var(--quote); }
-.testimonial-footer { display: flex; align-items: center; gap: var(--sp-3); margin-top: var(--sp-2); }
+.testimonial-card blockquote { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: var(--sp-5); }
+.testimonial-footer { display: flex; align-items: center; gap: var(--sp-3); margin-top: auto; padding-top: var(--sp-2); }
 .testimonial-avatar {
   width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
   background: var(--accent); color: var(--accent-fg);
@@ -100,7 +108,7 @@
 }
 .testimonial-avatar img { width: 100%; height: 100%; object-fit: cover; }
 .testimonial-name { font-size: 14px; font-weight: 500; margin-bottom: 3px; font-style: normal; }
-.testimonial-role { letter-spacing: 0.1em; }
+.testimonial-role { letter-spacing: 0.1em; color: var(--ink-soft); }
 
 
 @media (max-width: 899px) {
@@ -225,11 +233,12 @@
 }
 
 .design-flow-tag {
-  color: var(--ink-faint);
+  color: var(--ink-soft);
 }
 
-/* Even rows put the text on the left: it hugs the spine, right-aligned */
-.design-flow-step:nth-child(even) .design-flow-body {
+/* Even rows put the text on the left: label and title hug the spine, right-aligned; the paragraph reads from the left */
+.design-flow-step:nth-child(even) .design-flow-tag,
+.design-flow-step:nth-child(even) .dev-process-title {
   text-align: right;
 }
 
@@ -357,7 +366,8 @@
     height: 170px;
   }
 
-  .design-flow-step:nth-child(even) .design-flow-body {
+  .design-flow-step:nth-child(even) .design-flow-tag,
+  .design-flow-step:nth-child(even) .dev-process-title {
     text-align: left;
   }
 
