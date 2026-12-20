@@ -26,7 +26,7 @@ Token            Light      Dark       Role
 --ink-faint      #b1a7cc    #414868    Decorative only (strokes, dashes), never text
 --hairline       #c4c8da    #1f1d2e    Section dividers, borders
 --hairline-soft  #d0d5e3    #16161e    Input borders, tag borders
---heading-ink    #593c9d    = --ink    Headings
+--heading-ink    #593c9d    = --ink    Bare h1–h6 only (reset.css); page headings set --ink
 --accent         #3c296d    #bb9af7    Buttons, nav CTA, mark ink, active states
 --accent-fg      #ffffff    #1a1b26    Text on accent backgrounds
 ```
