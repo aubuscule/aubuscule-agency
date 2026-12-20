@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl'
 import { BOOKING_URL } from '@/lib/site'
 import { KitScripts } from './KitScripts'
 import { HeroRack } from './HeroRack'
+import { Testimonial } from '@/components/shared/Testimonial'
 
 const TASK_KEYS = ['mail', 'base', 'prospects', 'docs', 'sync', 'reply'] as const
 const STEP_KEYS = ['call', 'offer', 'build', 'care'] as const
@@ -18,9 +19,6 @@ const NEXT_ICON: Record<string, string> = { reply: 'calendar', call: 'phone', ho
 function Icon({ name }: { name: string }) {
   return <span className={`fia-ic fia-ic--${name}`} aria-hidden="true" />
 }
-// Verbatim quote already published on /design (components/design/Testimonials.tsx), same wording in every language.
-const REFERRAL_QUOTE =
-  '«\u00A0Aubuscule a conçu un système de booking sur Notion et IA d\'une efficacité redoutable, parfaitement adapté aux réalités des musiciens professionnels.\u00A0»'
 const FAQ_KEYS = ['who', 'price', 'data', 'tools'] as const
 
 // Before the first paint: the tasteskill motion layer (hero entrance, hover) and the
@@ -53,7 +51,6 @@ function diagramSpec(t: T) {
 
 export function ForfaitIaPage() {
   const t = useTranslations('forfaitIa')
-  const tt = useTranslations('testimonials')
 
   return (
     <>
@@ -85,16 +82,10 @@ export function ForfaitIaPage() {
                 <figure className="fia-rack">
                   <HeroRack label={t('hero.illustrationAlt')} />
                 </figure>
-                <figure className="fia-referral">
+                <div className="fia-referral">
                   <p className="fia-referral__label">{t('hero.referral.label')}</p>
-                  <blockquote lang="fr" className="fia-referral__quote">
-                    <p>{REFERRAL_QUOTE}</p>
-                  </blockquote>
-                  <figcaption className="fia-referral__cite">
-                    <cite>{t('hero.referral.cite')}</cite>
-                    <span>{tt('roles.fabrice')}</span>
-                  </figcaption>
-                </figure>
+                  <Testimonial slug="fabrice" />
+                </div>
               </div>
             </div>
           </section>
