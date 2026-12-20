@@ -173,35 +173,10 @@ html:has(main.fia) {
 .rk-led { fill: none; stroke: var(--accent-fg); stroke-opacity: 0.6; stroke-width: 1.4; }
 .rk-led--on { fill: var(--accent-fg); stroke-opacity: 1; }
 .fia-referral {
-  position: relative;
   margin: var(--sp-5) 0 0;
-  padding: var(--sp-5) var(--sp-6);
-  background: var(--surface);
-  border: 1px solid var(--hairline);
-  border-radius: 3px;
   display: flex;
   flex-direction: column;
   gap: var(--sp-2_5);
-}
-.fia-referral__quote {
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.5;
-  font-weight: 500;
-  color: var(--ink);
-}
-.fia-referral__cite {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--sp-1) var(--sp-3);
-  font-size: 14px;
-  color: var(--ink-soft);
-}
-.fia-referral__cite cite {
-  font-style: normal;
-  font-weight: 600;
-  color: var(--ink);
 }
 .fia-referral__label {
   display: inline-flex;
