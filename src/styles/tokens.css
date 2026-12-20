@@ -33,6 +33,8 @@
   --hero-grad-edge:   var(--bg);
   --hero-accent-1:    var(--accent);
   --hero-accent-2:    #593c9d;
+  /* The animated ink of the brand mark, for the solid buttons (animation: brand-flow, shared.css) */
+  --brand-flow:       linear-gradient(90deg, var(--hero-accent-1) 0%, var(--hero-accent-2) 50%, var(--hero-accent-1) 100%);
   
   --hero-card-bg:           var(--surface);
   --hero-card-bg-hover:     color-mix(in srgb, var(--surface) 95%, var(--ink));

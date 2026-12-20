@@ -109,7 +109,8 @@ html:has(main.fia) {
 }
 
 .fia .btn--primary {
-  background: var(--accent);
+  background: var(--brand-flow) 0% 50% / 200% 100% repeat-x;
+  animation: brand-flow 8s linear infinite;
   color: var(--accent-fg);
 }
 

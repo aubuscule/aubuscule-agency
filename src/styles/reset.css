@@ -36,5 +36,7 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; }
+  /* The animated ink of the solid buttons stands still on its first colour */
+  .btn-primary, .nav-cta, .fia .btn--primary, .app-card-btn { animation: none !important; background-position: 0% 50%; }
   html { scroll-behavior: auto; }
 }
