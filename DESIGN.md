@@ -191,12 +191,13 @@ No Level 2 (modals, dropdowns) defined yet. Separation is handled by hairline bo
 - Write copy in the first person plural ("on" / "we" / "wij"); only `/automation-ai` keeps the singular ("je" / "I" / "ik")
 
 **Don't:**
+- **Never modify or cover the brand mark.** The eclipse mark is `src/components/shared/Mark.tsx`, used exactly as is: no edited copy, no change to its geometry, dot pattern, masks or colours, no circles, construction lines, shapes or text over it, no crop or tilt. Only the `inkColor` prop may change its ink. `/design` shows the same standard mark as `/` and `/dev`
 - No gradient backgrounds, gradient text, or glow effects. Two exceptions, on the home page only: the animated gradient ink of the eclipse mark and the starfield background
 - No emoji anywhere in UI
 - No deep shadows (`box-shadow` must stay ≤ `0 1px 3px`)
 - No Inter, Roboto, Arial, or system-ui as fallback UI font
 - No coloured accent other than `--accent` without explicit decision
-- No decorative SVG illustrations; use the mark or placeholder slots
+- No decorative SVG illustrations beyond the shared illustration language (flat planes and dotted zones, `src/styles/illustration.css`, `src/components/shared/Dots.tsx`); the brand mark itself is never part of an illustration's drawing, only the standard `Mark` component
 
 **Confidence: HIGH**
 
@@ -233,7 +234,7 @@ Desktop-first at 1120px, with breakpoints in `src/styles/responsive.css` and the
 - `font-family: Inter`, Roboto, or system-ui
 - "AI slop" card patterns: left accent border + icon + stat number + label stacked
 - Multi-level drop shadows or `filter: drop-shadow`
-- Decorative SVG shapes; use the eclipse mark component only
+- Decorative SVG shapes beyond the shared illustration language; the eclipse mark is the `Mark` component, unmodified and never covered
 
 **Confidence: HIGH** *(rules directly observable in source)*
 

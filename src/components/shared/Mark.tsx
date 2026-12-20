@@ -1,3 +1,6 @@
+// THE AUBUSCULE BRAND MARK. DO NOT MODIFY THIS FILE'S GEOMETRY, DOTS, MASKS OR COLOURS, and never draw anything over it
+// or make an edited copy of it. Use it as is, wherever the mark appears (only the `inkColor` prop may change its ink).
+// Rule recorded in CLAUDE.md and DESIGN.md.
 interface MarkProps {
   idPrefix: string;
   inkColor?: string;
