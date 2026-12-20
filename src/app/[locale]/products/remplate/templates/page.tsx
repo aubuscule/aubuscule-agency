@@ -29,9 +29,9 @@ export async function generateMetadata({
       description: t('templatesDesc'),
       images: [
         {
-          url: '/apps/remplate/screenshot.png',
-          width: 1440,
-          height: 1036,
+          url: '/img/remplate-og.png',
+          width: 1200,
+          height: 630,
           alt: t('templatesTitle'),
         },
       ],
@@ -40,7 +40,7 @@ export async function generateMetadata({
       card: 'summary_large_image',
       title: t('templatesTitle'),
       description: t('templatesDesc'),
-      images: ['/apps/remplate/screenshot.png'],
+      images: ['/img/remplate-og.png'],
     },
   }
 }
