@@ -18,7 +18,6 @@ html:has(main.fia) {
   --card: var(--surface);
   --fia-nav: 62px;
   --fia-edge: 120px;
-  --fia-screen: 100svh;
   background: var(--bg);
 }
 
@@ -62,24 +61,6 @@ html:has(main.fia) .footer-bottom {
 
 .fia-split > :last-child {
   grid-column: 8 / -1;
-}
-
-/* The nav floats over the page (same look as the site's sticky bar) so every section is one screen and
-   starts on a whole screen; each section's top padding clears it. */
-@media (min-width: 1024px) {
-  html:has(main.fia) header.nav {
-    position: fixed;
-    inset: 0 0 auto 0;
-  }
-  main.fia .fia-hero,
-  main.fia .fia-section {
-    box-sizing: border-box;
-    height: 100vh;
-    min-height: 0;
-  }
-  main.fia .fia-hero {
-    padding-top: calc(var(--fia-nav) + var(--sp-8));
-  }
 }
 
 /* ---- Type ------------------------------------------------------------- */
@@ -164,10 +145,10 @@ html:has(main.fia) .footer-bottom {
 /* ---- Hero (dealt: split, photograph right, one float card) ------------- */
 
 .fia-hero {
-  min-height: var(--fia-screen);
   display: flex;
   align-items: center;
-  padding: var(--sp-12) 0;
+  /* same vertical rhythm as .dev-hero */
+  padding: var(--sp-24) 0 var(--sp-20);
 }
 
 
@@ -332,20 +313,14 @@ html[data-theme='dark'] .fia-ic {
 /* ---- Sections --------------------------------------------------------- */
 
 .fia-section {
-  min-height: var(--fia-screen);
-  display: flex;
-  align-items: center;
-  padding: var(--sp-20) 0;
+  /* same vertical rhythm as .dev-section: 72px, hairline on top */
+  padding: var(--sp-18) 0;
   border-top: 1px solid var(--hairline);
 }
 
 
 
 /* statement (moment: word-highlight): one sentence, set at h2 scale, then the diagram full width */
-main.fia .fia-statement {
-  height: auto;
-  min-height: var(--fia-screen);
-}
 .fia-statement__grid {
   align-items: end;
 }
@@ -564,12 +539,6 @@ main.fia .fia-statement__text {
   html:has(main.fia) {
     --fia-edge: 20px;
   }
-  .fia-hero {
-    padding: var(--sp-8) 0 var(--sp-12);
-  }
-  .fia-section {
-    padding: var(--sp-16) 0;
-  }
   .fia-tasks {
     grid-template-columns: 1fr;
   }
@@ -588,12 +557,6 @@ main.fia .fia-statement__text {
   .fia-steps {
     grid-template-columns: 1fr;
   }
-  .fia-hero {
-    padding: var(--sp-6) 0 var(--sp-8);
-  }
-  .fia-section {
-    padding: var(--sp-12) 0;
-  }
   .fia-statement__text {
     margin-top: var(--sp-8);
   }
@@ -610,13 +573,23 @@ main.fia .fia-statement__text {
   margin-top: var(--sp-10);
 }
 
-@media (min-width: 1024px) {
-  main.fia #prix {
-    align-items: flex-start;
-    padding-top: 160px;
+/* the nav is sticky as on every other page: keep a focused or linked element clear of it */
+html:has(main.fia) {
+  scroll-padding-top: calc(var(--fia-nav) + var(--sp-6));
+}
+
+/* same breakpoints and values as dev.css */
+@media (max-width: 899px) {
+  .fia-hero {
+    padding: var(--sp-16) 0 var(--sp-14);
   }
-  /* the nav floats over the page: keep a focused or linked element clear of it */
-  html:has(main.fia) {
-    scroll-padding-top: calc(var(--fia-nav) + var(--sp-6));
+}
+
+@media (max-width: 479px) {
+  .fia-hero {
+    padding: var(--sp-12) 0 var(--sp-10);
+  }
+  .fia-section {
+    padding: var(--sp-12) 0;
   }
 }
