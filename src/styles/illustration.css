@@ -1,0 +1,42 @@
+/* Illustration language (see components/shared/Dots.tsx).
+   Depth comes from layers, never from shadows or gradients:
+   - flat planes (--surface, --bg, a tint of --accent, --accent itself) stacked front to back,
+   - dotted zones (the Aubuscule halftone) behind or inside them, to mark ground, perforation or "not decided yet".
+   Tokens only, so the light and dark themes both work. */
+
+.il {
+  display: block;
+  overflow: visible;
+  --il-dot: color-mix(in srgb, var(--accent) 42%, transparent);
+  --il-tint: color-mix(in srgb, var(--accent) 9%, var(--surface));
+}
+
+/* Planes, from the back to the front */
+.il .il-ground { fill: var(--bg); }
+.il .il-tint { fill: var(--il-tint); }
+.il .il-sheet { fill: var(--surface); stroke: var(--ink-faint); stroke-width: 1; }
+.il .il-sheet.il-ground { fill: var(--bg); }
+.il .il-sheet--acc { stroke: var(--accent); stroke-width: 1.5; }
+.il .il-acc { fill: var(--accent); }
+.il .il-inv { fill: var(--accent-fg); }
+
+/* Dots: the pattern cell, and the zones that use it */
+.il .il-dot { fill: var(--il-dot); }
+.il .il-dot--inv { fill: var(--accent-fg); fill-opacity: 0.55; }
+.il .il-zone { stroke: none; }
+.il .il-zone--edge { stroke: var(--ink-faint); stroke-width: 1; }
+
+/* Lines and marks */
+.il .il-line { fill: none; stroke: var(--ink-faint); stroke-width: 1.5; stroke-linecap: round; }
+.il .il-line--inv { stroke: var(--accent-fg); stroke-opacity: 0.8; }
+.il .il-stroke { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.il .il-stroke--inv { stroke: var(--accent-fg); }
+.il .il-stroke--mute { stroke: var(--ink-mute); }
+.il .il-ink { fill: var(--ink); }
+.il .il-txt { fill: var(--ink-soft); font: 500 7px/1 var(--font-jetbrains-mono), 'JetBrains Mono', monospace; letter-spacing: 0.06em; }
+.il .il-txt--acc { fill: var(--accent); }
+.il .il-txt--inv { fill: var(--accent-fg); }
+.il .il-display { fill: var(--ink); font-family: var(--font-space-grotesk), 'Space Grotesk', sans-serif; font-weight: 600; }
+.il .il-base { fill: var(--ink-faint); }
+.il .il-staff { stroke-width: 0.9; }
+.il .il-stem { stroke-width: 1.2; }
