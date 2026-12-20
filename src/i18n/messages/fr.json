@@ -624,6 +624,7 @@
       }
     },
     "tasks": {
+      "eyebrow": "Exemples",
       "h2": "Quelques exemples de ce que j’automatise.",
       "h2Muted": "On part toujours de ce qui vous fait perdre du temps.",
       "items": {
@@ -654,6 +655,7 @@
       }
     },
     "statement": {
+      "eyebrow": "À propos",
       "h2": "Boris Rorsvort, musicien et développeur",
       "before": "Une info saisie une fois chez vous ne devrait plus jamais être",
       "strong": "retapée",
@@ -661,6 +663,7 @@
       "bio": "Je suis musicien et je booke des concerts : des lieux, des contrats, des relances et beaucoup de mails. J’ai d’abord automatisé cet admin-là, avant de le proposer à des PME."
     },
     "steps": {
+      "eyebrow": "Déroulé",
       "h2": "Les étapes",
       "intro": "Après chaque étape, c’est vous qui décidez de la suite. Le prix du forfait figure dans la proposition écrite.",
       "items": {
@@ -685,6 +688,7 @@
       }
     },
     "faq": {
+      "eyebrow": "FAQ",
       "h2": "Questions des gérants",
       "items": {
         "who": {
@@ -706,6 +710,7 @@
       }
     },
     "contact": {
+      "eyebrow": "Contact",
       "h2": "Un appel de 20 minutes avec moi",
       "lead": "Choisissez un créneau dans mon agenda. Pour que l’appel serve, notez d’ici là les trois tâches que votre équipe retape le plus souvent.",
       "next": {

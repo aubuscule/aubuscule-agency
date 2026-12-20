@@ -624,6 +624,7 @@
       }
     },
     "tasks": {
+      "eyebrow": "Voorbeelden",
       "h2": "Enkele voorbeelden van wat ik automatiseer.",
       "h2Muted": "We vertrekken altijd van wat u tijd kost.",
       "items": {
@@ -654,6 +655,7 @@
       }
     },
     "statement": {
+      "eyebrow": "Over mij",
       "h2": "Boris Rorsvort, muzikant en ontwikkelaar",
       "before": "Wat uw team één keer heeft ingevoerd, hoeft het nooit meer",
       "strong": "over te typen",
@@ -661,6 +663,7 @@
       "bio": "Ik ben muzikant en ik boek concerten: zalen, contracten, herinneringen en heel veel mails. Die administratie heb ik eerst voor mezelf geautomatiseerd, en pas daarna aan kmo’s aangeboden."
     },
     "steps": {
+      "eyebrow": "Werkwijze",
       "h2": "Stappen",
       "intro": "Na elke stap beslist u of we verdergaan. De prijs van het pakket staat in het schriftelijke voorstel.",
       "items": {
@@ -685,6 +688,7 @@
       }
     },
     "faq": {
+      "eyebrow": "FAQ",
       "h2": "Vragen van zaakvoerders",
       "items": {
         "who": {
@@ -706,6 +710,7 @@
       }
     },
     "contact": {
+      "eyebrow": "Contact",
       "h2": "Een gesprek van 20 minuten met mij",
       "lead": "Kies een moment in mijn agenda. Noteer intussen de drie taken die uw team het vaakst overtypt, dan haalt u meer uit het gesprek.",
       "next": {

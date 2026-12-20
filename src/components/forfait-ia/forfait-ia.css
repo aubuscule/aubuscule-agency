@@ -17,12 +17,12 @@ html:has(main.fia) {
   --action: var(--accent);
   --card: var(--surface);
   --fia-nav: 62px;
-  --fia-edge: 120px;
   background: var(--bg);
 }
 
-/* body copy on this page runs in the site's --ink (8.6:1 on --bg) so long text keeps 7:1;
-   headings on this page take --heading-ink (DESIGN.md), whereas /dev and /design set theirs in --ink */
+/* body copy on this page runs in the site's --ink (8.6:1 on --bg) so long text keeps 7:1.
+   Headings are set in --ink as on /, /dev and /design (--heading-ink is only the colour of a bare heading,
+   see reset.css); --accent-text, the one emphasised word and the hover of a question, stays --heading-ink */
 .fia {
   --ink-soft: var(--ink);
   --accent-text: var(--heading-ink);
@@ -33,18 +33,8 @@ html:has(main.fia) {
   background: var(--bg);
 }
 
-/* One container for the sections and the footer: 120px margins at 1440, 1200px at most.
-   The nav keeps the site's own width so it does not shift between pages. */
-.fia-wrap,
-main.fia .fia-wrap,
-html:has(main.fia) .footer-main,
-html:has(main.fia) .footer-bottom {
-  box-sizing: border-box;
-  width: min(1200px, 100% - 2 * var(--fia-edge));
-  max-width: none;
-  margin-inline: auto;
-  padding-inline: 0;
-}
+/* One container for all the sections, the site's own .wrap (1120px, 1040px of content) as on /dev:
+   the hairlines of the sections stop at the content edge. The nav and the footer keep the shared width. */
 
 /* the page's split: 12 columns, the right column starts on column 8 */
 .fia-split {
@@ -65,36 +55,28 @@ html:has(main.fia) .footer-bottom {
 
 /* ---- Type ------------------------------------------------------------- */
 
+/* same size, weight and colour as .dev-hero-h1 and .dev-section-h2 (breakpoints in the responsive block below) */
 .fia-h1 {
-  font-size: clamp(40px, 5vw, 72px);
-  font-weight: 500;
+  font-size: 56px;
+  font-weight: 600;
   letter-spacing: -0.03em;
-  line-height: 1.02;
-  color: var(--heading-ink);
+  line-height: 1.05;
+  color: var(--ink);
   text-wrap: balance;
-  max-width: 15ch;
 }
 
 .fia-h2 {
-  font-size: clamp(30px, 3.4vw, 48px);
-  font-weight: 500;
+  font-size: 38px;
+  font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.08;
-  color: var(--heading-ink);
+  color: var(--ink);
   max-width: 24ch;
   text-wrap: balance;
 }
 
 .fia-h2 .muted {
   color: var(--ink-mute);
-}
-
-.fia-kicker {
-  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
-  font-size: 12px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--heading-ink);
 }
 
 .fia-lead {
@@ -243,7 +225,16 @@ html:has(main.fia) .footer-bottom {
 }
 /* ---- The six tasks: the site's card grid (as /dev principles) ---------- */
 .fia-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3_5);
   margin-bottom: var(--sp-10);
+}
+.fia-faq-split .fia-head {
+  margin-bottom: 0;
+}
+.fia-statement__eyebrow {
+  margin-bottom: var(--sp-3_5);
 }
 .fia-tasks {
   list-style: none;
@@ -269,16 +260,30 @@ html:has(main.fia) .footer-bottom {
   line-height: 1.6;
   color: var(--ink-soft);
 }
-/* ---- Icons (kit glyphs, drawn in ink) ----------------------------------- */
+/* ---- Icons (kit glyphs, drawn in the theme's ink) ------------------------
+   The svg is a mask and --ink the paint, so the glyph follows the theme (no black stroke on the
+   purple inks, no invert filter in dark). Each name gets its own mask-image below. */
 .fia-ic {
   display: block;
   flex: none;
   width: 28px;
   height: 28px;
+  background-color: var(--ink);
+  -webkit-mask: var(--ic) center / contain no-repeat;
+  mask: var(--ic) center / contain no-repeat;
 }
-html[data-theme='dark'] .fia-ic {
-  filter: invert(1);
-}
+.fia-ic--mail { --ic: url('/assets/icons/ui-mail.svg'); }
+.fia-ic--database { --ic: url('/assets/icons/ui-database.svg'); }
+.fia-ic--search { --ic: url('/assets/icons/ui-search.svg'); }
+.fia-ic--file-text { --ic: url('/assets/icons/ui-file-text.svg'); }
+.fia-ic--refresh-cw { --ic: url('/assets/icons/ui-refresh-cw.svg'); }
+.fia-ic--message-square { --ic: url('/assets/icons/ui-message-square.svg'); }
+.fia-ic--users { --ic: url('/assets/icons/ui-users.svg'); }
+.fia-ic--lock { --ic: url('/assets/icons/ui-lock.svg'); }
+.fia-ic--wrench { --ic: url('/assets/icons/ui-wrench.svg'); }
+.fia-ic--calendar { --ic: url('/assets/icons/ui-calendar.svg'); }
+.fia-ic--phone { --ic: url('/assets/icons/ui-phone.svg'); }
+.fia-ic--circle-check { --ic: url('/assets/icons/ui-circle-check.svg'); }
 .fia-faq__q {
   display: flex;
   align-items: center;
@@ -347,7 +352,6 @@ main.fia .fia-statement__text {
 
 .fia-pricing__intro {
   max-width: 60ch;
-  margin-top: var(--sp-5);
   font-size: 20px;
   line-height: 1.5;
   color: var(--ink);
@@ -358,7 +362,6 @@ main.fia .fia-statement__text {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px;
-  margin-top: var(--sp-12);
 }
 
 .fia-step {
@@ -452,7 +455,7 @@ main.fia .fia-statement__text {
 .fia-faq__q::-webkit-details-marker {
   display: none;
 }
-.fia-faq__q > span {
+.fia-faq__q > span:not(.fia-ic) {
   flex: 1;
 }
 .fia-faq__q:hover {
@@ -508,9 +511,6 @@ main.fia .fia-statement__text {
 /* ---- Responsive (1023 / 719 / 479) ------------------------------------ */
 
 @media (max-width: 1023px) {
-  html:has(main.fia) {
-    --fia-edge: 48px;
-  }
   .fia-steps {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -536,8 +536,11 @@ main.fia .fia-statement__text {
 }
 
 @media (max-width: 719px) {
-  html:has(main.fia) {
-    --fia-edge: 20px;
+  .fia-h1 {
+    font-size: 42px;
+  }
+  .fia-h2 {
+    font-size: 30px;
   }
   .fia-tasks {
     grid-template-columns: 1fr;
@@ -586,6 +589,12 @@ html:has(main.fia) {
 }
 
 @media (max-width: 479px) {
+  .fia-h1 {
+    font-size: 34px;
+  }
+  .fia-h2 {
+    font-size: 26px;
+  }
   .fia-hero {
     padding: var(--sp-12) 0 var(--sp-10);
   }

@@ -624,6 +624,7 @@
       }
     },
     "tasks": {
+      "eyebrow": "Examples",
       "h2": "A few examples of what I automate.",
       "h2Muted": "We always start from what wastes your time.",
       "items": {
@@ -654,6 +655,7 @@
       }
     },
     "statement": {
+      "eyebrow": "About",
       "h2": "Boris Rorsvort, musician and developer",
       "before": "Information your team has entered once should never be",
       "strong": "typed again",
@@ -661,6 +663,7 @@
       "bio": "I’m a musician and I book gigs: venues, contracts, follow-ups and a lot of email. I automated that admin for myself first, before offering it to small businesses."
     },
     "steps": {
+      "eyebrow": "How it works",
       "h2": "Steps",
       "intro": "After each step, you decide whether we go on. The price of the package is in the written proposal.",
       "items": {
@@ -685,6 +688,7 @@
       }
     },
     "faq": {
+      "eyebrow": "FAQ",
       "h2": "Questions owners ask",
       "items": {
         "who": {
@@ -706,6 +710,7 @@
       }
     },
     "contact": {
+      "eyebrow": "Contact",
       "h2": "A 20-minute call with me",
       "lead": "Pick a slot in my calendar. To make the call worth it, jot down the three tasks your team retypes most often.",
       "next": {
