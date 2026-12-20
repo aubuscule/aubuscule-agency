@@ -19,6 +19,9 @@ export default function (root, opts, lib) {
   if (!text) return {};
   root.classList.add('mo-wh');
   const words = lib.split(text, 'words').map(i => i.parentElement);
+  // aria-label is not allowed on a <p> without a role: the words stay in the accessibility tree and read as the plain sentence
+  text.removeAttribute('aria-label');
+  words.forEach(w => w.removeAttribute('aria-hidden'));
   if (lib.reduced()) { words.forEach(w => w.classList.add('is-on')); root.classList.add('is-done'); return {}; }
   const from = opts.from ?? 0.85, to = opts.to ?? 0.45;
   let n = -1;
