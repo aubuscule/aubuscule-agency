@@ -547,7 +547,7 @@
       }
     },
     "sheet": {
-      "eyebrow": "Planche",
+      "eyebrow": "Identité en situation",
       "h2": "Une identité, quatre pistes : l’exemple Transversale",
       "lead": "On ne choisit pas à la place du client : on met les pistes côte à côte, chacune en situation. Voici les quatre qu’on a proposées à l’asbl Transversale.",
       "routes": {
@@ -582,9 +582,9 @@
       }
     },
     "epk": {
-      "eyebrow": "Exemple",
+      "eyebrow": "Dossier de presse",
       "newTab": "(s’ouvre dans un nouvel onglet)",
-      "h2": "Un exemple : l’Electronic press kit",
+      "h2": "Le dossier de presse en une page : l’EPK",
       "lead": "Un EPK est le dossier de presse d’un artiste ou d’une PME, mis en ligne sur une seule page : présentation, photos, extraits à écouter ou à voir, dates, contact. On l’envoie par un simple lien à un programmateur, un journaliste ou un client, et il s’ouvre tout de suite sur un téléphone.",
       "shale": {
         "title": "Shale",

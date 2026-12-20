@@ -547,7 +547,7 @@
       }
     },
     "sheet": {
-      "eyebrow": "Sheet",
+      "eyebrow": "Identity in use",
       "h2": "One identity, four routes: the Transversale example",
       "lead": "We don’t pick for the client: we lay the routes side by side, each one in use. These are the four we proposed to the non-profit Transversale.",
       "routes": {
@@ -582,9 +582,9 @@
       }
     },
     "epk": {
-      "eyebrow": "Example",
+      "eyebrow": "Press kit",
       "newTab": "(opens in a new tab)",
-      "h2": "An example: the electronic press kit",
+      "h2": "The press kit on a single page: the EPK",
       "lead": "An EPK is the press kit of an artist or a small business, put online on a single page: introduction, photos, music or video to play, dates, contact. You send it as a plain link to a promoter, a journalist or a client, and it opens at once on a phone.",
       "shale": {
         "title": "Shale",

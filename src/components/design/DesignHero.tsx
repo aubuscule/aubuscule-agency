@@ -35,7 +35,7 @@ export function DesignHero() {
           })}
         </p>
         <div className="dev-hero-ctas">
-          <a href="#exemple" className="btn-primary">
+          <a href="#planche" className="btn-primary">
             {t('ctaExample')}
           </a>
           <ContactButton variant="secondary" />

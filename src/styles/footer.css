@@ -8,7 +8,7 @@
 .footer-tagline { font-size: 14px; line-height: 1.6; color: var(--footer-body); }
 .footer-cols { display: flex; gap: var(--sp-14); flex-wrap: wrap; }
 .footer-col { display: flex; flex-direction: column; gap: var(--sp-2_5); }
-.footer-col-label { color: var(--ink-dim); }
+.footer-col-label { color: var(--footer-label); }
 .footer-link {
   font-size: 14.5px;
   color: var(--footer-link);
@@ -23,15 +23,8 @@
 }
 .footer-copy {
   font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.08em; color: var(--ink-dim);
+  font-size: 11px; letter-spacing: 0.08em; color: var(--footer-label);
 }
 
 
-[data-theme="dark"] .footer-tagline {
-  color: var(--ink-soft);
-}
-[data-theme="dark"] .footer-col-label,
-[data-theme="dark"] .footer-copy {
-  color: var(--ink-mute);
-}
 .footer-contact { margin-top: var(--sp-3); align-self: flex-start; }

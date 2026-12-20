@@ -1,0 +1,5 @@
+# Static images keep their file names across deploys, so cache for one day only:
+# a replaced image is stale for at most 24 h. Served by Workers Static Assets
+# before the worker runs (no CPU cost, worker.mjs fast path untouched).
+/img/*
+  Cache-Control: public, max-age=86400

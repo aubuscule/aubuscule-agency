@@ -5,8 +5,8 @@
   --surface-dark:  #c4c8da;
   
   --ink:           #3f3366; /* Softer, lighter purple-slate */
-  --ink-soft:      #5b4f80;
-  --ink-mute:      #776c99;
+  --ink-soft:      #584d7c;
+  --ink-mute:      #695e88;
   --ink-dim:       #9489b3;
   --ink-faint:     #b1a7cc;
   
@@ -18,7 +18,8 @@
 
   /* 2. Semantic Aliases (DRY) */
   --quote:         var(--ink);
-  --footer-body:   var(--ink-mute);
+  --footer-body:   var(--ink-soft);
+  --footer-label:  var(--ink-soft);
   --footer-link:   var(--ink-soft);
   --heading-ink:   #593c9d; /* Lighter accent derivative for light mode */
   --focus-ring:    var(--accent);
@@ -70,7 +71,7 @@
   
   --ink:           #c0caf5;
   --ink-soft:      #9aa5ce;
-  --ink-mute:      #565f89;
+  --ink-mute:      #7982ab;
   --ink-faint:     #414868;
   --ink-dim:       #292e42;
   
@@ -82,6 +83,7 @@
 
   /* 2. Semantic Overrides */
   --footer-link:   var(--ink);
+  --footer-label:  var(--ink-mute);
   --heading-ink:   var(--ink);
   
   /* 3. Hero Overrides */

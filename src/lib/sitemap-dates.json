@@ -4,11 +4,11 @@
     "date": "2026-12-20"
   },
   "/dev": {
-    "hash": "3bab170c53612885ea419999b8033d5901777241df7942b12e53db187349d48c",
+    "hash": "40e42a17ac87159fd6465ec9e50931044cffd519f00c6df7012f0badf82cacdb",
     "date": "2026-12-20"
   },
   "/design": {
-    "hash": "13e43098fbb8db4986863207eada6960f5a810ae3d825674186469101f0ca890",
+    "hash": "07424273fec050d202e9e097e92af89874a57faff4800ceba0dbfebe0eab8b74",
     "date": "2026-12-20"
   },
   "/automation-ai": {
@@ -16,16 +16,16 @@
     "date": "2026-12-20"
   },
   "/products/remplate": {
-    "hash": "d9d1d5e53c8852b44d39bf09d30295090c676b5ba28639be037bfa7e63af4a77",
-    "date": "2026-12-19"
+    "hash": "c89b730cdb20156da33a82021465d8af04c3cc17efc0e7cc2ab1455309354b5a",
+    "date": "2026-12-20"
   },
   "/products/remplate/templates": {
-    "hash": "105f138b2a610d327b57f417019ec1db4a1cdbad3881fb802daa2708b9f49a59",
-    "date": "2026-12-19"
+    "hash": "175a14570254d195a060a5729d10e0ae9a0277414f0254102aa85d5e9cf6b47c",
+    "date": "2026-12-20"
   },
   "/products/remplate/faq": {
-    "hash": "13be46a119138f89475b4fb3e5d0879f8c6dd0051b96d0c3d047a3f2acbe95f8",
-    "date": "2026-12-19"
+    "hash": "9d152331a43c4123491656333c8573b06d18210fab9f8c01c6c401c099b1b882",
+    "date": "2026-12-20"
   },
   "/products/zones-tonales": {
     "hash": "5102d5e39e539a79cb0c9970dcf28abfa86fd52bbf4400f9ec8dd23583ff2f70",

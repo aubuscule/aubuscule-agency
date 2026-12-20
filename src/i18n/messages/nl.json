@@ -547,7 +547,7 @@
       }
     },
     "sheet": {
-      "eyebrow": "Plaat",
+      "eyebrow": "Identiteit in gebruik",
       "h2": "Eén identiteit, vier sporen: het voorbeeld Transversale",
       "lead": "We kiezen niet in de plaats van de klant: we leggen de sporen naast elkaar, elk in gebruik. Dit zijn de vier die we aan de vzw Transversale voorstelden.",
       "routes": {
@@ -582,9 +582,9 @@
       }
     },
     "epk": {
-      "eyebrow": "Voorbeeld",
+      "eyebrow": "Persdossier",
       "newTab": "(opent in een nieuw tabblad)",
-      "h2": "Een voorbeeld: de electronic press kit",
+      "h2": "Het persdossier op één pagina: de EPK",
       "lead": "Een EPK is het persdossier van een artiest of kmo, online op één pagina: voorstelling, foto’s, muziek of video om af te spelen, data, contact. U stuurt het als gewone link naar een programmator, een journalist of een klant, en het opent meteen op een telefoon.",
       "shale": {
         "title": "Shale",

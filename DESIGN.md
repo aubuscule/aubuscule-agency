@@ -20,10 +20,10 @@ Token            Light      Dark       Role
 --surface        #ffffff    #1a1b26    Card surfaces
 --surface-dark   #c4c8da    #16161e    Footer panel background
 --ink            #3f3366    #c0caf5    Primary text, marks
---ink-soft       #5b4f80    #9aa5ce    Body text, descriptions
---ink-mute       #776c99    #565f89    Secondary labels, captions
---ink-dim        #9489b3    #292e42    Tertiary text
---ink-faint      #b1a7cc    #414868    Eyebrows, mono micro-labels
+--ink-soft       #584d7c    #9aa5ce    Body text, descriptions, footer text
+--ink-mute       #695e88    #7982ab    Eyebrows, mono micro-labels, captions (≥ 4.5:1 on --bg and --surface)
+--ink-dim        #9489b3    #292e42    Decorative only, never text
+--ink-faint      #b1a7cc    #414868    Decorative only (strokes, dashes), never text
 --hairline       #c4c8da    #1f1d2e    Section dividers, borders
 --hairline-soft  #d0d5e3    #16161e    Input borders, tag borders
 --heading-ink    #593c9d    = --ink    Headings
