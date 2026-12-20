@@ -142,7 +142,7 @@ expectations.push(
       ],
       match: [new RegExp(`<h1[^>]*>${designH1[l].replace(/\./g, '\\.')}</h1>`), activeLink(`/${l}/design`)],
       // Transversale is always shown as the four-route sheet. The EPK example is the only place sound-adjacent words appear: no sound offer, no Éric, no EPK site of our own.
-      notMatch: [/<form/, /eric\.jpg|"employee"|Éric/, /clip|\bmix\b|mastering|audio|geluid/i, /gaffer-carte|place-libre-mark|remplate-app|href="\/(fr|en|nl)\/products\//],
+      notMatch: [/<form/, /eric\.jpg|"employee"|Éric/, /clip|\bmix\b|mastering|audio|geluid/i, /gaffer-carte|place-libre-mark|remplate-app|Fabrice Alleman|fabrice-alleman|href="\/(fr|en|nl)\/products\//],
       count: [{ pattern: /class="dev-project-card"/g, n: 2 }, { pattern: /class="card design-offer-card"/g, n: 2 }, { pattern: /class="design-sheet-card"/g, n: 4 }, { pattern: /class="design-flow-step"/g, n: 5 }],
     }),
   ),

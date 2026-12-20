@@ -23,13 +23,6 @@ const testimonials = [
     initials: 'RG',
     photo: '/img/rakel-gigot.jpg',
   },
-  {
-    slug: 'fabrice',
-    quote: "«\u00A0Aubuscule a conçu un système de booking sur Notion et IA d'une efficacité redoutable, parfaitement adapté aux réalités des musiciens professionnels.\u00A0»",
-    name: 'Fabrice Alleman',
-    initials: 'FA',
-    photo: '/img/fabrice-alleman.png',
-  },
 ]
 
 export function Testimonials() {
