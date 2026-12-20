@@ -22,7 +22,7 @@ html:has(main.fia) {
 }
 
 /* body copy on this page runs in the site's --ink (8.6:1 on --bg) so long text keeps 7:1;
-   headings take the site's --heading-ink as on every other page */
+   headings on this page take --heading-ink (DESIGN.md), whereas /dev and /design set theirs in --ink */
 .fia {
   --ink-soft: var(--ink);
   --accent-text: var(--heading-ink);
@@ -33,10 +33,10 @@ html:has(main.fia) {
   background: var(--bg);
 }
 
-/* One container for the nav, every section and the footer: 120px margins at 1440, 1200px at most */
+/* One container for the sections and the footer: 120px margins at 1440, 1200px at most.
+   The nav keeps the site's own width so it does not shift between pages. */
 .fia-wrap,
 main.fia .fia-wrap,
-html:has(main.fia) .nav-inner,
 html:has(main.fia) .footer-main,
 html:has(main.fia) .footer-bottom {
   box-sizing: border-box;
