@@ -122,7 +122,6 @@ const designH1 = {
   en: 'We design your identity.',
   nl: 'We ontwerpen uw identiteit.',
 }
-const designPrice = { fr: 'À\u00a0partir\u00a0de\u00a0600', en: 'From\u00a0600', nl: 'Vanaf\u00a0600' }
 expectations.push(
   ...['fr', 'en', 'nl'].map((l) =>
     ok(`/${l}/design`, {
@@ -138,7 +137,6 @@ expectations.push(
         `rel="canonical" href="https://www.aubuscule.com/${l}/design"`,
         `hrefLang="nl" href="https://www.aubuscule.com/nl/design"`,
         '"provider":{"@id":"https://www.aubuscule.com/#organization"}',
-        designPrice[l],
         'Transversale',
       ],
       match: [new RegExp(`<h1[^>]*>${designH1[l].replace(/\./g, '\\.')}</h1>`), activeLink(`/${l}/design`)],

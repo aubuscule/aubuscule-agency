@@ -74,9 +74,9 @@ test('i18n: /design', () => {
       l,
     )
     assert.deepEqual(Object.keys(load(l).testimonials.roles), ['yovanny', 'guy', 'rakel', 'fabrice'], l)
-    // Le prix de l'offre une page est un « à partir de » : on garde le montant de base, plus de prix fixe.
-    assert.match(d.offers.site.price, { fr: /^À\u00a0partir\u00a0de\u00a0600\u00a0€$/, en: /^From\u00a0600\u00a0€$/, nl: /^Vanaf\u00a0600\u00a0€$/ }[l], l)
-    assert.match(d.offers.site.turnaround, { fr: /^À\u00a0partir\u00a0de\u00a0deux\u00a0semaines/, en: /^From\u00a0two\u00a0weeks/, nl: /^Vanaf\u00a0twee\u00a0weken/ }[l], l)
+    // Plus de prix, de délai ni de garantie sur /design (retour de Boris).
+    assert.deepEqual(Object.keys(d.offers.site), ['num', 'title', 'desc', 'items'], l)
+    assert.doesNotMatch(JSON.stringify(d), /600|€|deux\u00a0semaines|two\u00a0weeks|twee\u00a0weken|ne payez rien|you do not pay|betaalt u niets/i, l)
     // Pas de tiret cadratin dans les textes.
     assert.doesNotMatch(JSON.stringify(d), /—/, l)
     // Les anciens namespaces d'/agency, /epk et /products sont retirés.

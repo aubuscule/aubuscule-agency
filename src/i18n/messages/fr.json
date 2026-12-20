@@ -504,12 +504,7 @@
           "Photos sélectionnées et retouchées",
           "Agenda relié à un Google Sheet que vous tenez à jour",
           "Pack presse à télécharger"
-        ],
-        "priceLabel": "Prix",
-        "price": "À partir de 600 €",
-        "turnaroundLabel": "Délai",
-        "turnaround": "À partir de deux semaines après la réception de vos contenus",
-        "guarantee": "Si ce n’est pas mieux que ce que vous avez aujourd’hui, vous ne payez rien."
+        ]
       }
     },
     "process": {

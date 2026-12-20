@@ -504,12 +504,7 @@
           "Photos, selected and retouched",
           "Calendar linked to a Google Sheet you keep up to date",
           "Downloadable press pack"
-        ],
-        "priceLabel": "Price",
-        "price": "From 600 €",
-        "turnaroundLabel": "Turnaround",
-        "turnaround": "From two weeks after your materials arrive",
-        "guarantee": "If it is not better than what you have now, you do not pay."
+        ]
       }
     },
     "process": {

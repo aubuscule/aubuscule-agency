@@ -504,12 +504,7 @@
           "Foto’s, geselecteerd en geretoucheerd",
           "Agenda gekoppeld aan een Google Sheet die u zelf bijwerkt",
           "Perspakket om te downloaden"
-        ],
-        "priceLabel": "Prijs",
-        "price": "Vanaf 600 €",
-        "turnaroundLabel": "Doorlooptijd",
-        "turnaround": "Vanaf twee weken na ontvangst van uw materiaal",
-        "guarantee": "Is het niet beter dan wat u nu hebt, dan betaalt u niets."
+        ]
       }
     },
     "process": {

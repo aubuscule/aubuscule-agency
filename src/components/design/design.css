@@ -45,7 +45,6 @@
   grid-template-columns: repeat(2, 1fr);
   gap: var(--sp-6);
   list-style: none;
-  align-items: start;
 }
 
 .design-offer-card {
@@ -66,34 +65,6 @@
   color: var(--ink);
   padding: var(--sp-2_5) 0;
   border-top: 1px solid var(--hairline);
-}
-
-.design-offer-price {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: var(--sp-2) var(--sp-4);
-  align-items: baseline;
-  margin-top: var(--sp-2);
-  padding-top: var(--sp-4);
-  border-top: 1px solid var(--ink);
-}
-
-.design-offer-price dd {
-  font-size: 14.5px;
-  line-height: 1.45;
-  color: var(--ink);
-}
-
-.design-offer-price .design-offer-amount {
-  font-size: 24px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-
-.design-offer-guarantee {
-  font-size: 13.5px;
-  line-height: 1.5;
-  color: var(--ink-soft);
 }
 
 /* Work: two product cards side by side, the capture on the card's own ground */
