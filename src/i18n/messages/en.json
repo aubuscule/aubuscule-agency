@@ -719,14 +719,15 @@
       }
     },
     "diagram": {
-      "alt": "An email comes in on the left, goes through the automation, then splits out to the team’s tools: quotes, invoices, schedule, contact database and spreadsheet.",
+      "alt": "An email comes in on the left and goes through the automation, which updates the team’s tools (quotes, invoices, schedule, contact database, spreadsheet) and prepares the reply. The reply goes back to the inbox, and the flow carries on.",
       "center": "Automation",
       "mail": "Email",
       "sheet": "Spreadsheet",
       "contacts": "Contacts",
       "quote": "Quotes",
       "planning": "Schedule",
-      "invoice": "Invoices"
+      "invoice": "Invoices",
+      "reply": "Replies"
     }
   }
 }

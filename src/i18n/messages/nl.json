@@ -719,14 +719,15 @@
       }
     },
     "diagram": {
-      "alt": "Een e-mail komt links binnen, gaat door de automatisering en verdeelt zich dan over de tools van het team: offertes, facturen, planning, contactendatabase en rekenblad.",
+      "alt": "Een e-mail komt links binnen en gaat door de automatisering, die de tools van het team bijwerkt (offertes, facturen, planning, contactendatabase, rekenblad) en het antwoord voorbereidt. Dat antwoord gaat terug naar de inbox en de flow loopt door.",
       "center": "Automatisering",
       "mail": "E-mails",
       "sheet": "Rekenblad",
       "contacts": "Contacten",
       "quote": "Offertes",
       "planning": "Planning",
-      "invoice": "Facturen"
+      "invoice": "Facturen",
+      "reply": "Antwoorden"
     }
   }
 }

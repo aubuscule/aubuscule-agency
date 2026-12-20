@@ -719,14 +719,15 @@
       }
     },
     "diagram": {
-      "alt": "Un e-mail entre à gauche, passe par l’automatisation, puis se répartit vers les outils de l’équipe : devis, factures, planning, base de contacts et tableur.",
+      "alt": "Un e-mail entre à gauche et passe par l’automatisation, qui met à jour les outils de l’équipe (devis, factures, planning, base de contacts, tableur) et prépare la réponse. Celle-ci repart vers la boîte de réception, et le flux continue.",
       "center": "Automatisation",
       "mail": "E-mails",
       "sheet": "Tableur",
       "contacts": "Base de contacts",
       "quote": "Devis",
       "planning": "Planning",
-      "invoice": "Factures"
+      "invoice": "Factures",
+      "reply": "Réponses"
     }
   }
 }
