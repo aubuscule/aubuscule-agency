@@ -38,7 +38,7 @@
       "design": {
         "label": "Design",
         "title": "Identité, logo, site",
-        "desc": "Un logo, une identité visuelle, un site d’une page : tout ce que les gens voient de votre projet."
+        "desc": "Un logo, une identité visuelle, un site internet : tout ce que les gens voient de votre projet."
       },
       "automation": {
         "label": "Automation",
@@ -470,13 +470,13 @@
   "design": {
     "meta": {
       "title": "Identité visuelle, logo et site web",
-      "description": "Identité visuelle, logo et site d’une page : on dessine l’image de votre projet, depuis Bruxelles.",
-      "ogDescription": "Logo, identité visuelle et site d’une page : ce que les gens voient de votre projet."
+      "description": "Identité visuelle, logo et site internet : on dessine l’image de votre projet, depuis Bruxelles.",
+      "ogDescription": "Logo, identité visuelle et site internet : ce que les gens voient de votre projet."
     },
     "hero": {
       "eyebrow": "Identité, logo, site",
       "h1": "On dessine votre identité.",
-      "sub": "Un logo, des couleurs, des typographies, un site d’une page : <bold>on dessine l’image de votre projet</bold>, pour qu’elle tienne partout, d’une carte de visite à un écran. On travaille surtout pour des musiciens et des artistes, pas seulement.",
+      "sub": "Un logo, des couleurs, des typographies, un site internet : <bold>on dessine l’image de votre projet</bold>, pour qu’elle tienne partout, d’une carte de visite à un écran. On travaille surtout pour des musiciens et des artistes, pas seulement.",
       "ctaExample": "Voir un exemple"
     },
     "offers": {
@@ -497,13 +497,14 @@
       },
       "site": {
         "num": "02",
-        "title": "Site d’une page",
-        "desc": "Une page, un lien, tout ce que vos visiteurs cherchent : présentation, photos, dates, contact.",
+        "title": "Site internet",
+        "desc": "Du site d’une page à l’intégration dans un CMS : présentation, photos, dates, contact, tout ce que vos visiteurs cherchent.",
         "items": [
           "Présentation écrite à la troisième personne",
           "Photos sélectionnées et retouchées",
           "Agenda relié à un Google Sheet que vous tenez à jour",
-          "Pack presse à télécharger"
+          "Pack presse à télécharger",
+          "Intégration dans un CMS, si vous voulez gérer le contenu vous‑même"
         ]
       }
     },
@@ -585,13 +586,13 @@
       "lead": "Un EPK est le dossier de presse d’un artiste ou d’une PME, mis en ligne sur une seule page : présentation, photos, extraits à écouter ou à voir, dates, contact. On l’envoie par un simple lien à un programmateur, un journaliste ou un client, et il s’ouvre tout de suite sur un téléphone.",
       "shale": {
         "title": "Shale",
-        "type": "Site d’une page · EPK",
+        "type": "Site internet · EPK",
         "summary": "Le dossier de presse d’un quartet folk bruxellois : bio, photos, musique, vidéo et dates sur une seule page.",
         "linkText": "Ouvrir l’EPK de Shale"
       },
       "justTwoLads": {
         "title": "Just Two Lads",
-        "type": "Site d’une page · EPK",
+        "type": "Site internet · EPK",
         "summary": "Le dossier de presse d’un duo de musique irlandaise de session : flûte, bodhrán, mandoline octave et banjo, avec dossier média, fiche technique et booking.",
         "linkText": "Ouvrir l’EPK de Just Two Lads"
       }

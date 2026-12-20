@@ -42,9 +42,9 @@ export async function generateMetadata({
 }
 
 const SERVICE_NAME: Record<string, string> = {
-  fr: 'Identité visuelle et site d’une page',
-  en: 'Visual identity and one-page website',
-  nl: 'Visuele identiteit en website van één pagina',
+  fr: 'Identité visuelle et site internet',
+  en: 'Visual identity and website',
+  nl: 'Visuele identiteit en website',
 }
 
 export default async function DesignLayout({
@@ -73,7 +73,7 @@ export default async function DesignLayout({
       addressCountry: 'BE',
     },
     provider: { '@id': `${SITE_URL}/#organization` },
-    knowsAbout: ['Visual Identity', 'Logo Design', 'One-Page Websites', 'Electronic Press Kits'],
+    knowsAbout: ['Visual Identity', 'Logo Design', 'Websites', 'Electronic Press Kits'],
   }
 
   return (

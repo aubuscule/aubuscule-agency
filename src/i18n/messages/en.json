@@ -38,7 +38,7 @@
       "design": {
         "label": "Design",
         "title": "Identity, logo, website",
-        "desc": "A logo, a visual identity, a one-page site: everything people see of your project."
+        "desc": "A logo, a visual identity, a website: everything people see of your project."
       },
       "automation": {
         "label": "Automation",
@@ -470,13 +470,13 @@
   "design": {
     "meta": {
       "title": "Visual identity, logo and website",
-      "description": "Visual identity, logo and one-page website: we design how your project looks, from Brussels.",
-      "ogDescription": "Logo, visual identity and one-page site: what people see of your project."
+      "description": "Visual identity, logo and website: we design how your project looks, from Brussels.",
+      "ogDescription": "Logo, visual identity and website: what people see of your project."
     },
     "hero": {
       "eyebrow": "Identity, logo, website",
       "h1": "We design your identity.",
-      "sub": "A logo, colours, typefaces, a one-page site: <bold>we design how your project looks</bold>, so it holds up everywhere, from a business card to a screen. We work mostly for musicians and artists, though not only.",
+      "sub": "A logo, colours, typefaces, a website: <bold>we design how your project looks</bold>, so it holds up everywhere, from a business card to a screen. We work mostly for musicians and artists, though not only.",
       "ctaExample": "See an example"
     },
     "offers": {
@@ -497,13 +497,14 @@
       },
       "site": {
         "num": "02",
-        "title": "One-page site",
-        "desc": "One page, one link, everything your visitors look for: introduction, photos, dates, contact.",
+        "title": "Website",
+        "desc": "From a one-page site to a CMS integration: introduction, photos, dates, contact, everything your visitors look for.",
         "items": [
           "Introduction written in the third person",
           "Photos, selected and retouched",
           "Calendar linked to a Google Sheet you keep up to date",
-          "Downloadable press pack"
+          "Downloadable press pack",
+          "CMS integration, if you want to manage the content yourself"
         ]
       }
     },
@@ -585,13 +586,13 @@
       "lead": "An EPK is the press kit of an artist or a small business, put online on a single page: introduction, photos, music or video to play, dates, contact. You send it as a plain link to a promoter, a journalist or a client, and it opens at once on a phone.",
       "shale": {
         "title": "Shale",
-        "type": "One-page site · EPK",
+        "type": "Website · EPK",
         "summary": "The press kit of a Brussels folk quartet: bio, photos, music, video and dates on a single page.",
         "linkText": "Open Shale’s EPK"
       },
       "justTwoLads": {
         "title": "Just Two Lads",
-        "type": "One-page site · EPK",
+        "type": "Website · EPK",
         "summary": "The press kit of an Irish session duo: wooden flute, bodhrán, octave mandolin and banjo, with media kit, tech rider and booking.",
         "linkText": "Open the Just Two Lads EPK"
       }

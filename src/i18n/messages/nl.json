@@ -38,7 +38,7 @@
       "design": {
         "label": "Design",
         "title": "Identiteit, logo, website",
-        "desc": "Een logo, een visuele identiteit, een website van één pagina : alles wat mensen van uw project zien."
+        "desc": "Een logo, een visuele identiteit, een website: alles wat mensen van uw project zien."
       },
       "automation": {
         "label": "Automation",
@@ -470,13 +470,13 @@
   "design": {
     "meta": {
       "title": "Visuele identiteit, logo en website",
-      "description": "Visuele identiteit, logo en website van één pagina: we ontwerpen hoe uw project eruitziet, vanuit Brussel.",
-      "ogDescription": "Logo, visuele identiteit en website van één pagina: wat mensen van uw project zien."
+      "description": "Visuele identiteit, logo en website: we ontwerpen hoe uw project eruitziet, vanuit Brussel.",
+      "ogDescription": "Logo, visuele identiteit en website: wat mensen van uw project zien."
     },
     "hero": {
       "eyebrow": "Identiteit, logo, website",
       "h1": "We ontwerpen uw identiteit.",
-      "sub": "Een logo, kleuren, lettertypes, een website van één pagina: <bold>we ontwerpen hoe uw project eruitziet</bold>, zodat het overal standhoudt, van visitekaartje tot scherm. We werken vooral voor muzikanten en artiesten, maar niet alleen.",
+      "sub": "Een logo, kleuren, lettertypes, een website: <bold>we ontwerpen hoe uw project eruitziet</bold>, zodat het overal standhoudt, van visitekaartje tot scherm. We werken vooral voor muzikanten en artiesten, maar niet alleen.",
       "ctaExample": "Bekijk een voorbeeld"
     },
     "offers": {
@@ -497,13 +497,14 @@
       },
       "site": {
         "num": "02",
-        "title": "Website van één pagina",
-        "desc": "Eén pagina, één link, alles wat uw bezoekers zoeken: voorstelling, foto’s, data, contact.",
+        "title": "Website",
+        "desc": "Van een website van één pagina tot een CMS-integratie: voorstelling, foto’s, data, contact, alles wat uw bezoekers zoeken.",
         "items": [
           "Voorstelling in de derde persoon",
           "Foto’s, geselecteerd en geretoucheerd",
           "Agenda gekoppeld aan een Google Sheet die u zelf bijwerkt",
-          "Perspakket om te downloaden"
+          "Perspakket om te downloaden",
+          "CMS-integratie, als u de inhoud zelf wilt beheren"
         ]
       }
     },
@@ -585,13 +586,13 @@
       "lead": "Een EPK is het persdossier van een artiest of kmo, online op één pagina: voorstelling, foto’s, muziek of video om af te spelen, data, contact. U stuurt het als gewone link naar een programmator, een journalist of een klant, en het opent meteen op een telefoon.",
       "shale": {
         "title": "Shale",
-        "type": "Website van één pagina · EPK",
+        "type": "Website · EPK",
         "summary": "Het persdossier van een Brussels folkkwartet: bio, foto’s, muziek, video en data op één pagina.",
         "linkText": "Open de EPK van Shale"
       },
       "justTwoLads": {
         "title": "Just Two Lads",
-        "type": "Website van één pagina · EPK",
+        "type": "Website · EPK",
         "summary": "Het persdossier van een Iers sessieduo: houten fluit, bodhrán, octaafmandoline en banjo, met mediakit, technische fiche en booking.",
         "linkText": "Open de EPK van Just Two Lads"
       }
