@@ -99,6 +99,7 @@ export function Nav() {
               options={locales.map(loc => ({ value: loc, label: loc.toUpperCase() }))}
               align="right"
               className="nav-lang-select"
+              listLabel={t('languageLabel')}
             />
             <ThemeToggle />
           </nav>

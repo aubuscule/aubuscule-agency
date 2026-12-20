@@ -295,6 +295,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  padding-block: 4px;
   font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 12px;
   font-weight: 500;

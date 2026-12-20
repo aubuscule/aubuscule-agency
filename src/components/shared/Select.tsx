@@ -14,6 +14,7 @@ interface SelectProps {
   name?: string // For native form submissions
   className?: string
   align?: 'left' | 'right'
+  listLabel?: string // accessible name of the options list
 }
 
 export function Select({
@@ -23,6 +24,7 @@ export function Select({
   name,
   className = '',
   align = 'left',
+  listLabel,
 }: SelectProps) {
   const [isOpen, setIsOpen] = useState(false)
   const wrapperRef = useRef<HTMLDivElement>(null)
@@ -114,6 +116,7 @@ export function Select({
           align === 'right' ? 'custom-select-options--right' : ''
         }`}
         role="listbox"
+        aria-label={listLabel}
         tabIndex={-1}
       >
         {options.map(option => (
@@ -121,7 +124,7 @@ export function Select({
             key={option.value}
             role="option"
             aria-selected={option.value === value}
-            tabIndex={0}
+            tabIndex={isOpen ? 0 : -1}
             className="custom-select-option"
             onClick={() => handleOptionClick(option.value)}
             onKeyDown={e => {

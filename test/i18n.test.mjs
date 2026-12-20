@@ -62,21 +62,22 @@ test('i18n: /design', () => {
   for (const l of LOCALES) {
     const d = load(l).design
     assert.deepEqual(Object.keys(d.offers).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['identity', 'site'], l)
-    assert.deepEqual(Object.keys(d.work).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['remplate', 'zonesTonales'], l)
+    assert.deepEqual(Object.keys(d.epk).filter((k) => !['eyebrow', 'newTab', 'h2', 'lead'].includes(k)), ['shale', 'justTwoLads'], l)
+    assert.equal(d.work, undefined, l)
     assert.deepEqual(Object.keys(d.process.steps), ['s1', 's2', 's3', 's4', 's5'], l)
     assert.deepEqual(Object.keys(d.sheet.routes), ['trait', 'gaffer', 'placeLibre', 'strates'], l)
-    // Plus de collaborateur son, plus d'offre audio-vidéo : /design ne parle que d'image.
+    // Plus de collaborateur son ni d'offre audio-vidéo ; seule la section exemple EPK (design.epk) parle de musique.
     assert.equal(d.collaborator, undefined, l)
     assert.deepEqual(Object.keys(d.process.steps.s1), ['num', 'title', 'text', 'tag'], l)
     assert.doesNotMatch(
-      JSON.stringify(d) + JSON.stringify(load(l).home.pillars.design) + JSON.stringify(load(l).testimonials),
+      JSON.stringify({ ...d, epk: undefined }) + JSON.stringify(load(l).home.pillars.design) + JSON.stringify(load(l).testimonials),
       /\bEPK|clip|\bmix|mastering|audio|vid[eé]o|Éric|geluid|opname|epk\.aubuscule|studio/i,
       l,
     )
     assert.deepEqual(Object.keys(load(l).testimonials.roles), ['yovanny', 'guy', 'rakel', 'fabrice'], l)
-    // Le prix de l'offre une page est un « à partir de » : on garde le montant de base, plus de prix fixe.
-    assert.match(d.offers.site.price, { fr: /^À\u00a0partir\u00a0de\u00a0600\u00a0€$/, en: /^From\u00a0600\u00a0€$/, nl: /^Vanaf\u00a0600\u00a0€$/ }[l], l)
-    assert.match(d.offers.site.turnaround, { fr: /^À\u00a0partir\u00a0de\u00a0deux\u00a0semaines/, en: /^From\u00a0two\u00a0weeks/, nl: /^Vanaf\u00a0twee\u00a0weken/ }[l], l)
+    // Plus de prix, de délai ni de garantie sur /design (retour de Boris).
+    assert.deepEqual(Object.keys(d.offers.site), ['num', 'title', 'desc', 'items'], l)
+    assert.doesNotMatch(JSON.stringify(d), /600|€|deux\u00a0semaines|two\u00a0weeks|twee\u00a0weken|ne payez rien|you do not pay|betaalt u niets/i, l)
     // Pas de tiret cadratin dans les textes.
     assert.doesNotMatch(JSON.stringify(d), /—/, l)
     // Les anciens namespaces d'/agency, /epk et /products sont retirés.

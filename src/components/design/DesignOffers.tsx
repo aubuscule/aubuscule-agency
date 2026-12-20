@@ -30,17 +30,6 @@ export function DesignOffers() {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-              {key === 'site' && (
-                <>
-                  <dl className="design-offer-price">
-                    <dt className="label-sm">{t('site.priceLabel')}</dt>
-                    <dd className="design-offer-amount">{t('site.price')}</dd>
-                    <dt className="label-sm">{t('site.turnaroundLabel')}</dt>
-                    <dd>{t('site.turnaround')}</dd>
-                  </dl>
-                  <p className="design-offer-guarantee">{t('site.guarantee')}</p>
-                </>
-              )}
             </li>
           )
         })}

@@ -45,14 +45,16 @@
   grid-template-columns: repeat(2, 1fr);
   gap: var(--sp-6);
   list-style: none;
-  align-items: start;
 }
 
+/* Each card shares its four rows with its neighbour, so the lists start on the same line */
 .design-offer-card {
   padding: var(--sp-7);
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-3_5);
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  row-gap: var(--sp-3_5);
+  align-content: start;
 }
 
 .design-offer-items {
@@ -68,66 +70,34 @@
   border-top: 1px solid var(--hairline);
 }
 
-.design-offer-price {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: var(--sp-2) var(--sp-4);
-  align-items: baseline;
-  margin-top: var(--sp-2);
-  padding-top: var(--sp-4);
-  border-top: 1px solid var(--ink);
-}
-
-.design-offer-price dd {
-  font-size: 14.5px;
-  line-height: 1.45;
-  color: var(--ink);
-}
-
-.design-offer-price .design-offer-amount {
-  font-size: 24px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-
-.design-offer-guarantee {
-  font-size: 13.5px;
-  line-height: 1.5;
-  color: var(--ink-soft);
-}
-
-/* Work: two product cards side by side, the capture on the card's own ground */
-.design-work-grid {
+/* EPK example: two press pages side by side, the capture shown from its top */
+.design-epk-grid {
+  grid-template-columns: repeat(2, 1fr);
   gap: var(--sp-6);
 }
 
-.design-work-grid .dev-project-visual {
+.design-epk-grid .dev-project-visual {
   min-height: 0;
-  aspect-ratio: 842 / 595; /* the Zones Tonales cover, shown whole */
+  aspect-ratio: 16 / 10;
   padding: 0;
 }
 
-.design-work-shot img {
+.design-epk-grid .dev-project-footer {
+  margin-top: auto;
+}
+
+.design-epk-shot img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top;
 }
 
-/* The Remplate capture is a window with its own margin: show it whole */
-.design-work-shot--remplate {
-  padding: var(--sp-4);
-}
-
-.design-work-shot--remplate img {
-  object-fit: contain;
-  object-position: center;
-}
-
-.testimonials-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-5); list-style: none; }
+.testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-5); list-style: none; }
 .testimonial-card { padding: var(--sp-7); display: flex; flex-direction: column; gap: var(--sp-5); justify-content: space-between; }
 .testimonial-quote { font-style: italic; font-size: 15.5px; line-height: 1.6; color: var(--quote); }
-.testimonial-footer { display: flex; align-items: center; gap: var(--sp-3); margin-top: var(--sp-2); }
+.testimonial-card blockquote { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: var(--sp-5); }
+.testimonial-footer { display: flex; align-items: center; gap: var(--sp-3); margin-top: auto; padding-top: var(--sp-2); }
 .testimonial-avatar {
   width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
   background: var(--accent); color: var(--accent-fg);
@@ -138,19 +108,17 @@
 }
 .testimonial-avatar img { width: 100%; height: 100%; object-fit: cover; }
 .testimonial-name { font-size: 14px; font-weight: 500; margin-bottom: 3px; font-style: normal; }
-.testimonial-role { letter-spacing: 0.1em; }
+.testimonial-role { letter-spacing: 0.1em; color: var(--ink-soft); }
 
 
 @media (max-width: 899px) {
   .design-offers-grid { grid-template-columns: 1fr; }
-  .design-work-grid { grid-template-columns: 1fr; }
+  .design-epk-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
   .design-hero-visual { justify-content: flex-start; }
   .design-hero-figure { width: 220px; height: 220px; }
 }
 
-@media (max-width: 719px) {
-  .testimonials-grid { grid-template-columns: 1fr; }
-}
 
 @media (max-width: 479px) {
   .design-hero-figure { display: none; }
@@ -265,11 +233,12 @@
 }
 
 .design-flow-tag {
-  color: var(--ink-faint);
+  color: var(--ink-soft);
 }
 
-/* Even rows put the text on the left: it hugs the spine, right-aligned */
-.design-flow-step:nth-child(even) .design-flow-body {
+/* Even rows put the text on the left: label and title hug the spine, right-aligned; the paragraph reads from the left */
+.design-flow-step:nth-child(even) .design-flow-tag,
+.design-flow-step:nth-child(even) .dev-process-title {
   text-align: right;
 }
 
@@ -397,7 +366,8 @@
     height: 170px;
   }
 
-  .design-flow-step:nth-child(even) .design-flow-body {
+  .design-flow-step:nth-child(even) .design-flow-tag,
+  .design-flow-step:nth-child(even) .dev-process-title {
     text-align: left;
   }
 

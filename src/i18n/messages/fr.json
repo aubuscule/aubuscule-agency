@@ -8,6 +8,7 @@
   },
   "nav": {
     "ariaLabel": "Navigation principale",
+    "languageLabel": "Langue",
     "blog": "Blog",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
@@ -38,7 +39,7 @@
       "design": {
         "label": "Design",
         "title": "Identité, logo, site",
-        "desc": "Un logo, une identité visuelle, un site d’une page : tout ce que les gens voient de votre projet."
+        "desc": "Un logo, une identité visuelle, un site internet : tout ce que les gens voient de votre projet."
       },
       "automation": {
         "label": "Automation",
@@ -49,7 +50,7 @@
   },
   "testimonials": {
     "eyebrow": "La parole aux artistes",
-    "h2": "Ce qu'ils en disent",
+    "h2": "Ce qu’ils en disent",
     "roles": {
       "yovanny": "Créateur des UDU",
       "guy": "Producteur",
@@ -470,14 +471,14 @@
   "design": {
     "meta": {
       "title": "Identité visuelle, logo et site web",
-      "description": "Identité visuelle, logo et site d’une page : on dessine l’image de votre projet, depuis Bruxelles.",
-      "ogDescription": "Logo, identité visuelle et site d’une page : ce que les gens voient de votre projet."
+      "description": "Identité visuelle, logo et site internet : on dessine l’image de votre projet, depuis Bruxelles.",
+      "ogDescription": "Logo, identité visuelle et site internet : ce que les gens voient de votre projet."
     },
     "hero": {
       "eyebrow": "Identité, logo, site",
       "h1": "On dessine votre identité.",
-      "sub": "Un logo, des couleurs, des typographies, un site d’une page : <bold>on dessine l’image de votre projet</bold>, pour qu’elle tienne partout, d’une carte de visite à un écran. On travaille surtout pour des musiciens et des artistes, pas seulement.",
-      "ctaWork": "Voir les réalisations"
+      "sub": "Un logo, des couleurs, des typographies, un site internet : <bold>on dessine l’image de votre projet</bold>, pour qu’elle tienne partout, d’une carte de visite à un écran. On travaille surtout pour des musiciens et des artistes, pas seulement.",
+      "ctaExample": "Voir un exemple"
     },
     "offers": {
       "eyebrow": "Offres",
@@ -497,19 +498,15 @@
       },
       "site": {
         "num": "02",
-        "title": "Site d’une page",
-        "desc": "Une page, un lien, tout ce que vos visiteurs cherchent : présentation, photos, dates, contact.",
+        "title": "Site internet",
+        "desc": "Du site d’une page à l’intégration dans un CMS : présentation, photos, dates, contact, tout ce que vos visiteurs cherchent.",
         "items": [
           "Présentation écrite à la troisième personne",
           "Photos sélectionnées et retouchées",
           "Agenda relié à un Google Sheet que vous tenez à jour",
-          "Pack presse à télécharger"
-        ],
-        "priceLabel": "Prix",
-        "price": "À partir de 600 €",
-        "turnaroundLabel": "Délai",
-        "turnaround": "À partir de deux semaines après la réception de vos contenus",
-        "guarantee": "Si ce n’est pas mieux que ce que vous avez aujourd’hui, vous ne payez rien."
+          "Pack presse à télécharger",
+          "Intégration dans un CMS, si vous voulez gérer le contenu vous‑même"
+        ]
       }
     },
     "process": {
@@ -584,23 +581,22 @@
         }
       }
     },
-    "work": {
-      "eyebrow": "Réalisations",
-      "h2": "Ce qu’on a dessiné",
-      "lead": "Des produits dont on a dessiné l’interface et le site, ouverts à tous.",
-      "remplate": {
-        "title": "Remplate",
-        "type": "Site et application · macOS",
-        "summary": "Une application pour installer vos propres gabarits sur une tablette reMarkable en Wi-Fi, sans toucher aux fichiers système. On a dessiné la fenêtre de l’application et le site qui la présente.",
-        "linkText": "Voir le site de Remplate",
-        "imageAlt": "Fenêtre de Remplate : la grille des gabarits, avec la recherche, les onglets par catégorie et le bouton Add template."
+    "epk": {
+      "eyebrow": "Exemple",
+      "newTab": "(s’ouvre dans un nouvel onglet)",
+      "h2": "Un exemple : l’Electronic press kit",
+      "lead": "Un EPK est le dossier de presse d’un artiste ou d’une PME, mis en ligne sur une seule page : présentation, photos, extraits à écouter ou à voir, dates, contact. On l’envoie par un simple lien à un programmateur, un journaliste ou un client, et il s’ouvre tout de suite sur un téléphone.",
+      "shale": {
+        "title": "Shale",
+        "type": "Site internet · EPK",
+        "summary": "Le dossier de presse d’un quartet folk bruxellois : bio, photos, musique, vidéo et dates sur une seule page.",
+        "linkText": "Ouvrir l’EPK de Shale"
       },
-      "zonesTonales": {
-        "title": "Zones Tonales",
-        "type": "Page produit · PDF interactif",
-        "summary": "La page du produit et la couverture de son PDF : un fond sombre, un titre en gras et une rosace de cercles qui montre l’harmonie d’un coup d’œil.",
-        "linkText": "Voir la page de Zones Tonales",
-        "imageAlt": "Couverture du PDF Zones Tonales : titre en gras blanc sur fond sombre, et une rosace de cercles superposés."
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "Site internet · EPK",
+        "summary": "Le dossier de presse d’un duo de musique irlandaise de session : flûte, bodhrán, mandoline octave et banjo, avec dossier média, fiche technique et booking.",
+        "linkText": "Ouvrir l’EPK de Just Two Lads"
       }
     },
     "cta": {

@@ -8,6 +8,7 @@
   },
   "nav": {
     "ariaLabel": "Main navigation",
+    "languageLabel": "Language",
     "blog": "Blog",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
@@ -38,7 +39,7 @@
       "design": {
         "label": "Design",
         "title": "Identity, logo, website",
-        "desc": "A logo, a visual identity, a one-page site: everything people see of your project."
+        "desc": "A logo, a visual identity, a website: everything people see of your project."
       },
       "automation": {
         "label": "Automation",
@@ -470,14 +471,14 @@
   "design": {
     "meta": {
       "title": "Visual identity, logo and website",
-      "description": "Visual identity, logo and one-page website: we design how your project looks, from Brussels.",
-      "ogDescription": "Logo, visual identity and one-page site: what people see of your project."
+      "description": "Visual identity, logo and website: we design how your project looks, from Brussels.",
+      "ogDescription": "Logo, visual identity and website: what people see of your project."
     },
     "hero": {
       "eyebrow": "Identity, logo, website",
       "h1": "We design your identity.",
-      "sub": "A logo, colours, typefaces, a one-page site: <bold>we design how your project looks</bold>, so it holds up everywhere, from a business card to a screen. We work mostly for musicians and artists, though not only.",
-      "ctaWork": "See the work"
+      "sub": "A logo, colours, typefaces, a website: <bold>we design how your project looks</bold>, so it holds up everywhere, from a business card to a screen. We work mostly for musicians and artists, though not only.",
+      "ctaExample": "See an example"
     },
     "offers": {
       "eyebrow": "Offers",
@@ -497,19 +498,15 @@
       },
       "site": {
         "num": "02",
-        "title": "One-page site",
-        "desc": "One page, one link, everything your visitors look for: introduction, photos, dates, contact.",
+        "title": "Website",
+        "desc": "From a one-page site to a CMS integration: introduction, photos, dates, contact, everything your visitors look for.",
         "items": [
           "Introduction written in the third person",
           "Photos, selected and retouched",
           "Calendar linked to a Google Sheet you keep up to date",
-          "Downloadable press pack"
-        ],
-        "priceLabel": "Price",
-        "price": "From 600 €",
-        "turnaroundLabel": "Turnaround",
-        "turnaround": "From two weeks after your materials arrive",
-        "guarantee": "If it is not better than what you have now, you do not pay."
+          "Downloadable press pack",
+          "CMS integration, if you want to manage the content yourself"
+        ]
       }
     },
     "process": {
@@ -584,23 +581,22 @@
         }
       }
     },
-    "work": {
-      "eyebrow": "Work",
-      "h2": "What we’ve designed",
-      "lead": "Products whose interface and website we designed, open to everyone.",
-      "remplate": {
-        "title": "Remplate",
-        "type": "Website and app · macOS",
-        "summary": "An app to install your own templates on a reMarkable tablet over Wi-Fi, without touching system files. We designed the app window and the website that presents it.",
-        "linkText": "See the Remplate website",
-        "imageAlt": "The Remplate window: the grid of templates, with search, category tabs and the Add template button."
+    "epk": {
+      "eyebrow": "Example",
+      "newTab": "(opens in a new tab)",
+      "h2": "An example: the electronic press kit",
+      "lead": "An EPK is the press kit of an artist or a small business, put online on a single page: introduction, photos, music or video to play, dates, contact. You send it as a plain link to a promoter, a journalist or a client, and it opens at once on a phone.",
+      "shale": {
+        "title": "Shale",
+        "type": "Website · EPK",
+        "summary": "The press kit of a Brussels folk quartet: bio, photos, music, video and dates on a single page.",
+        "linkText": "Open Shale’s EPK"
       },
-      "zonesTonales": {
-        "title": "Zones Tonales",
-        "type": "Product page · Interactive PDF",
-        "summary": "The product page and the cover of its PDF: a dark ground, a bold title and a rosette of circles that shows the harmony at a glance.",
-        "linkText": "See the Zones Tonales page",
-        "imageAlt": "Cover of the Tonal Zones PDF: bold white title on a dark ground, and a rosette of overlapping circles."
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "Website · EPK",
+        "summary": "The press kit of an Irish session duo: wooden flute, bodhrán, octave mandolin and banjo, with media kit, tech rider and booking.",
+        "linkText": "Open the Just Two Lads EPK"
       }
     },
     "cta": {

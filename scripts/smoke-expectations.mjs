@@ -122,7 +122,6 @@ const designH1 = {
   en: 'We design your identity.',
   nl: 'We ontwerpen uw identiteit.',
 }
-const designPrice = { fr: 'À\u00a0partir\u00a0de\u00a0600', en: 'From\u00a0600', nl: 'Vanaf\u00a0600' }
 expectations.push(
   ...['fr', 'en', 'nl'].map((l) =>
     ok(`/${l}/design`, {
@@ -131,19 +130,19 @@ expectations.push(
         `<title>${designTitle[l]}`,
         '/img/sheet/gaffer-affiche.webp',
         '/img/sheet/place-libre-affiche.webp',
-        '/img/remplate-app.webp',
-        '/products/remplate',
-        '/products/zones-tonales',
+        '/img/shale-epk.webp',
+        '/img/just-two-lads-epk.webp',
+        'https://epk.aubuscule.com/shale/',
+        'https://epk.aubuscule.com/just-two-lads/',
         menu[l][3],
         `rel="canonical" href="https://www.aubuscule.com/${l}/design"`,
         `hrefLang="nl" href="https://www.aubuscule.com/nl/design"`,
         '"provider":{"@id":"https://www.aubuscule.com/#organization"}',
-        designPrice[l],
         'Transversale',
       ],
       match: [new RegExp(`<h1[^>]*>${designH1[l].replace(/\./g, '\\.')}</h1>`), activeLink(`/${l}/design`)],
-      // Transversale is always shown as the four-route sheet. No sound offer, no Éric, no EPK site or link.
-      notMatch: [/<form/, /epk\.aubuscule\.com/i, /eric\.jpg|"employee"|Éric/, /\bEPK\b|clip|\bmix\b|mastering|audio|vid[eé]o|geluid/i, /gaffer-carte|place-libre-mark/],
+      // Transversale is always shown as the four-route sheet. The EPK example is the only place sound-adjacent words appear: no sound offer, no Éric, no EPK site of our own.
+      notMatch: [/<form/, /eric\.jpg|"employee"|Éric/, /clip|\bmix\b|mastering|audio|geluid/i, /gaffer-carte|place-libre-mark|remplate-app|Fabrice Alleman|fabrice-alleman|href="\/(fr|en|nl)\/products\//],
       count: [{ pattern: /class="dev-project-card"/g, n: 2 }, { pattern: /class="card design-offer-card"/g, n: 2 }, { pattern: /class="design-sheet-card"/g, n: 4 }, { pattern: /class="design-flow-step"/g, n: 5 }],
     }),
   ),
