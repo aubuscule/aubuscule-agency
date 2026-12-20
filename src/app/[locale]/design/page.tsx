@@ -5,7 +5,7 @@ import { DesignHero } from '@/components/design/DesignHero'
 import { DesignOffers } from '@/components/design/DesignOffers'
 import { DesignProcess } from '@/components/design/DesignProcess'
 import { DesignSheet } from '@/components/design/DesignSheet'
-import { DesignWork } from '@/components/design/DesignWork'
+import { DesignEpk } from '@/components/design/DesignEpk'
 import { Testimonials } from '@/components/design/Testimonials'
 import { DesignContact } from '@/components/design/DesignContact'
 
@@ -18,7 +18,7 @@ export default async function DesignPage({ params }: { params: Promise<{ locale:
         <DesignOffers />
         <DesignProcess />
         <DesignSheet />
-        <DesignWork />
+        <DesignEpk />
         <Testimonials />
         <DesignContact />
       </div>

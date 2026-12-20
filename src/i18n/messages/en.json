@@ -477,7 +477,7 @@
       "eyebrow": "Identity, logo, website",
       "h1": "We design your identity.",
       "sub": "A logo, colours, typefaces, a one-page site: <bold>we design how your project looks</bold>, so it holds up everywhere, from a business card to a screen. We work mostly for musicians and artists, though not only.",
-      "ctaWork": "See the work"
+      "ctaExample": "See an example"
     },
     "offers": {
       "eyebrow": "Offers",
@@ -579,23 +579,21 @@
         }
       }
     },
-    "work": {
-      "eyebrow": "Work",
-      "h2": "What we’ve designed",
-      "lead": "Products whose interface and website we designed, open to everyone.",
-      "remplate": {
-        "title": "Remplate",
-        "type": "Website and app · macOS",
-        "summary": "An app to install your own templates on a reMarkable tablet over Wi-Fi, without touching system files. We designed the app window and the website that presents it.",
-        "linkText": "See the Remplate website",
-        "imageAlt": "The Remplate window: the grid of templates, with search, category tabs and the Add template button."
+    "epk": {
+      "eyebrow": "Example",
+      "h2": "An example: the electronic press kit",
+      "lead": "An EPK is the press kit of an artist or a small business, put online on a single page: introduction, photos, music or video to play, dates, contact. You send it as a plain link to a promoter, a journalist or a client, and it opens at once on a phone.",
+      "shale": {
+        "title": "Shale",
+        "type": "One-page site · EPK",
+        "summary": "The press kit of a Brussels folk quartet: bio, photos, music, video and dates on a single page.",
+        "linkText": "Open Shale’s EPK"
       },
-      "zonesTonales": {
-        "title": "Zones Tonales",
-        "type": "Product page · Interactive PDF",
-        "summary": "The product page and the cover of its PDF: a dark ground, a bold title and a rosette of circles that shows the harmony at a glance.",
-        "linkText": "See the Zones Tonales page",
-        "imageAlt": "Cover of the Tonal Zones PDF: bold white title on a dark ground, and a rosette of overlapping circles."
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "One-page site · EPK",
+        "summary": "The press kit of an Irish session duo: wooden flute, bodhrán, octave mandolin and banjo, with media kit, tech rider and booking.",
+        "linkText": "Open the Just Two Lads EPK"
       }
     },
     "cta": {

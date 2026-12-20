@@ -477,7 +477,7 @@
       "eyebrow": "Identité, logo, site",
       "h1": "On dessine votre identité.",
       "sub": "Un logo, des couleurs, des typographies, un site d’une page : <bold>on dessine l’image de votre projet</bold>, pour qu’elle tienne partout, d’une carte de visite à un écran. On travaille surtout pour des musiciens et des artistes, pas seulement.",
-      "ctaWork": "Voir les réalisations"
+      "ctaExample": "Voir un exemple"
     },
     "offers": {
       "eyebrow": "Offres",
@@ -579,23 +579,21 @@
         }
       }
     },
-    "work": {
-      "eyebrow": "Réalisations",
-      "h2": "Ce qu’on a dessiné",
-      "lead": "Des produits dont on a dessiné l’interface et le site, ouverts à tous.",
-      "remplate": {
-        "title": "Remplate",
-        "type": "Site et application · macOS",
-        "summary": "Une application pour installer vos propres gabarits sur une tablette reMarkable en Wi-Fi, sans toucher aux fichiers système. On a dessiné la fenêtre de l’application et le site qui la présente.",
-        "linkText": "Voir le site de Remplate",
-        "imageAlt": "Fenêtre de Remplate : la grille des gabarits, avec la recherche, les onglets par catégorie et le bouton Add template."
+    "epk": {
+      "eyebrow": "Exemple",
+      "h2": "Un exemple : l’Electronic press kit",
+      "lead": "Un EPK est le dossier de presse d’un artiste ou d’une PME, mis en ligne sur une seule page : présentation, photos, extraits à écouter ou à voir, dates, contact. On l’envoie par un simple lien à un programmateur, un journaliste ou un client, et il s’ouvre tout de suite sur un téléphone.",
+      "shale": {
+        "title": "Shale",
+        "type": "Site d’une page · EPK",
+        "summary": "Le dossier de presse d’un quartet folk bruxellois : bio, photos, musique, vidéo et dates sur une seule page.",
+        "linkText": "Ouvrir l’EPK de Shale"
       },
-      "zonesTonales": {
-        "title": "Zones Tonales",
-        "type": "Page produit · PDF interactif",
-        "summary": "La page du produit et la couverture de son PDF : un fond sombre, un titre en gras et une rosace de cercles qui montre l’harmonie d’un coup d’œil.",
-        "linkText": "Voir la page de Zones Tonales",
-        "imageAlt": "Couverture du PDF Zones Tonales : titre en gras blanc sur fond sombre, et une rosace de cercles superposés."
+      "justTwoLads": {
+        "title": "Just Two Lads",
+        "type": "Site d’une page · EPK",
+        "summary": "Le dossier de presse d’un duo de musique irlandaise de session : flûte, bodhrán, mandoline octave et banjo, avec dossier média, fiche technique et booking.",
+        "linkText": "Ouvrir l’EPK de Just Two Lads"
       }
     },
     "cta": {

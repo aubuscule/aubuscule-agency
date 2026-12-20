@@ -62,14 +62,15 @@ test('i18n: /design', () => {
   for (const l of LOCALES) {
     const d = load(l).design
     assert.deepEqual(Object.keys(d.offers).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['identity', 'site'], l)
-    assert.deepEqual(Object.keys(d.work).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['remplate', 'zonesTonales'], l)
+    assert.deepEqual(Object.keys(d.epk).filter((k) => !['eyebrow', 'h2', 'lead'].includes(k)), ['shale', 'justTwoLads'], l)
+    assert.equal(d.work, undefined, l)
     assert.deepEqual(Object.keys(d.process.steps), ['s1', 's2', 's3', 's4', 's5'], l)
     assert.deepEqual(Object.keys(d.sheet.routes), ['trait', 'gaffer', 'placeLibre', 'strates'], l)
-    // Plus de collaborateur son, plus d'offre audio-vidéo : /design ne parle que d'image.
+    // Plus de collaborateur son ni d'offre audio-vidéo ; seule la section exemple EPK (design.epk) parle de musique.
     assert.equal(d.collaborator, undefined, l)
     assert.deepEqual(Object.keys(d.process.steps.s1), ['num', 'title', 'text', 'tag'], l)
     assert.doesNotMatch(
-      JSON.stringify(d) + JSON.stringify(load(l).home.pillars.design) + JSON.stringify(load(l).testimonials),
+      JSON.stringify({ ...d, epk: undefined }) + JSON.stringify(load(l).home.pillars.design) + JSON.stringify(load(l).testimonials),
       /\bEPK|clip|\bmix|mastering|audio|vid[eé]o|Éric|geluid|opname|epk\.aubuscule|studio/i,
       l,
     )

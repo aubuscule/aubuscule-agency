@@ -73,7 +73,7 @@ export default async function DesignLayout({
       addressCountry: 'BE',
     },
     provider: { '@id': `${SITE_URL}/#organization` },
-    knowsAbout: ['Visual Identity', 'Logo Design', 'One-Page Websites'],
+    knowsAbout: ['Visual Identity', 'Logo Design', 'One-Page Websites', 'Electronic Press Kits'],
   }
 
   return (
