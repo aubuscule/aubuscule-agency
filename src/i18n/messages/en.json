@@ -719,7 +719,7 @@
       }
     },
     "diagram": {
-      "alt": "An automation in the middle, connected to the team’s tools: email, spreadsheet, contact database, quotes, schedule and invoices.",
+      "alt": "An email comes in on the left, goes through the automation, then splits out to the team’s tools: quotes, invoices, schedule, contact database and spreadsheet.",
       "center": "Automation",
       "mail": "Email",
       "sheet": "Spreadsheet",

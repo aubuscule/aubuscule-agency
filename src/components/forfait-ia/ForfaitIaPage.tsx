@@ -28,26 +28,28 @@ const FAQ_KEYS = ['who', 'price', 'data', 'tools'] as const
 // paragraph (LCP 1.7 s throttled against 0.6 s on /dev): below 900 px the hero is simply shown.
 const HEAD_LINES = `(function(){var h=document.documentElement;h.setAttribute('data-motion','');h.setAttribute('data-type','service');h.classList.add('mo-js');if(matchMedia('(min-width:900px)').matches){h.classList.add('m-enter');setTimeout(function(){h.classList.add('m-enter-done')},700)}setTimeout(function(){h.classList.add('mo-safe')},2500)})()`
 
-// The steps' one still diagram (kit preset hub-tools, with its flow animation): the
-// automation in the middle, the team's usual kinds of tools around it. Generic glyphs, no brand.
+// The steps' one still diagram (kit layout lanes, with its flow animation): one mail in on the left,
+// the automation in the middle, the team's usual tools on the right. Generic glyphs, no brand.
 type T = ReturnType<typeof useTranslations<'forfaitIa'>>
 function diagramSpec(t: T) {
   return {
-    layout: 'hub',
+    layout: 'lanes',
+    curve: 'curve',
     ground: 'none',
-    // a light runs along each line, out of the automation and back; reduced motion holds one still
-    // (kit behaviour); flow overrides the kit's still for service pages (local patch in diagram.js), and phoneLoop keeps it moving under 640 px where the kit would hold it
+    // a light runs along each line, left to right: one flow in, through the automation, then split
+    // out to the tools; reduced motion holds one still (kit behaviour); flow overrides the kit's
+    // still for service pages (local patch in diagram.js) and phoneLoop keeps it moving under 640 px
     motion: { cycle: 3.4, flow: true },
     phoneLoop: true,
     alt: t('diagram.alt'),
-    center: { label: t('diagram.center'), icon: 'ui:bot' },
-    spokes: [
-      { label: t('diagram.mail'), icon: 'ui:mail' },
-      { label: t('diagram.sheet'), icon: 'ui:table' },
-      { label: t('diagram.contacts'), icon: 'ui:users' },
+    input: { label: t('diagram.mail'), icon: 'ui:mail' },
+    core: { label: t('diagram.center'), icon: 'ui:bot' },
+    lanes: [
       { label: t('diagram.quote'), icon: 'ui:file-text' },
-      { label: t('diagram.planning'), icon: 'ui:calendar' },
       { label: t('diagram.invoice'), icon: 'ui:receipt-euro' },
+      { label: t('diagram.planning'), icon: 'ui:calendar' },
+      { label: t('diagram.contacts'), icon: 'ui:users' },
+      { label: t('diagram.sheet'), icon: 'ui:table' },
     ],
   }
 }

@@ -719,7 +719,7 @@
       }
     },
     "diagram": {
-      "alt": "Une automatisation au centre, reliée aux outils de l’équipe : e-mails, tableur, base de contacts, devis, planning et factures.",
+      "alt": "Un e-mail entre à gauche, passe par l’automatisation, puis se répartit vers les outils de l’équipe : devis, factures, planning, base de contacts et tableur.",
       "center": "Automatisation",
       "mail": "E-mails",
       "sheet": "Tableur",

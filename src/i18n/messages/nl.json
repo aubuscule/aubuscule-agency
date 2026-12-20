@@ -719,7 +719,7 @@
       }
     },
     "diagram": {
-      "alt": "Een automatisering in het midden, verbonden met de tools van het team: e-mail, rekenblad, contactendatabase, offertes, planning en facturen.",
+      "alt": "Een e-mail komt links binnen, gaat door de automatisering en verdeelt zich dan over de tools van het team: offertes, facturen, planning, contactendatabase en rekenblad.",
       "center": "Automatisering",
       "mail": "E-mails",
       "sheet": "Rekenblad",
