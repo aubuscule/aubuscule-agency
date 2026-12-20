@@ -1,164 +1,186 @@
 import { useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import { ContactButton } from '@/components/shared/ContactButton'
+import { DotsPattern, useDotsId } from '@/components/shared/Dots'
 
 const PROJECT_KEYS = ['remplate', 'aubuscores', 'detour', 'einkPlanner', 'zonesTonales'] as const
 
+// Project visuals on a 240 x 130 board. Same language as the other illustrations (illustration.css): flat planes
+// in front, dotted zones behind or inside them, one accent. Decorative: the card text carries the meaning.
+function Visual240({ children }: { children: (dots: string) => React.ReactNode }) {
+  const d = useDotsId()
+  return (
+    <svg className="il" width="240" height="130" viewBox="0 0 240 130" aria-hidden="true" focusable="false">
+      <defs>
+        <DotsPattern id={d} />
+        <DotsPattern id={`${d}-wide`} pitch={8} r={1.1} />
+      </defs>
+      {children(d)}
+    </svg>
+  )
+}
+
 function AubuscoresVisual() {
   return (
-    <svg width="240" height="130" viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      {/* Dual Page Spread Background */}
-      <rect x="25" y="15" width="90" height="100" rx="2" fill="var(--surface)" stroke="var(--hairline)" strokeWidth="1" />
-      <rect x="125" y="15" width="90" height="100" rx="2" fill="var(--surface)" stroke="var(--hairline)" strokeWidth="1" />
-      {/* Spine divider */}
-      <line x1="120" y1="12" x2="120" y2="118" stroke="var(--ink-mute)" strokeWidth="1" strokeDasharray="3 3" />
-      {/* Staves Left */}
-      <line x1="35" y1="35" x2="105" y2="35" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      <line x1="35" y1="41" x2="105" y2="41" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      <line x1="35" y1="47" x2="105" y2="47" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      <line x1="35" y1="53" x2="105" y2="53" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      <line x1="35" y1="59" x2="105" y2="59" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      {/* Notes Left */}
-      <circle cx="48" cy="47" r="3" fill="var(--accent)" />
-      <line x1="51" y1="47" x2="51" y2="30" stroke="var(--accent)" strokeWidth="1.2" />
-      <circle cx="68" cy="41" r="3" fill="var(--accent)" />
-      <line x1="71" y1="41" x2="71" y2="26" stroke="var(--accent)" strokeWidth="1.2" />
-      <circle cx="88" cy="35" r="3" fill="var(--accent)" />
-      <line x1="91" y1="35" x2="91" y2="20" stroke="var(--accent)" strokeWidth="1.2" />
-      {/* Staves Right */}
-      <line x1="135" y1="35" x2="205" y2="35" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      <line x1="135" y1="41" x2="205" y2="41" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      <line x1="135" y1="47" x2="205" y2="47" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      <line x1="135" y1="53" x2="205" y2="53" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      <line x1="135" y1="59" x2="205" y2="59" stroke="var(--ink-soft)" strokeWidth="0.8" />
-      {/* Lower Staves Right */}
-      <line x1="135" y1="75" x2="205" y2="75" stroke="var(--hairline)" strokeWidth="0.8" />
-      <line x1="135" y1="81" x2="205" y2="81" stroke="var(--hairline)" strokeWidth="0.8" />
-      <line x1="135" y1="87" x2="205" y2="87" stroke="var(--hairline)" strokeWidth="0.8" />
-      {/* Pedal Indicator */}
-      <rect x="75" y="92" width="22" height="14" rx="2" fill="var(--accent)" />
-      <text x="86" y="102" fill="var(--accent-fg)" fontSize="7" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">PED</text>
-      <path d="M102 99 L114 99 M111 96 L114 99 L111 102" stroke="var(--accent)" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
+    <Visual240>
+      {(d) => (
+        <>
+          {/* a dotted mat under the open score: the spine shows through it */}
+          <rect className="il-zone" x="14" y="8" width="212" height="114" fill={`url(#${d})`} />
+          <rect className="il-sheet" x="24" y="16" width="90" height="98" rx="2" />
+          <rect className="il-sheet" x="126" y="16" width="90" height="98" rx="2" />
+          {[38, 44, 50, 56, 62].map((y) => (
+            <g key={y}>
+              <line className="il-line il-staff" x1="34" y1={y} x2="104" y2={y} />
+              <line className="il-line il-staff" x1="136" y1={y} x2="206" y2={y} />
+            </g>
+          ))}
+          {[84, 90, 96].map((y) => (
+            <line key={y} className="il-line il-staff" x1="136" y1={y} x2="206" y2={y} />
+          ))}
+          {[48, 68, 88].map((x, i) => (
+            <g key={x}>
+              <circle className="il-acc" cx={x} cy={50 - i * 6} r="3.2" />
+              <line className="il-stroke il-stem" x1={x + 3} y1={50 - i * 6} x2={x + 3} y2={34 - i * 6} />
+            </g>
+          ))}
+          <rect className="il-acc" x="62" y="90" width="26" height="14" rx="2" />
+          <text className="il-txt il-txt--inv" x="75" y="100" textAnchor="middle">PED</text>
+          <path className="il-stroke" d="M94 97 H120 M116 93.5 L120 97 L116 100.5" />
+        </>
+      )}
+    </Visual240>
   )
 }
 
 function RemplateVisual() {
   return (
-    <svg width="240" height="130" viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      {/* Laptop / Mac preview */}
-      <rect x="30" y="25" width="80" height="52" rx="3" fill="var(--surface)" stroke="var(--hairline)" strokeWidth="1.2" />
-      <line x1="22" y1="77" x2="118" y2="77" stroke="var(--ink-mute)" strokeWidth="2.5" strokeLinecap="round" />
-      {/* Terminal prompt on screen */}
-      <text x="36" y="40" fill="var(--accent)" fontSize="8" fontFamily="var(--font-jetbrains-mono)">ssh reMarkable</text>
-      <rect x="36" y="46" width="30" height="4" rx="1" fill="var(--hairline)" />
-      <rect x="36" y="54" width="48" height="4" rx="1" fill="var(--hairline)" />
-      {/* Wireless SSH arrow */}
-      <path d="M122 51 C132 45, 142 45, 152 51" stroke="var(--accent)" strokeWidth="1.5" strokeLinecap="round" strokeDasharray="2 3" />
-      <polygon points="152,51 146,48 147,54" fill="var(--accent)" />
-      {/* reMarkable tablet */}
-      <rect x="160" y="18" width="55" height="78" rx="3" fill="var(--surface)" stroke="var(--ink-soft)" strokeWidth="1.5" />
-      <rect x="166" y="24" width="43" height="66" rx="1" fill="color-mix(in srgb, var(--bg) 60%, transparent)" />
-      {/* Template grid on tablet */}
-      <circle cx="174" cy="34" r="1.5" fill="var(--accent)" />
-      <circle cx="184" cy="34" r="1.5" fill="var(--accent)" />
-      <circle cx="194" cy="34" r="1.5" fill="var(--accent)" />
-      <circle cx="174" cy="44" r="1.5" fill="var(--accent)" />
-      <circle cx="184" cy="44" r="1.5" fill="var(--accent)" />
-      <circle cx="194" cy="44" r="1.5" fill="var(--accent)" />
-      <circle cx="174" cy="54" r="1.5" fill="var(--accent)" />
-      <circle cx="184" cy="54" r="1.5" fill="var(--accent)" />
-      <circle cx="194" cy="54" r="1.5" fill="var(--accent)" />
-      <text x="187.5" y="106" fill="var(--ink-soft)" fontSize="8" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">reMarkable 2 & Pro</text>
-    </svg>
+    <Visual240>
+      {(d) => (
+        <>
+          {/* the Mac: screen, then its base */}
+          <rect className="il-sheet" x="22" y="26" width="92" height="56" rx="3" />
+          <rect className="il-tint" x="28" y="32" width="80" height="44" rx="1.5" />
+          <text className="il-txt il-txt--acc" x="34" y="45" style={{ fontSize: 7.5 }}>ssh reMarkable</text>
+          <line className="il-line" x1="34" y1="55" x2="62" y2="55" />
+          <line className="il-line" x1="34" y1="63" x2="86" y2="63" />
+          <rect className="il-base" x="12" y="82" width="112" height="5" rx="2.5" />
+          {/* the wireless link: a row of dots and an arrow head */}
+          {[0, 1, 2, 3].map((i) => (
+            <circle key={i} className="il-acc" cx={128 + i * 6.5} cy={54} r="1.5" />
+          ))}
+          <path className="il-stroke" d="M152 49.5 L156.5 54 L152 58.5" strokeWidth="1.6" />
+          {/* the tablet, its page of dots */}
+          <rect className="il-sheet" x="162" y="14" width="58" height="84" rx="4" />
+          <rect className="il-tint" x="168" y="20" width="46" height="72" rx="1.5" />
+          <rect className="il-zone" x="172" y="26" width="38" height="40" fill={`url(#${d}-wide)`} />
+          <line className="il-stroke" x1="172" y1="78" x2="194" y2="78" strokeWidth="2.4" />
+          <text className="il-txt" x="191" y="113" textAnchor="middle" style={{ fontSize: 8 }}>reMarkable 2 &amp; Pro</text>
+        </>
+      )}
+    </Visual240>
   )
 }
 
 function DetourVisual() {
+  const m = useDotsId()
   return (
-    <svg width="240" height="130" viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <svg className="il" width="240" height="130" viewBox="0 0 240 130" aria-hidden="true" focusable="false">
+      <rect className="il-sheet" x="14" y="10" width="212" height="110" rx="3" />
+      {/* a patch of ground, in dots, under the wordmark */}
+      <DetourGround id={`${m}-g`} />
       {/* The Detour mark: a map marker whose shadow is the Aubuscule crescent, drawn in halftone dots */}
       <svg x="38" y="25" width="80" height="80" viewBox="-4 0 100 100" fill="var(--accent)">
         <defs>
-          <mask id="dev-detour-hole">
+          <mask id={`${m}-hole`}>
             <rect x="-4" width="100" height="100" fill="#fff" />
             <circle cx="58" cy="36" r="7" fill="#000" />
           </mask>
-          <mask id="dev-detour-shadow">
+          <mask id={`${m}-shadow`}>
             <rect x="-4" width="100" height="100" fill="#000" />
             <circle cx="46" cy="52" r="34" fill="#fff" />
             <circle cx="58" cy="42" r="30" fill="#000" />
           </mask>
-          <pattern id="dev-detour-dots" width="4.4" height="4.4" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
+          <pattern id={`${m}-dots`} width="4.4" height="4.4" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
             <circle cx="2.2" cy="2.2" r="1.45" fill="var(--accent)" />
           </pattern>
         </defs>
-        <rect x="-4" width="100" height="100" fill="url(#dev-detour-dots)" mask="url(#dev-detour-shadow)" />
-        <path d="M58 84L76.88 45.19A21 21 0 1 0 39.12 45.19Z" mask="url(#dev-detour-hole)" />
+        <rect x="-4" width="100" height="100" fill={`url(#${m}-dots)`} mask={`url(#${m}-shadow)`} />
+        <path d="M58 84L76.88 45.19A21 21 0 1 0 39.12 45.19Z" mask={`url(#${m}-hole)`} />
       </svg>
       {/* Wordmark */}
-      <text x="116" y="76" fill="var(--ink)" fontSize="30" fontWeight="700" fontFamily="var(--font-space-grotesk)" letterSpacing="-0.5">Detour</text>
+      <text className="il-display" x="116" y="76" style={{ fontSize: 30, fontWeight: 700, letterSpacing: '-0.5px' }}>Detour</text>
     </svg>
+  )
+}
+
+function DetourGround({ id }: { id: string }) {
+  return (
+    <>
+      <defs>
+        <DotsPattern id={id} />
+      </defs>
+      <rect className="il-zone" x="130" y="92" width="88" height="20" fill={`url(#${id})`} />
+    </>
   )
 }
 
 function EinkPlannerVisual() {
   return (
-    <svg width="240" height="130" viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      {/* E-Ink Tablet Bezel */}
-      <rect x="40" y="12" width="160" height="106" rx="4" fill="var(--surface)" stroke="var(--ink-soft)" strokeWidth="1.5" />
-      {/* Left Sidebar Navigation Tabs */}
-      <rect x="40" y="12" width="24" height="106" rx="3" fill="color-mix(in srgb, var(--bg) 70%, transparent)" stroke="var(--hairline)" strokeWidth="0.8" />
-      <text x="52" y="28" fill="var(--ink)" fontSize="6" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">2026</text>
-      <text x="52" y="44" fill="var(--accent)" fontSize="6" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">OCT</text>
-      <text x="52" y="60" fill="var(--ink-soft)" fontSize="6" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">W42</text>
-      <text x="52" y="76" fill="var(--ink-soft)" fontSize="6" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">NOTE</text>
-      {/* Header bar with Day Title */}
-      <text x="74" y="30" fill="var(--ink)" fontSize="9" fontWeight="600" fontFamily="var(--font-space-grotesk)">Mercredi 21 Octobre</text>
-      <line x1="74" y1="36" x2="190" y2="36" stroke="var(--hairline)" strokeWidth="0.8" />
-      {/* Dot Grid Canvas */}
-      {[50, 64, 78, 92].map((y) => (
-        <g key={y}>
-          {[80, 95, 110, 125, 140, 155, 170, 185].map((x) => (
-            <circle key={x} cx={x} cy={y} r="0.8" fill="var(--ink-mute)" />
+    <Visual240>
+      {(d) => (
+        <>
+          <rect className="il-sheet" x="36" y="8" width="168" height="114" rx="4" />
+          <rect className="il-tint" x="37" y="9" width="26" height="112" rx="3" />
+          {[
+            ['2026', 'il-txt', 28],
+            ['OCT', 'il-txt il-txt--acc', 44],
+            ['W42', 'il-txt', 60],
+            ['NOTE', 'il-txt', 76],
+          ].map(([t, c, y]) => (
+            <text key={t} className={c as string} x="50" y={y as number} textAnchor="middle" style={{ fontSize: 6 }}>{t}</text>
           ))}
-        </g>
-      ))}
-      {/* Hyperlink mesh indicator */}
-      <path d="M150 96 L186 96 M180 93 L186 96 L180 99" stroke="var(--accent)" strokeWidth="1" strokeLinecap="round" />
-      <text x="145" y="98" fill="var(--accent)" fontSize="6.5" fontFamily="var(--font-jetbrains-mono)" textAnchor="end">LINK MESH</text>
-    </svg>
+          <text className="il-display" x="74" y="30" style={{ fontSize: 9 }}>Mercredi 21 Octobre</text>
+          <line className="il-line" x1="74" y1="37" x2="192" y2="37" style={{ strokeWidth: 1 }} />
+          {/* the dot grid of the page */}
+          <rect className="il-zone" x="74" y="44" width="118" height="46" fill={`url(#${d}-wide)`} />
+          <path className="il-stroke" d="M150 104 H186 M180 100.5 L186 104 L180 107.5" strokeWidth="1.5" />
+          <text className="il-txt il-txt--acc" x="144" y="106.5" textAnchor="end">LINK MESH</text>
+        </>
+      )}
+    </Visual240>
   )
 }
 
 function HarmonyVisual() {
   return (
-    <svg width="240" height="130" viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      {/* Chromatic Circle & Harmonic Sectors */}
-      <circle cx="120" cy="65" r="48" stroke="var(--hairline)" strokeWidth="1.2" />
-      <circle cx="120" cy="65" r="24" stroke="var(--hairline-soft)" strokeWidth="0.8" />
-      {/* Tonal Axis */}
-      <line x1="120" y1="12" x2="120" y2="118" stroke="var(--hairline)" strokeWidth="0.8" strokeDasharray="2 2" />
-      <line x1="67" y1="65" x2="173" y2="65" stroke="var(--hairline)" strokeWidth="0.8" strokeDasharray="2 2" />
-      {/* Chord Matrix Sectors */}
-      {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle) => {
-        const rad = (angle * Math.PI) / 180
-        const x = 120 + 48 * Math.cos(rad)
-        const y = 65 + 48 * Math.sin(rad)
-        return (
-          <circle
-            key={angle}
-            cx={x}
-            cy={y}
-            r={angle % 90 === 0 ? '3.5' : '2'}
-            fill={angle % 90 === 0 ? 'var(--accent)' : 'var(--ink-soft)'}
-          />
-        )
-      })}
-      {/* Major / Minor Triangle Modulation Vector */}
-      <polygon points="120,25 156,85 84,85" stroke="var(--accent)" strokeWidth="1.5" fill="var(--accent)" fillOpacity="0.08" />
-      <text x="120" y="69" fill="var(--ink)" fontSize="8" fontWeight="600" fontFamily="var(--font-jetbrains-mono)" textAnchor="middle">I - IV - V</text>
-    </svg>
+    <Visual240>
+      {(d) => (
+        <>
+          {/* the zones: a dotted ring around a flat disc */}
+          <circle className="il-zone" cx="120" cy="65" r="55" fill={`url(#${d})`} />
+          <circle className="il-sheet" cx="120" cy="65" r="40" />
+          {/* the twelve notes sit in the ring */}
+          {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle) => {
+            const rad = (angle * Math.PI) / 180
+            const main = angle % 90 === 0
+            return (
+              <circle
+                key={angle}
+                className={main ? 'il-acc' : 'il-ink'}
+                cx={120 + 47.5 * Math.cos(rad)}
+                cy={65 + 47.5 * Math.sin(rad)}
+                r={main ? 3.6 : 2}
+                style={main ? undefined : { fillOpacity: 0.7 }}
+              />
+            )
+          })}
+          {/* the chord: I - IV - V */}
+          <polygon className="il-acc" points="120,31 149,77 91,77" style={{ fillOpacity: 0.14, stroke: 'var(--accent)', strokeWidth: 1.5, strokeLinejoin: 'round' }} />
+          <text className="il-txt" x="120" y="95" textAnchor="middle" style={{ fontWeight: 600 }}>I - IV - V</text>
+        </>
+      )}
+    </Visual240>
   )
 }
 

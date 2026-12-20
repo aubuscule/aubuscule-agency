@@ -70,7 +70,8 @@ Letter-spacing: `-0.02em` to `-0.03em` on display type; `+0.1em` to `+0.22em` on
 
 **Button — Primary**
 ```css
-background: var(--accent); /* #3c296d light, #bb9af7 dark */
+background: var(--brand-flow) 0% 50% / 200% 100% repeat-x; /* accent -> --hero-accent-2 -> accent, as the mark's ink */
+animation: brand-flow 8s linear infinite;                 /* none under prefers-reduced-motion */
 color: var(--accent-fg);   /* #ffffff light, #1a1b26 dark */
 font: 500 15px 'Space Grotesk';
 padding: 14px 24px;
@@ -191,12 +192,13 @@ No Level 2 (modals, dropdowns) defined yet. Separation is handled by hairline bo
 - Write copy in the first person plural ("on" / "we" / "wij"); only `/automation-ai` keeps the singular ("je" / "I" / "ik")
 
 **Don't:**
-- No gradient backgrounds, gradient text, or glow effects. Two exceptions, on the home page only: the animated gradient ink of the eclipse mark and the starfield background
+- **Never modify or cover the brand mark.** The eclipse mark is `src/components/shared/Mark.tsx`, used exactly as is: no edited copy, no change to its geometry, dot pattern, masks or colours, no circles, construction lines, shapes or text over it, no crop or tilt. Only the `inkColor` prop may change its ink. `/design` shows the same standard mark as `/` and `/dev`
+- No gradient backgrounds, gradient text, or glow effects. Exceptions: the animated gradient ink of the eclipse mark (`--hero-accent-1` to `--hero-accent-2` and back, 8 s), the same ink on the solid buttons (`.btn-primary`, `.nav-cta`, `.fia .btn--primary`, `.app-card-btn`, via `--brand-flow`; secondary and outlined buttons stay flat; still under `prefers-reduced-motion`), and the home page starfield
 - No emoji anywhere in UI
 - No deep shadows (`box-shadow` must stay ≤ `0 1px 3px`)
 - No Inter, Roboto, Arial, or system-ui as fallback UI font
 - No coloured accent other than `--accent` without explicit decision
-- No decorative SVG illustrations; use the mark or placeholder slots
+- No decorative SVG illustrations beyond the shared illustration language (flat planes and dotted zones, `src/styles/illustration.css`, `src/components/shared/Dots.tsx`); the brand mark itself is never part of an illustration's drawing, only the standard `Mark` component
 
 **Confidence: HIGH**
 
@@ -227,13 +229,13 @@ Desktop-first at 1120px, with breakpoints in `src/styles/responsive.css` and the
 - Eclipse mark (trame treatment, dotScale 0.45): ink = `var(--accent)` in nav/hero
 
 **Reject / Avoid:**
-- Gradient backgrounds or `background: linear-gradient(…)` anywhere (except the home page mark and starfield)
+- Gradient backgrounds or `background: linear-gradient(…)` anywhere (except the brand mark's ink, the solid buttons' `--brand-flow` and the home page starfield)
 - Emojis as UI decoration
 - `border-radius > 4px` on any non-circular element
 - `font-family: Inter`, Roboto, or system-ui
 - "AI slop" card patterns: left accent border + icon + stat number + label stacked
 - Multi-level drop shadows or `filter: drop-shadow`
-- Decorative SVG shapes; use the eclipse mark component only
+- Decorative SVG shapes beyond the shared illustration language; the eclipse mark is the `Mark` component, unmodified and never covered
 
 **Confidence: HIGH** *(rules directly observable in source)*
 

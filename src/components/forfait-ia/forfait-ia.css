@@ -109,7 +109,8 @@ html:has(main.fia) {
 }
 
 .fia .btn--primary {
-  background: var(--accent);
+  background: var(--brand-flow) 0% 50% / 200% 100% repeat-x;
+  animation: brand-flow 8s linear infinite;
   color: var(--accent-fg);
 }
 
@@ -148,30 +149,25 @@ html:has(main.fia) {
   position: relative;
 }
 
-/* hero illustration: two rack units drawn in the site's accent ink, then the referral */
+/* hero illustration: two rack units, flat planes and dotted zones (illustration.css), then the referral */
 .fia-rack {
   margin: 0;
-  color: var(--accent-fg);
 }
 .rk {
   display: block;
   width: 100%;
   height: auto;
 }
-.rk-panel { fill: var(--accent); }
-.rk-ear { fill: color-mix(in srgb, var(--accent-fg) 10%, var(--accent)); }
-.rk-line { fill: none; stroke: var(--accent-fg); stroke-width: 1.4; stroke-opacity: 0.7; }
-.rk-jack { fill: none; stroke: var(--accent-fg); stroke-width: 1.6; }
-.rk-hole { fill: color-mix(in srgb, #000 28%, var(--accent)); }
-.rk-rule { stroke: var(--accent-fg); stroke-opacity: 0.35; stroke-width: 1; stroke-dasharray: 2 5; }
-.rk-txt { fill: var(--accent-fg); font: 500 11px/1 var(--font-jetbrains-mono), 'JetBrains Mono', monospace; letter-spacing: 0.18em; }
-.rk-cable { fill: none; stroke: var(--accent-fg); stroke-width: 5; stroke-linecap: round; }
-.rk-plug { fill: var(--accent-fg); }
-.rk-slot { fill: color-mix(in srgb, #000 28%, var(--accent)); stroke: var(--accent-fg); stroke-opacity: 0.5; stroke-width: 1.2; }
-.rk-lever { fill: color-mix(in srgb, var(--accent-fg) 40%, var(--accent)); }
-.rk-lever--on { fill: var(--accent-fg); }
-.rk-led { fill: none; stroke: var(--accent-fg); stroke-opacity: 0.6; stroke-width: 1.4; }
-.rk-led--on { fill: var(--accent-fg); stroke-opacity: 1; }
+.rk-screw { fill: none; stroke: var(--ink-faint); stroke-width: 1.2; }
+.rk-jack { fill: var(--surface); stroke: var(--ink-faint); stroke-width: 1.4; }
+.rk-jack--live { stroke: var(--accent); stroke-width: 2; }
+.rk-hole { fill: var(--bg); stroke: var(--ink-faint); stroke-width: 1; }
+.rk-txt { fill: var(--ink-mute); font: 500 11px/1 var(--font-jetbrains-mono), 'JetBrains Mono', monospace; letter-spacing: 0.18em; }
+.rk-cable { fill: none; stroke: var(--accent); stroke-width: 4.5; stroke-linecap: round; }
+.rk-lever { fill: var(--ink-faint); }
+.rk-lever--on { fill: var(--accent); }
+.rk-led { fill: none; stroke: var(--ink-faint); stroke-width: 1.4; }
+.rk-led--on { fill: var(--accent); stroke: var(--accent); }
 .fia-referral {
   margin: var(--sp-5) 0 0;
   display: flex;

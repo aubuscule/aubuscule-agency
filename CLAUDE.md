@@ -44,7 +44,8 @@ See `DESIGN.md` for the full token reference. Hard rules:
 - Accent: `var(--accent)` from `src/styles/tokens.css` (`#3c296d` light, `#bb9af7` dark) / `var(--accent-fg)` (`#ffffff` light, `#1a1b26` dark)
 - `border-radius: 2px` on buttons, `3px` on cards — never pill-shaped
 - `box-shadow: 0 1px 3px rgba(0,0,0,.07)` max — no heavier shadows
-- No gradients (except the home page mark and starfield), no emoji in UI, no coloured accents other than `--accent`
+- **The brand mark is never modified.** `src/components/shared/Mark.tsx` (the eclipse: crescent + halftone) is used as is, wherever the mark appears. No edited copy, no change to its geometry, dots, masks or colours, no circles, construction lines, shapes or text laid over it, no crop, tilt or recolour outside the `inkColor` prop. In an illustration, draw the mark only by rendering `Mark`; never redraw it. To show it larger or elsewhere, render `Mark` unchanged
+- No gradients (except the brand mark's ink, the home page starfield, and the solid buttons, which wear the mark's animated ink: `--brand-flow` in `tokens.css`, `@keyframes brand-flow` in `shared.css`; stills under `prefers-reduced-motion`), no emoji in UI, no coloured accents other than `--accent`
 - Copy is written in the first person plural ("on" / "we" / "wij"), kept in fr, en and nl. The one exception is `/automation-ai` (Forfait IA), which stays in the first person singular ("je" / "I" / "ik")
 
 ## Screenshots

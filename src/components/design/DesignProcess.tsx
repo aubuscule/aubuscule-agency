@@ -1,143 +1,151 @@
 import { useTranslations } from 'next-intl'
+import { DotsPattern, useDotsId } from '@/components/shared/Dots'
 
 const STEP_KEYS = ['s1', 's2', 's3', 's4', 's5'] as const
 type StepKey = (typeof STEP_KEYS)[number]
 
-// One small line drawing per step, all on a 160 x 100 board. Strokes and fills read the theme tokens
-// (classes in design.css), so the drawings follow the light and dark themes. Decorative: the text carries the meaning.
+// One drawing per step on a 200 x 100 board. Same language everywhere: flat planes in front, dotted zones behind
+// or inside them (the halftone of the Aubuscule mark), one accent element per drawing. Colours come from the
+// theme tokens (illustration.css), so light and dark both work. Decorative: the text carries the meaning.
 
-// 1. What exists: a fan of old documents, one kept, one crossed out.
+function Board({ children }: { children: (id: string) => React.ReactNode }) {
+  const id = useDotsId()
+  return (
+    <svg className="il" viewBox="0 0 200 100" aria-hidden="true" focusable="false">
+      <defs>
+        <DotsPattern id={id} />
+        <DotsPattern id={`${id}-inv`} variant="inv" />
+      </defs>
+      {children(id)}
+    </svg>
+  )
+}
+
+// 1. What exists: a pile of documents. The oldest recede into dots, one is kept.
 function ExistingArt() {
   return (
-    <>
-      <g transform="rotate(-8 56 54)">
-        <rect className="fl-paper" x="30" y="20" width="52" height="62" rx="2" />
-        <line className="fl-faint" x1="38" y1="34" x2="72" y2="34" />
-        <line className="fl-faint" x1="38" y1="42" x2="66" y2="42" />
-        <path className="fl-cross" d="M42 52 L70 74 M70 52 L42 74" />
-      </g>
-      <g transform="rotate(7 108 52)">
-        <rect className="fl-paper" x="82" y="18" width="52" height="64" rx="2" />
-        <circle className="fl-dot" cx="98" cy="34" r="6" />
-        <line className="fl-faint" x1="90" y1="50" x2="124" y2="50" />
-        <line className="fl-faint" x1="90" y1="58" x2="116" y2="58" />
-        <line className="fl-faint" x1="90" y1="66" x2="120" y2="66" />
-      </g>
-      <rect className="fl-paper fl-keep" x="54" y="30" width="52" height="60" rx="2" />
-      <rect className="fl-soft" x="62" y="40" width="20" height="14" rx="1" />
-      <line className="fl-faint" x1="62" y1="64" x2="96" y2="64" />
-      <line className="fl-faint" x1="62" y1="72" x2="86" y2="72" />
-      <circle className="fl-badge" cx="106" cy="30" r="9" />
-      <path className="fl-badge-mark" d="M101.5 30 L105 33.5 L111 26.5" />
-    </>
+    <Board>
+      {(d) => (
+        <>
+          <rect className="il-sheet" x="50" y="7" width="56" height="70" rx="2" />
+          <rect className="il-zone" x="51" y="8" width="54" height="68" rx="1.5" fill={`url(#${d})`} />
+          <rect className="il-sheet il-ground" x="72" y="15" width="56" height="70" rx="2" />
+          <line className="il-line" x1="77" y1="30" x2="88" y2="30" />
+          <line className="il-line" x1="77" y1="38" x2="85" y2="38" />
+          <rect className="il-sheet il-sheet--acc" x="94" y="23" width="56" height="70" rx="2" />
+          <circle className="il-acc" cx="116" cy="45" r="9" />
+          <line className="il-line" x1="102" y1="67" x2="142" y2="67" />
+          <line className="il-line" x1="102" y1="75" x2="129" y2="75" />
+          <circle className="il-acc" cx="150" cy="23" r="8.5" />
+          <path className="il-stroke il-stroke--inv" d="M145.5 23.2 L148.6 26.3 L154.5 19.7" />
+        </>
+      )}
+    </Board>
   )
 }
 
-// 2. The conversation: two bubbles, and references we like or cannot stand.
+// 2. The conversation: a question and an answer, over what is left unsaid.
 function InterviewArt() {
   return (
-    <>
-      <path className="fl-paper" d="M16 14 H80 a3 3 0 0 1 3 3 V40 a3 3 0 0 1 -3 3 H36 L26 53 V43 H16 a3 3 0 0 1 -3 -3 V17 a3 3 0 0 1 3 -3 Z" />
-      <line className="fl-faint" x1="22" y1="23" x2="72" y2="23" />
-      <line className="fl-faint" x1="22" y1="31" x2="62" y2="31" />
-      <path className="fl-bubble" d="M80 36 H144 a3 3 0 0 1 3 3 V60 a3 3 0 0 1 -3 3 H134 V73 L124 63 H80 a3 3 0 0 1 -3 -3 V39 a3 3 0 0 1 3 -3 Z" />
-      <text className="fl-glyph" x="112" y="55" textAnchor="middle">?</text>
-      {[22, 56, 90].map((x, i) => (
-        <g key={x}>
-          <rect className="fl-paper" x={x} y="72" width="32" height="20" rx="2" />
-          {i === 1 ? (
-            <path className="fl-cross" d="M66 78 L78 86 M78 78 L66 86" />
-          ) : (
-            <path className="fl-tick" d={`M${x + 10} 82 L${x + 14} 86 L${x + 22} 77`} />
-          )}
-        </g>
-      ))}
-    </>
+    <Board>
+      {(d) => (
+        <>
+          <rect className="il-zone" x="128" y="8" width="62" height="36" fill={`url(#${d})`} />
+          <rect className="il-zone" x="10" y="58" width="62" height="34" fill={`url(#${d})`} />
+          <path className="il-sheet" d="M24 14 H108 a3 3 0 0 1 3 3 V44 a3 3 0 0 1 -3 3 H46 L34 58 V47 H24 a3 3 0 0 1 -3 -3 V17 a3 3 0 0 1 3 -3 Z" />
+          <line className="il-line" x1="32" y1="26" x2="98" y2="26" />
+          <line className="il-line" x1="32" y1="35" x2="82" y2="35" />
+          <path className="il-acc" d="M92 44 H176 a3 3 0 0 1 3 3 V74 a3 3 0 0 1 -3 3 H166 V89 L154 77 H92 a3 3 0 0 1 -3 -3 V47 a3 3 0 0 1 3 -3 Z" />
+          <text className="il-txt il-txt--inv" x="134" y="68" textAnchor="middle" style={{ fontSize: 24 }}>?</text>
+        </>
+      )}
+    </Board>
   )
 }
 
-// 3. Three routes: the same board, three different marks.
+// 3. Three routes: three cards on one ground. A flat shape, a dotted one, and the two together.
 function RoutesArt() {
   return (
-    <>
-      {[12, 60, 108].map((x) => (
-        <rect key={x} className="fl-paper" x={x} y="16" width="40" height="68" rx="2" />
-      ))}
-      {/* a bar through a word */}
-      <line className="fl-faint" x1="20" y1="64" x2="44" y2="64" />
-      <line className="fl-faint" x1="20" y1="72" x2="38" y2="72" />
-      <path className="fl-stroke-acc" d="M18 40 L46 30" />
-      {/* stacked bands */}
-      <rect className="fl-dot" x="68" y="28" width="24" height="6" />
-      <rect className="fl-soft" x="68" y="38" width="24" height="6" />
-      <rect className="fl-soft" x="68" y="48" width="24" height="6" />
-      <line className="fl-faint" x1="68" y1="64" x2="92" y2="64" />
-      <line className="fl-faint" x1="68" y1="72" x2="86" y2="72" />
-      {/* dots around a gap */}
-      {[0, 60, 120, 180, 240, 300].map((a) => {
-        const r = (a * Math.PI) / 180
-        return <circle key={a} className={a === 0 ? 'fl-dot' : 'fl-soft'} cx={128 + 11 * Math.cos(r)} cy={42 + 11 * Math.sin(r)} r="4" />
-      })}
-      <line className="fl-faint" x1="116" y1="64" x2="140" y2="64" />
-      <line className="fl-faint" x1="116" y1="72" x2="134" y2="72" />
-    </>
+    <Board>
+      {(d) => (
+        <>
+          <rect className="il-ground" x="8" y="8" width="184" height="84" rx="3" />
+          {[15, 75, 135].map((x) => (
+            <rect key={x} className="il-sheet" x={x} y="17" width="50" height="66" rx="2" />
+          ))}
+          {/* 1: flat */}
+          <circle className="il-acc" cx="40" cy="42" r="14" />
+          {/* 2: dotted */}
+          <circle className="il-zone" cx="100" cy="42" r="14" fill={`url(#${d})`} />
+          <circle className="il-stroke" cx="100" cy="42" r="14" strokeWidth="1.2" />
+          {/* 3: flat in front of dotted */}
+          <circle className="il-zone" cx="165" cy="45" r="15" fill={`url(#${d})`} />
+          <circle className="il-acc" cx="157" cy="37" r="9" />
+          {[40, 100, 160].map((c) => (
+            <g key={c}>
+            <line className="il-line" x1={c - 15} y1="67" x2={c + 15} y2="67" />
+            <line className="il-line" x1={c - 15} y1="74" x2={c + 4} y2="74" />
+            </g>
+          ))}
+        </>
+      )}
+    </Board>
   )
 }
 
-// 4. One route pushed further: the chosen board and a grid of its uses.
+// 4. One route pushed further: the mark, its palette, its typeface.
 function DeepenArt() {
   return (
-    <>
-      <rect className="fl-paper fl-keep" x="12" y="14" width="62" height="72" rx="2" />
-      {[0, 60, 120, 180, 240, 300].map((a) => {
-        const r = (a * Math.PI) / 180
-        return <circle key={a} className={a % 120 === 0 ? 'fl-dot' : 'fl-soft'} cx={43 + 15 * Math.cos(r)} cy={42 + 15 * Math.sin(r)} r="6" />
-      })}
-      <line className="fl-faint" x1="22" y1="68" x2="64" y2="68" />
-      <line className="fl-faint" x1="22" y1="76" x2="52" y2="76" />
-      <path className="fl-arrow" d="M80 50 H96 M91 45 L96 50 L91 55" />
-      {[0, 1, 2, 3].map((i) => {
-        const x = 104 + (i % 2) * 26
-        const y = 18 + Math.floor(i / 2) * 36
-        return (
-          <g key={i}>
-            <rect className={i === 3 ? 'fl-fill-acc' : 'fl-paper'} x={x} y={y} width="22" height="30" rx="2" />
-            <circle className={i === 3 ? 'fl-dot-inv' : i === 1 ? 'fl-dot' : 'fl-soft'} cx={x + 11} cy={y + 12} r={i === 2 ? 4 : 6} />
-            <line className={i === 3 ? 'fl-line-inv' : 'fl-faint'} x1={x + 5} y1={y + 23} x2={x + 17} y2={y + 23} />
-          </g>
-        )
-      })}
-    </>
+    <Board>
+      {(d) => (
+        <>
+          <rect className="il-acc" x="14" y="12" width="68" height="76" rx="2" />
+          <circle fill={`url(#${d}-inv)`} cx="48" cy="46" r="26" />
+          <circle className="il-acc" cx="48" cy="46" r="17" />
+          <circle className="il-inv" cx="48" cy="46" r="9" />
+          <line className="il-line il-line--inv" x1="26" y1="78" x2="52" y2="78" />
+
+          <rect className="il-ground" x="92" y="12" width="94" height="76" rx="2" />
+          <rect className="il-acc" x="100" y="20" width="22" height="22" rx="1.5" />
+          <rect className="il-ink" x="127" y="20" width="22" height="22" rx="1.5" />
+          <rect className="il-sheet" x="154" y="20" width="22" height="22" rx="1.5" />
+          <rect className="il-zone" x="155" y="21" width="20" height="20" fill={`url(#${d})`} />
+          <text className="il-display" x="100" y="78" style={{ fontSize: 28 }}>Aa</text>
+          <line className="il-line" x1="142" y1="58" x2="178" y2="58" />
+          <line className="il-line" x1="142" y1="67" x2="170" y2="67" />
+          <line className="il-line" x1="142" y1="76" x2="176" y2="76" />
+        </>
+      )}
+    </Board>
   )
 }
 
-// 5. Everywhere: the mark in the middle, its uses around it.
+// 5. Everywhere: one identity on the web, on a phone, on paper, over a dotted halo.
 function EverywhereArt() {
   return (
-    <>
-      <path className="fl-link" d="M68 40 L44 28 M92 40 L116 28 M68 60 L44 72 M92 60 L116 72" />
-      <rect className="fl-paper fl-keep" x="62" y="34" width="36" height="32" rx="2" />
-      <circle className="fl-dot" cx="80" cy="50" r="9" />
-      {/* business card */}
-      <rect className="fl-paper" x="12" y="14" width="40" height="26" rx="2" />
-      <circle className="fl-dot" cx="21" cy="23" r="3.5" />
-      <line className="fl-faint" x1="18" y1="32" x2="44" y2="32" />
-      {/* browser window */}
-      <rect className="fl-paper" x="108" y="12" width="42" height="32" rx="2" />
-      <line className="fl-faint" x1="108" y1="19" x2="150" y2="19" />
-      <rect className="fl-soft" x="113" y="24" width="18" height="14" rx="1" />
-      <line className="fl-faint" x1="135" y1="28" x2="145" y2="28" />
-      <line className="fl-faint" x1="135" y1="34" x2="143" y2="34" />
-      {/* phone */}
-      <rect className="fl-paper" x="22" y="58" width="22" height="36" rx="3" />
-      <circle className="fl-dot" cx="33" cy="70" r="4" />
-      <line className="fl-faint" x1="27" y1="82" x2="39" y2="82" />
-      {/* letterhead */}
-      <rect className="fl-paper" x="114" y="56" width="30" height="38" rx="2" />
-      <circle className="fl-dot" cx="122" cy="64" r="3" />
-      <line className="fl-faint" x1="120" y1="76" x2="138" y2="76" />
-      <line className="fl-faint" x1="120" y1="82" x2="134" y2="82" />
-    </>
+    <Board>
+      {(d) => (
+        <>
+          <circle className="il-zone" cx="100" cy="50" r="46" fill={`url(#${d})`} />
+          {/* browser */}
+          <rect className="il-sheet" x="62" y="18" width="80" height="48" rx="2" />
+          <line className="il-line" x1="62" y1="27" x2="142" y2="27" style={{ strokeWidth: 1 }} />
+          <circle className="il-acc" cx="79" cy="45" r="7" />
+          <line className="il-line" x1="92" y1="41" x2="130" y2="41" />
+          <line className="il-line" x1="92" y1="49" x2="122" y2="49" />
+          <line className="il-line" x1="92" y1="57" x2="126" y2="57" />
+          {/* phone */}
+          <rect className="il-sheet il-sheet--acc" x="130" y="40" width="28" height="52" rx="4" />
+          <circle className="il-acc" cx="144" cy="56" r="5" />
+          <line className="il-line" x1="137" y1="70" x2="151" y2="70" />
+          <line className="il-line" x1="137" y1="77" x2="147" y2="77" />
+          {/* business card */}
+          <rect className="il-acc" x="40" y="62" width="54" height="30" rx="2" />
+          <circle className="il-inv" cx="52" cy="72" r="4.5" />
+          <line className="il-line il-line--inv" x1="48" y1="83" x2="82" y2="83" />
+        </>
+      )}
+    </Board>
   )
 }
 
@@ -173,9 +181,7 @@ export function DesignProcess() {
                 {t(`steps.${key}.num`)}
               </span>
               <div className="design-flow-visual">
-                <svg viewBox="0 0 160 100" aria-hidden="true" focusable="false">
-                  <Art />
-                </svg>
+                <Art />
               </div>
               <div className="design-flow-body">
                 <p className="label design-flow-tag">{t(`steps.${key}.tag`)}</p>

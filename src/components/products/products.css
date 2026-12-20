@@ -125,7 +125,8 @@
   font-size: 14px;
   font-weight: 500;
   color: var(--accent-fg);
-  background: var(--accent);
+  background: var(--brand-flow) 0% 50% / 200% 100% repeat-x;
+  animation: brand-flow 8s linear infinite;
   text-decoration: none;
   padding: var(--sp-3) var(--sp-5);
   border-radius: 2px;

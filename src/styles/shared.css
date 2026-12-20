@@ -70,9 +70,16 @@
   line-height: 1;
 }
 
+/* Solid buttons wear the animated ink of the brand mark: --hero-accent-1 to --hero-accent-2 and back, 8 s, seamless loop. */
+@keyframes brand-flow {
+  from { background-position: 200% 50%; }
+  to { background-position: 0% 50%; }
+}
+
 .btn-primary {
   color: var(--accent-fg);
-  background: var(--accent);
+  background: var(--brand-flow) 0% 50% / 200% 100% repeat-x;
+  animation: brand-flow 8s linear infinite;
   border: none;
 }
 .btn-primary:hover { opacity: 0.85; }

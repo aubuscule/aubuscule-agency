@@ -2,21 +2,6 @@ import { useTranslations } from 'next-intl'
 import { ContactButton } from '@/components/shared/ContactButton'
 import { Mark } from '@/components/shared/Mark'
 
-// The eclipse mark drawn over the three circles it is cut from: the pillar shows its own construction.
-function MarkConstruction() {
-  return (
-    <svg viewBox="0 0 100 100" className="design-construction" aria-hidden="true" focusable="false" style={{ overflow: 'visible' }}>
-      <circle cx="50" cy="51" r="29" />
-      <circle cx="63" cy="39" r="29" />
-      <circle cx="57" cy="47" r="35" />
-      <circle cx="50" cy="51" r="30" />
-      <circle className="design-construction-centre" cx="50" cy="51" r="0.8" />
-      <circle className="design-construction-centre" cx="63" cy="39" r="0.8" />
-      <circle className="design-construction-centre" cx="57" cy="47" r="0.8" />
-    </svg>
-  )
-}
-
 export function DesignHero() {
   const t = useTranslations('design.hero')
 
@@ -41,11 +26,17 @@ export function DesignHero() {
           <ContactButton variant="secondary" />
         </div>
       </div>
-      <div className="design-hero-visual" aria-hidden="true">
-        <div className="design-hero-figure">
-          <Mark idPrefix="design-h" />
-          <MarkConstruction />
-        </div>
+      {/* The standard brand mark, exactly as on / and /dev: never modified, never covered (see CLAUDE.md). */}
+      <div className="dev-hero-visual" aria-hidden="true">
+        <Mark idPrefix="design-h" className="dev-hero-svg" inkColor="url(#designHeroMarkGradient)">
+          <linearGradient id="designHeroMarkGradient" x1="0" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+            <stop offset="0%" stopColor="var(--hero-accent-1)" />
+            <stop offset="50%" stopColor="var(--hero-accent-2)" />
+            <stop offset="100%" stopColor="var(--hero-accent-1)" />
+            <animate attributeName="x1" values="0; 200" dur="8s" repeatCount="indefinite" />
+            <animate attributeName="x2" values="200; 400" dur="8s" repeatCount="indefinite" />
+          </linearGradient>
+        </Mark>
       </div>
     </section>
   )
