@@ -285,6 +285,8 @@
   border-top: 1px solid var(--hairline);
 }
 
+.dev-project-footer--links { justify-content: flex-start; column-gap: var(--sp-6); }
+
 .dev-project-note {
   font-size: 13px;
   line-height: 1.5;

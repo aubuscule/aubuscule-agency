@@ -2,7 +2,7 @@
   "skipLink": "Ga naar hoofdinhoud",
   "meta": {
     "siteTitle": "Aubuscule",
-    "homeTitle": "Aubuscule · Software op maat, visuele identiteit, AI-automatisering",
+    "homeTitle": "Aubuscule · Software, visuele identiteit, AI-automatisering",
     "siteDescription": "Software op maat, visuele identiteit en AI-automatisering: wij bouwen uw apps, ontwerpen uw beeld en automatiseren de administratie van uw team, vanuit Brussel.",
     "ogImageAlt": "Aubuscule"
   },
@@ -44,7 +44,64 @@
       "automation": {
         "label": "Automation",
         "title": "Automatiseer wat uw tijd opslorpt",
-        "desc": "E-mails gesorteerd, fiches aangevuld, offertes ingevuld. Eén vaste prijs per automatisering, zonder verplicht abonnement."
+        "desc": "Met het Forfait IA laten we wat uw team met de hand overtypt over aan een automatisering die op uw tools aansluit. Een vaste prijs per automatisering, zonder verplicht abonnement."
+      }
+    },
+    "start": {
+      "title": "Zo beginnen we",
+      "text": "Vertel ons wat uw tijd opslorpt of wat uw project mist, dan bespreken we het in een gesprek. We werken vanuit Brussel."
+    },
+    "sections": {
+      "automation": {
+        "items": {
+          "mail": {
+            "title": "E-mails sorteren",
+            "text": "Elk binnenkomend bericht krijgt een label en komt op de juiste plaats terecht."
+          },
+          "base": {
+            "title": "Fiches aanvullen",
+            "text": "Ontbrekende contactgegevens worden aan uw fiches toegevoegd."
+          },
+          "docs": {
+            "title": "Offertes invullen",
+            "text": "Offertes en contracten vullen zich in met de gegevens die u al hebt."
+          }
+        },
+        "link": "Bekijk alles wat we automatiseren"
+      },
+      "dev": {
+        "items": {
+          "remplate": {
+            "title": "Remplate",
+            "text": "Een Mac-app om uw sjablonen op een reMarkable-tablet te zetten."
+          },
+          "detour": {
+            "title": "Detour",
+            "text": "Teken de route van een tournee en zie welke zalen die u kent op de weg liggen."
+          },
+          "aubuscores": {
+            "title": "Aubuscores",
+            "text": "Een partituurlezer voor het podium, met een bluetooth-pedaal om bladzijden om te slaan."
+          }
+        },
+        "link": "Bekijk al onze projecten"
+      },
+      "design": {
+        "items": {
+          "identity": {
+            "title": "Identiteit en logo",
+            "text": "Een beeldmerk, kleuren en lettertypes, met eenvoudige regels om ze te gebruiken."
+          },
+          "site": {
+            "title": "Website",
+            "text": "Voorstelling, foto’s, data en contact, van een website van één pagina tot een CMS-integratie."
+          },
+          "epk": {
+            "title": "Persdossier (EPK)",
+            "text": "Eén pagina, die u als link naar een programmator of een journalist stuurt."
+          }
+        },
+        "link": "Bekijk ons designaanbod"
       }
     }
   },
@@ -276,7 +333,20 @@
     "ctaDesc": "Eenmalige aankoop van 29 €. Directe download.",
     "trust1": "Interactieve PDF",
     "trust2": "Levenslange toegang",
-    "trust3": "Veilige betaling"
+    "trust3": "Veilige betaling",
+    "reading": {
+      "title": "Zo leest u een tabel",
+      "p1": "Kies een toonsoort op de eerste pagina. De tabel brengt die toonsoort, de dominant en de subdominant samen, elk met de verwante mineur.",
+      "p2": "Bij elk septiemakkoord staat de trap vermeld. Akkoorden op dezelfde grondtoon staan in dezelfde kolom: zo ziet u wat twee toonsoorten gemeen hebben en waar u van de ene naar de andere kunt.",
+      "p3": "Onderaan de pagina leidt een link naar de parallelle mineurtoonladder, waaruit vaak akkoorden worden geleend."
+    },
+    "origin": {
+      "title": "Waar deze pdf vandaan komt",
+      "p1": "De methode is van Alexandre Furnelle en steunt op ervaring in het onderwijzen van harmonie. Wij ontwierpen de pdf en schreven de tool die de tabellen maakt.",
+      "p2": "Elke toonsoort heeft dezelfde opmaak. Wie de eerste tabel begrijpt, kan ook de andere lezen.",
+      "p3": "Het is hetzelfde werk als onze software op maat: vertrekken van een duidelijke behoefte en er een tool van maken die u kunt openen en gebruiken.",
+      "devLink": "Bekijk wat we bouwen"
+    }
   },
   "dev": {
     "meta": {
@@ -396,7 +466,9 @@
           ],
           "linkText": "Ontdek Remplate",
           "linkHref": "/products/remplate",
-          "external": false
+          "external": false,
+          "templatesText": "Gratis sjablonen",
+          "faqText": "Veelgestelde vragen"
         },
         "aubuscores": {
           "num": "02",
@@ -608,8 +680,8 @@
   },
   "forfaitIa": {
     "meta": {
-      "title": "AI-automatisering van de administratie voor kmo’s",
-      "description": "Ik automatiseer wat uw team met de hand overtypt: e-mails, fiches, offertes. Voor kmo’s van 20 tot 200 mensen in België. Een gratis gesprek, daarna een vaste prijs per automatisering."
+      "title": "AI-automatisering van administratie voor kmo’s",
+      "description": "Ik automatiseer wat uw team overtypt: e-mails, fiches, offertes. Voor kmo’s van 20 tot 200 mensen in België. Gratis gesprek, vaste prijs per automatisering."
     },
     "cta": "Plan een gesprek van 20 minuten",
     "hero": {

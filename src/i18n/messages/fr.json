@@ -2,8 +2,8 @@
   "skipLink": "Aller au contenu principal",
   "meta": {
     "siteTitle": "Aubuscule",
-    "homeTitle": "Aubuscule · Logiciel sur mesure, identité visuelle, automatisation IA",
-    "siteDescription": "Logiciel sur mesure, identité visuelle et automatisation IA : on développe vos applications, on dessine votre image et on automatise l’admin de votre équipe, depuis Bruxelles.",
+    "homeTitle": "Aubuscule · Logiciel, identité visuelle, automatisation IA",
+    "siteDescription": "Logiciel sur mesure, identité visuelle et automatisation IA : on développe vos applications, dessine votre image et automatise l’admin, depuis Bruxelles.",
     "ogImageAlt": "Aubuscule"
   },
   "nav": {
@@ -44,7 +44,64 @@
       "automation": {
         "label": "Automation",
         "title": "Automatisez ce qui vous prend du temps",
-        "desc": "E-mails triés, fiches complétées, devis remplis. Un prix fixe par automatisation, sans abonnement imposé."
+        "desc": "Avec le Forfait IA, ce que votre équipe retape à la main, on le confie à une automatisation branchée sur vos outils. Un prix fixe par automatisation, sans abonnement imposé."
+      }
+    },
+    "start": {
+      "title": "Pour commencer",
+      "text": "Dites-nous ce qui vous prend du temps ou ce qui manque à votre projet, et on en parle en appel. On travaille depuis Bruxelles."
+    },
+    "sections": {
+      "automation": {
+        "items": {
+          "mail": {
+            "title": "Tri des e-mails",
+            "text": "Chaque message reçu est classé et rangé au bon endroit."
+          },
+          "base": {
+            "title": "Fiches à compléter",
+            "text": "Les coordonnées qui manquent s’ajoutent à vos fiches de contacts."
+          },
+          "docs": {
+            "title": "Devis à remplir",
+            "text": "Devis et contrats se remplissent avec les infos que vous avez déjà."
+          }
+        },
+        "link": "Voir tout ce qu’on automatise"
+      },
+      "dev": {
+        "items": {
+          "remplate": {
+            "title": "Remplate",
+            "text": "Une application Mac pour installer vos gabarits sur une tablette reMarkable."
+          },
+          "detour": {
+            "title": "Detour",
+            "text": "Tracez l’itinéraire d’une tournée et voyez, parmi les salles que vous connaissez, celles qui sont sur la route."
+          },
+          "aubuscores": {
+            "title": "Aubuscores",
+            "text": "Un lecteur de partitions pour la scène, avec les pages tournées au pédalier Bluetooth."
+          }
+        },
+        "link": "Voir toutes les réalisations"
+      },
+      "design": {
+        "items": {
+          "identity": {
+            "title": "Identité et logo",
+            "text": "Un signe, des couleurs et des typographies, avec des règles simples pour les utiliser."
+          },
+          "site": {
+            "title": "Site internet",
+            "text": "Présentation, photos, dates et contact, d’un site d’une page à l’intégration dans un CMS."
+          },
+          "epk": {
+            "title": "Dossier de presse (EPK)",
+            "text": "Une seule page, envoyée par un lien à un programmateur ou à un journaliste."
+          }
+        },
+        "link": "Voir nos offres de design"
       }
     }
   },
@@ -65,7 +122,7 @@
       "faq": "FAQ"
     },
     "meta": {
-      "overviewTitle": "Remplate, Gestionnaire de modèles reMarkable pour Mac",
+      "overviewTitle": "Remplate, modèles reMarkable pour Mac",
       "overviewDesc": "Une application Mac conviviale pour ajouter, organiser et envoyer des modèles personnalisés sur votre tablette reMarkable. Achat unique 15 €.",
       "templatesTitle": "Modèles reMarkable gratuits, Remplate",
       "templatesDesc": "Modèles PNG gratuits pour reMarkable 2, Paper Pure, Paper Pro et Paper Pro Move, Future Log, Daily Log et pack mensuel.",
@@ -276,7 +333,20 @@
     "ctaDesc": "Achat unique de 29 €. Téléchargement immédiat.",
     "trust1": "PDF Interactif",
     "trust2": "Accès à vie",
-    "trust3": "Paiement sécurisé"
+    "trust3": "Paiement sécurisé",
+    "reading": {
+      "title": "Comment lire une table",
+      "p1": "Choisissez une tonalité sur la première page. Sa table réunit la tonalité, sa dominante et sa sous-dominante, chacune avec sa relative mineure.",
+      "p2": "Chaque accord de septième est noté avec son degré. Les accords bâtis sur la même note tombent dans la même colonne : vous voyez ce que deux tonalités ont en commun, et par où passer de l’une à l’autre.",
+      "p3": "En bas de page, un lien mène à la gamme mineure parallèle, à laquelle on emprunte souvent des accords."
+    },
+    "origin": {
+      "title": "D’où vient ce PDF",
+      "p1": "La méthode est celle d’Alexandre Furnelle, nourrie par son expérience de l’enseignement. On a dessiné le PDF et écrit l’outil qui produit les tables.",
+      "p2": "Toutes les tonalités ont la même mise en page. Une fois la première table comprise, vous savez lire les autres.",
+      "p3": "C’est le même travail que nos logiciels sur mesure : partir d’un besoin précis et en faire un outil qu’on peut ouvrir et utiliser.",
+      "devLink": "Voir ce qu’on développe"
+    }
   },
   "dev": {
     "meta": {
@@ -396,7 +466,9 @@
           ],
           "linkText": "Découvrir Remplate",
           "linkHref": "/products/remplate",
-          "external": false
+          "external": false,
+          "templatesText": "Modèles gratuits",
+          "faqText": "Questions fréquentes"
         },
         "aubuscores": {
           "num": "02",
@@ -609,7 +681,7 @@
   "forfaitIa": {
     "meta": {
       "title": "Automatisation IA de l’admin pour PME",
-      "description": "J’automatise ce que votre équipe retape à la main : e-mails, fiches, devis. Pour les PME de 20 à 200 personnes en Belgique francophone. Appel offert, puis un forfait par automatisation."
+      "description": "J’automatise ce que votre équipe retape : e-mails, fiches, devis. PME de 20 à 200 personnes, Belgique francophone. Appel offert, forfait par automatisation."
     },
     "cta": "Réserver un appel de 20 minutes",
     "hero": {

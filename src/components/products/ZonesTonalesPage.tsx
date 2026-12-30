@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import "@/components/products/products.css";
 
 export function ZonesTonalesPage() {
@@ -230,6 +231,23 @@ export function ZonesTonalesPage() {
           />
         </div>
       </section>
+
+      {/* How to read a table, and where the PDF comes from */}
+      <div className="zt-story">
+        <section aria-labelledby="zt-reading-heading">
+          <h2 className="zt-story-h2" id="zt-reading-heading">{t("reading.title")}</h2>
+          <p>{t("reading.p1")}</p>
+          <p>{t("reading.p2")}</p>
+          <p>{t("reading.p3")}</p>
+        </section>
+        <section aria-labelledby="zt-origin-heading">
+          <h2 className="zt-story-h2" id="zt-origin-heading">{t("origin.title")}</h2>
+          <p>{t("origin.p1")}</p>
+          <p>{t("origin.p2")}</p>
+          <p>{t("origin.p3")}</p>
+          <p><Link href="/dev" className="zt-story-link">{t("origin.devLink")}</Link></p>
+        </section>
+      </div>
 
       {/* ── Download CTA ── */}
       <section className="app-download" id="download" aria-labelledby="zt-download-heading">

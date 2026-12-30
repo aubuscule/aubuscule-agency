@@ -216,7 +216,19 @@ Desktop-first at 1120px, with breakpoints in `src/styles/responsive.css` and the
 
 ---
 
-## 9. Agent Prompt Guide
+## 9. Home page (`/`): the patch bay
+
+The home page only (`src/components/hub/`). Every other page keeps the rules above.
+
+- **Composition:** the intro ends on a strip of three outputs (Automation, Développement, Design, as anchor links). One accent cable runs from the Automation output through the three pillar units to "Pour commencer". One column, 1040px max.
+- **Faceplates:** each unit is a surface with a 32px side ear (18px below 480px) tinted `color-mix(in srgb, var(--accent) 9%, var(--surface))`, four screws in the ears and a perforated band (the dotted zone of the illustration language) where the cable lands. Flat: no bevel, radius 3px, the card shadow.
+- **Cable:** 4.5px `var(--accent)`, a barrel plug in a round jack at each end, never across a unit's content. Each run below the first draws itself on scroll (`animation-timeline: view()`); it is complete without support for it and under `prefers-reduced-motion`. Below 720px the runs drop straight down.
+- **Inside a unit:** heading and lead in `--ink`, then three channels with the same anatomy (visual, name, one sentence), equal widths, divided by hairlines and never boxed.
+- **No eyebrows** on this page: the output strip names the pillars.
+
+---
+
+## 10. Agent Prompt Guide
 
 **When generating UI for Aubuscule:**
 - Accent is `var(--accent)`: `#3c296d` light, `#bb9af7` dark — use for primary buttons, nav CTA, and mark ink

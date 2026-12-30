@@ -56,14 +56,16 @@ export const expectations = [
   ...['fr', 'en', 'nl'].map((l) => ok(`/${l}/blog/nimporte-quoi`, { label: 'noindex', match: /<meta name="robots" content="noindex/ })),
 ]
 
-// Lot 2 : accueil à trois blocs et JSON-LD de marque
+// Lot 2 : accueil et JSON-LD de marque
 expectations.push(
   ...['fr', 'en', 'nl'].map((l) =>
     ok(`/${l}`, {
       label: 'accueil',
       contains: [`href="/${l}/dev"`, `href="/${l}/design"`, `href="/${l}/automation-ai"`, 'Automation', '"@type":"Organization"', '"@id":"https://www.aubuscule.com/#organization"', '"founder"', 'linkedin.com/in/borisrorsvort', 'icon.svg'],
-      notMatch: [/class="hub-card-title">(Logiciels|Software)</, /Services aux artistes|Services for artists|Diensten voor artiesten/, /<title>[^<]*[Ss]tudio/],
-      count: [{ pattern: /class="hub-card"/g, n: 3 }],
+      // Un panneau par offre, l'IA en premier, puis « Pour commencer » ; l'appel est proposé en haut et en bas.
+      match: new RegExp(['automation', 'dev', 'design', 'start'].map((k) => `id="hub-${k}-heading"`).join('[\\s\\S]*')),
+      notMatch: [/class="hub-(card|product)/, /hub-products-heading/, /Services aux artistes|Services for artists|Diensten voor artiesten/, /<title>[^<]*[Ss]tudio/],
+      count: [{ pattern: /class="patch-channel"/g, n: 9 }, { pattern: /class="btn-primary hub-cta"/g, n: 2 }],
     }),
   ),
   ok('/nl', { label: 'accueil nl', contains: ['Ontwikkeling', 'Software en apps op maat'] }),
@@ -212,4 +214,27 @@ expectations.push(
   ...['fr', 'en', 'nl'].map((l) =>
     ok(`/${l}`, { label: 'SEO accueil', match: /<meta name="description" content="[^"]*(?:automatisation IA|AI automation|AI-automatisering)/i }),
   ),
+)
+
+// SEO : chaque page relie ses trois versions linguistiques par de vrais liens (pied de page).
+expectations.push(
+  ...['', '/dev', '/products/zones-tonales'].flatMap((p) =>
+    ['fr', 'en', 'nl'].map((l) =>
+      ok(`/${l}${p}`, {
+        label: 'liens de langue',
+        match: ['fr', 'en', 'nl'].map((to) => new RegExp(`<a(?=[^>]*class="footer-lang")(?=[^>]*hrefLang="${to}")(?=[^>]*href="/${to}${p}")[^>]*>`, 'i')),
+      }),
+    ),
+  ),
+)
+
+// SEO : /dev relie les pages produits (l'accueil mène à /dev).
+expectations.push(
+  ...['fr', 'en', 'nl'].map((l) =>
+    ok(`/${l}/dev`, {
+      label: 'liens produits',
+      contains: ['remplate', 'remplate/templates', 'remplate/faq', 'zones-tonales'].map((x) => `href="/${l}/products/${x}"`),
+    }),
+  ),
+  ...['fr', 'en', 'nl'].map((l) => ok(`/${l}/products/zones-tonales`, { label: 'lien /dev', contains: [`href="/${l}/dev"`] })),
 )

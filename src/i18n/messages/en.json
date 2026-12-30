@@ -44,7 +44,64 @@
       "automation": {
         "label": "Automation",
         "title": "Automate what eats your time",
-        "desc": "Emails sorted, records filled in, quotes drafted. One fixed price per automation, no forced subscription."
+        "desc": "With the Forfait IA, we hand whatever your team retypes by hand to an automation connected to your tools. One fixed price per automation, no forced subscription."
+      }
+    },
+    "start": {
+      "title": "Getting started",
+      "text": "Tell us what eats your time or what your project is missing, and we will talk it over on a call. We work from Brussels."
+    },
+    "sections": {
+      "automation": {
+        "items": {
+          "mail": {
+            "title": "Email sorting",
+            "text": "Every incoming message is labelled and filed in the right place."
+          },
+          "base": {
+            "title": "Records to complete",
+            "text": "Missing contact details are added to your records."
+          },
+          "docs": {
+            "title": "Quotes to fill in",
+            "text": "Quotes and contracts fill themselves in with information you already have."
+          }
+        },
+        "link": "See everything we automate"
+      },
+      "dev": {
+        "items": {
+          "remplate": {
+            "title": "Remplate",
+            "text": "A Mac app to install your templates on a reMarkable tablet."
+          },
+          "detour": {
+            "title": "Detour",
+            "text": "Draw the route of a tour and see which venues you know are on the way."
+          },
+          "aubuscores": {
+            "title": "Aubuscores",
+            "text": "A sheet music reader for the stage, with pages turned by a Bluetooth pedal."
+          }
+        },
+        "link": "See all our work"
+      },
+      "design": {
+        "items": {
+          "identity": {
+            "title": "Identity and logo",
+            "text": "A mark, colours and typefaces, with simple rules for using them."
+          },
+          "site": {
+            "title": "Website",
+            "text": "Introduction, photos, dates and contact, from a one-page site to a CMS integration."
+          },
+          "epk": {
+            "title": "Press kit (EPK)",
+            "text": "A single page, sent as a link to a promoter or a journalist."
+          }
+        },
+        "link": "See our design offers"
       }
     }
   },
@@ -276,7 +333,20 @@
     "ctaDesc": "A one-time 29 € purchase. Immediate download.",
     "trust1": "Interactive PDF",
     "trust2": "Lifetime access",
-    "trust3": "Secure payment"
+    "trust3": "Secure payment",
+    "reading": {
+      "title": "How to read a table",
+      "p1": "Pick a key on the first page. Its table brings together that key, its dominant and its subdominant, each with its relative minor.",
+      "p2": "Every seventh chord is marked with its degree. Chords built on the same note sit in the same column, so you can see what two keys share and where to cross from one to the other.",
+      "p3": "At the foot of the page, a link takes you to the parallel minor scale, which often lends chords."
+    },
+    "origin": {
+      "title": "Where this PDF comes from",
+      "p1": "The method is Alexandre Furnelle’s and draws on a background in teaching harmony. We designed the PDF and wrote the tool that produces the tables.",
+      "p2": "Every key has the same layout. Once you can read the first table, you can read the others.",
+      "p3": "It is the same work as our custom software: start from a precise need and turn it into a tool you can open and use.",
+      "devLink": "See what we build"
+    }
   },
   "dev": {
     "meta": {
@@ -396,7 +466,9 @@
           ],
           "linkText": "Discover Remplate",
           "linkHref": "/products/remplate",
-          "external": false
+          "external": false,
+          "templatesText": "Free templates",
+          "faqText": "Frequently asked questions"
         },
         "aubuscores": {
           "num": "02",
