@@ -44,7 +44,7 @@
       "automation": {
         "label": "Automation",
         "title": "Automatiseer wat uw tijd opslorpt",
-        "desc": "Met het Forfait IA laat ik wat uw team met de hand overtypt over aan een automatisering die op uw tools aansluit. Een vaste prijs per automatisering, zonder verplicht abonnement."
+        "desc": "Met het Forfait IA laten we wat uw team met de hand overtypt over aan een automatisering die op uw tools aansluit. Een vaste prijs per automatisering, zonder verplicht abonnement."
       }
     },
     "start": {
@@ -67,7 +67,7 @@
             "text": "Offertes en contracten vullen zich in met de gegevens die u al hebt."
           }
         },
-        "link": "Bekijk alles wat ik automatiseer"
+        "link": "Bekijk alles wat we automatiseren"
       },
       "dev": {
         "items": {

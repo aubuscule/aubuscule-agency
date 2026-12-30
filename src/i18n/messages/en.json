@@ -44,7 +44,7 @@
       "automation": {
         "label": "Automation",
         "title": "Automate what eats your time",
-        "desc": "With the Forfait IA, I hand whatever your team retypes by hand to an automation connected to your tools. One fixed price per automation, no forced subscription."
+        "desc": "With the Forfait IA, we hand whatever your team retypes by hand to an automation connected to your tools. One fixed price per automation, no forced subscription."
       }
     },
     "start": {
@@ -67,7 +67,7 @@
             "text": "Quotes and contracts fill themselves in with information you already have."
           }
         },
-        "link": "See everything I automate"
+        "link": "See everything we automate"
       },
       "dev": {
         "items": {

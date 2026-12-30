@@ -44,7 +44,7 @@
       "automation": {
         "label": "Automation",
         "title": "Automatisez ce qui vous prend du temps",
-        "desc": "Avec le Forfait IA, ce que votre équipe retape à la main, je le confie à une automatisation branchée sur vos outils. Un prix fixe par automatisation, sans abonnement imposé."
+        "desc": "Avec le Forfait IA, ce que votre équipe retape à la main, on le confie à une automatisation branchée sur vos outils. Un prix fixe par automatisation, sans abonnement imposé."
       }
     },
     "start": {
@@ -67,7 +67,7 @@
             "text": "Devis et contrats se remplissent avec les infos que vous avez déjà."
           }
         },
-        "link": "Voir tout ce que j’automatise"
+        "link": "Voir tout ce qu’on automatise"
       },
       "dev": {
         "items": {
