@@ -29,7 +29,6 @@
   },
   "home": {
     "subtitle": "Wij ontwerpen uw visuele identiteit, geven uw softwareideeën vorm en automatiseren uw saaie taken.",
-    "pillarsSectionLabel": "Wat wij doen",
     "pillars": {
       "dev": {
         "label": "Ontwikkeling",
@@ -44,12 +43,12 @@
       "automation": {
         "label": "Automation",
         "title": "Automatiseer wat uw tijd opslorpt",
-        "desc": "E-mails gesorteerd, fiches aangevuld, offertes ingevuld. Eén vaste prijs per automatisering, zonder verplicht abonnement."
+        "desc": "Met het Forfait IA laat ik wat uw team met de hand overtypt over aan een automatisering die op uw tools aansluit. Een vaste prijs per automatisering, zonder verplicht abonnement."
       }
     },
     "products": {
       "title": "Onze eigen tools",
-      "lead": "Ze zijn ontstaan uit echte behoeften, op een tablet of bij een instrument.",
+      "lead": "Ze zijn ontstaan uit echte behoeften, op een tablet, bij een instrument of bij het zoeken naar optredens.",
       "remplate": {
         "title": "Remplate",
         "desc": "Een Mac-app die uw eigen sjablonen via wifi op een reMarkable-tablet zet, zonder aan systeembestanden te komen.",
@@ -65,11 +64,68 @@
         "title": "Tonale Zones",
         "desc": "Akkoordtabellen in een pdf om van de ene toonsoort naar de andere te gaan, volgens de methode van Alexandre Furnelle.",
         "link": "Ontdek Tonale Zones"
+      },
+      "booking": {
+        "title": "Boekingsassistent",
+        "desc": "Een Claude-plugin voor artiesten met meerdere projecten: hij zoekt zalen, bereidt de e-mails voor en houdt antwoorden, herinneringen en concerten bij in uw Google Sheet. Elke e-mail blijft een concept dat u zelf verstuurt, en uw gegevens staan in uw eigen Google-account."
       }
     },
     "start": {
       "title": "Zo beginnen we",
       "text": "Vertel ons wat uw tijd opslorpt of wat uw project mist, dan bespreken we het in een gesprek. We werken vanuit Brussel."
+    },
+    "sections": {
+      "automation": {
+        "items": {
+          "mail": {
+            "title": "E-mails sorteren",
+            "text": "Elk binnenkomend bericht krijgt een label en komt op de juiste plaats terecht."
+          },
+          "base": {
+            "title": "Fiches aanvullen",
+            "text": "Ontbrekende contactgegevens worden aan uw fiches toegevoegd."
+          },
+          "docs": {
+            "title": "Offertes invullen",
+            "text": "Offertes en contracten vullen zich in met de gegevens die u al hebt."
+          }
+        },
+        "link": "Bekijk alles wat ik automatiseer"
+      },
+      "dev": {
+        "items": {
+          "remplate": {
+            "title": "Remplate",
+            "text": "Een Mac-app om uw sjablonen op een reMarkable-tablet te zetten."
+          },
+          "detour": {
+            "title": "Detour",
+            "text": "Teken de route van een tournee en zie welke zalen die u kent op de weg liggen."
+          },
+          "aubuscores": {
+            "title": "Aubuscores",
+            "text": "Een partituurlezer voor het podium, met een bluetooth-pedaal om bladzijden om te slaan."
+          }
+        },
+        "link": "Bekijk al onze projecten"
+      },
+      "design": {
+        "items": {
+          "identity": {
+            "title": "Identiteit en logo",
+            "text": "Een beeldmerk, kleuren en lettertypes, met eenvoudige regels om ze te gebruiken."
+          },
+          "site": {
+            "title": "Website",
+            "text": "Voorstelling, foto’s, data en contact, van een website van één pagina tot een CMS-integratie."
+          },
+          "epk": {
+            "title": "Persdossier (EPK)",
+            "text": "Eén pagina, die u als link naar een programmator of een journalist stuurt."
+          }
+        },
+        "link": "Bekijk ons designaanbod"
+      }
     }
   },
   "testimonials": {

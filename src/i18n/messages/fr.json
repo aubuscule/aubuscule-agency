@@ -29,7 +29,6 @@
   },
   "home": {
     "subtitle": "On conçoit et dessine votre identité graphique, on donne vie à vos idées de logiciel et on automatise vos tâches ingrates.",
-    "pillarsSectionLabel": "Ce qu’on fait",
     "pillars": {
       "dev": {
         "label": "Développement",
@@ -44,12 +43,12 @@
       "automation": {
         "label": "Automation",
         "title": "Automatisez ce qui vous prend du temps",
-        "desc": "E-mails triés, fiches complétées, devis remplis. Un prix fixe par automatisation, sans abonnement imposé."
+        "desc": "Avec le Forfait IA, ce que votre équipe retape à la main, je le confie à une automatisation branchée sur vos outils. Un prix fixe par automatisation, sans abonnement imposé."
       }
     },
     "products": {
       "title": "Nos propres outils",
-      "lead": "Ils sont partis de besoins réels, sur une tablette ou avec un instrument.",
+      "lead": "Ils sont partis de besoins réels, sur une tablette, avec un instrument ou en cherchant des dates.",
       "remplate": {
         "title": "Remplate",
         "desc": "Une application Mac qui envoie vos propres modèles sur une tablette reMarkable, en Wi-Fi et sans toucher aux fichiers système.",
@@ -65,11 +64,68 @@
         "title": "Zones Tonales",
         "desc": "Des tables d’accords en PDF pour passer d’une tonalité à l’autre, d’après la méthode d’Alexandre Furnelle.",
         "link": "Découvrir Zones Tonales"
+      },
+      "booking": {
+        "title": "Assistant de booking",
+        "desc": "Un plugin Claude pour les artistes qui mènent plusieurs projets : il trouve des salles, prépare les e-mails et suit les réponses, les relances et les concerts dans votre Google Sheets. Chaque e-mail reste un brouillon que vous envoyez vous-même, et vos données sont dans votre propre compte Google."
       }
     },
     "start": {
       "title": "Pour commencer",
       "text": "Dites-nous ce qui vous prend du temps ou ce qui manque à votre projet, et on en parle en appel. On travaille depuis Bruxelles."
+    },
+    "sections": {
+      "automation": {
+        "items": {
+          "mail": {
+            "title": "Tri des e-mails",
+            "text": "Chaque message reçu est classé et rangé au bon endroit."
+          },
+          "base": {
+            "title": "Fiches à compléter",
+            "text": "Les coordonnées qui manquent s’ajoutent à vos fiches de contacts."
+          },
+          "docs": {
+            "title": "Devis à remplir",
+            "text": "Devis et contrats se remplissent avec les infos que vous avez déjà."
+          }
+        },
+        "link": "Voir tout ce que j’automatise"
+      },
+      "dev": {
+        "items": {
+          "remplate": {
+            "title": "Remplate",
+            "text": "Une application Mac pour installer vos gabarits sur une tablette reMarkable."
+          },
+          "detour": {
+            "title": "Detour",
+            "text": "Tracez l’itinéraire d’une tournée et voyez, parmi les salles que vous connaissez, celles qui sont sur la route."
+          },
+          "aubuscores": {
+            "title": "Aubuscores",
+            "text": "Un lecteur de partitions pour la scène, avec les pages tournées au pédalier Bluetooth."
+          }
+        },
+        "link": "Voir toutes les réalisations"
+      },
+      "design": {
+        "items": {
+          "identity": {
+            "title": "Identité et logo",
+            "text": "Un signe, des couleurs et des typographies, avec des règles simples pour les utiliser."
+          },
+          "site": {
+            "title": "Site internet",
+            "text": "Présentation, photos, dates et contact, d’un site d’une page à l’intégration dans un CMS."
+          },
+          "epk": {
+            "title": "Dossier de presse (EPK)",
+            "text": "Une seule page, envoyée par un lien à un programmateur ou à un journaliste."
+          }
+        },
+        "link": "Voir nos offres de design"
+      }
     }
   },
   "testimonials": {

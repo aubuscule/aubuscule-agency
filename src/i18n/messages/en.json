@@ -29,7 +29,6 @@
   },
   "home": {
     "subtitle": "We design your visual identity, bring your software ideas to life and automate your tedious tasks.",
-    "pillarsSectionLabel": "What we do",
     "pillars": {
       "dev": {
         "label": "Development",
@@ -44,12 +43,12 @@
       "automation": {
         "label": "Automation",
         "title": "Automate what eats your time",
-        "desc": "Emails sorted, records filled in, quotes drafted. One fixed price per automation, no forced subscription."
+        "desc": "With the Forfait IA, I hand whatever your team retypes by hand to an automation connected to your tools. One fixed price per automation, no forced subscription."
       }
     },
     "products": {
       "title": "Our own tools",
-      "lead": "Each one started from a real need, on a tablet or with an instrument.",
+      "lead": "Each one started from a real need, on a tablet, with an instrument or while looking for gigs.",
       "remplate": {
         "title": "Remplate",
         "desc": "A Mac app that sends your own templates to a reMarkable tablet over Wi-Fi, without touching system files.",
@@ -65,11 +64,68 @@
         "title": "Tonal Zones",
         "desc": "Chord tables in a PDF for moving from one key to another, based on Alexandre Furnelle’s method.",
         "link": "Discover Tonal Zones"
+      },
+      "booking": {
+        "title": "Booking assistant",
+        "desc": "A Claude plugin for artists running several projects: it finds venues, prepares the emails and tracks replies, follow-ups and concerts in your Google Sheet. Every email stays a draft that you send yourself, and your data is in your own Google account."
       }
     },
     "start": {
       "title": "Getting started",
       "text": "Tell us what eats your time or what your project is missing, and we will talk it over on a call. We work from Brussels."
+    },
+    "sections": {
+      "automation": {
+        "items": {
+          "mail": {
+            "title": "Email sorting",
+            "text": "Every incoming message is labelled and filed in the right place."
+          },
+          "base": {
+            "title": "Records to complete",
+            "text": "Missing contact details are added to your records."
+          },
+          "docs": {
+            "title": "Quotes to fill in",
+            "text": "Quotes and contracts fill themselves in with information you already have."
+          }
+        },
+        "link": "See everything I automate"
+      },
+      "dev": {
+        "items": {
+          "remplate": {
+            "title": "Remplate",
+            "text": "A Mac app to install your templates on a reMarkable tablet."
+          },
+          "detour": {
+            "title": "Detour",
+            "text": "Draw the route of a tour and see which venues you know are on the way."
+          },
+          "aubuscores": {
+            "title": "Aubuscores",
+            "text": "A sheet music reader for the stage, with pages turned by a Bluetooth pedal."
+          }
+        },
+        "link": "See all our work"
+      },
+      "design": {
+        "items": {
+          "identity": {
+            "title": "Identity and logo",
+            "text": "A mark, colours and typefaces, with simple rules for using them."
+          },
+          "site": {
+            "title": "Website",
+            "text": "Introduction, photos, dates and contact, from a one-page site to a CMS integration."
+          },
+          "epk": {
+            "title": "Press kit (EPK)",
+            "text": "A single page, sent as a link to a promoter or a journalist."
+          }
+        },
+        "link": "See our design offers"
+      }
     }
   },
   "testimonials": {

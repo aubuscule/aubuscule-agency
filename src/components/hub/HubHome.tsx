@@ -6,18 +6,19 @@ import { useTranslations } from 'next-intl'
 import { Mark } from '@/components/shared/Mark'
 import { Starfield } from './Starfield'
 
-// Each block leads to its pillar page.
-const pillars = [
-  { key: 'dev', href: '/dev' },
-  { key: 'design', href: '/design' },
-  { key: 'automation', href: '/automation-ai' },
+// One section per kind of page, each leading to it. The AI package comes first: it is the offer we prospect.
+const sections = [
+  { key: 'automation', href: '/automation-ai', items: ['mail', 'base', 'docs'] },
+  { key: 'dev', href: '/dev', items: ['remplate', 'detour', 'aubuscores'] },
+  { key: 'design', href: '/design', items: ['identity', 'site', 'epk'] },
 ] as const
 
-// Our own products. `extra` is a second link on the same item.
+// Our own products. `href` is the product page, when there is one; `extra` is a second link.
 const products = [
   { key: 'remplate', href: '/products/remplate', extra: { key: 'faq', href: '/products/remplate/faq' } },
   { key: 'templates', href: '/products/remplate/templates', extra: null },
   { key: 'zonesTonales', href: '/products/zones-tonales', extra: null },
+  { key: 'booking', href: null, extra: null },
 ] as const
 
 export function HubHome() {
@@ -50,43 +51,56 @@ export function HubHome() {
         </div>
         <h1 className="hub-h1" id="hub-heading">Aubuscule</h1>
         <p className="hub-sub">{t('subtitle')}</p>
-
-        <section className="hub-cards" aria-label={t('pillarsSectionLabel')}>
-          {pillars.map((pillar) => (
-            <Link key={pillar.key} href={pillar.href} className="hub-card">
-              <span className="label hub-card-label">{t(`pillars.${pillar.key}.label`)}</span>
-              <span className="hub-card-title">{t(`pillars.${pillar.key}.title`)}</span>
-              <span className="hub-card-desc">{t(`pillars.${pillar.key}.desc`)}</span>
-            </Link>
-          ))}
-        </section>
       </section>
 
-      <section className="hub-more" aria-labelledby="hub-products-heading">
-        <div className="hub-more-header">
-          <h2 className="hub-more-h2" id="hub-products-heading">{t('products.title')}</h2>
-          <p className="hub-more-lead">{t('products.lead')}</p>
-        </div>
-        <ul className="hub-products" role="list">
-          {products.map((product) => (
-            <li key={product.key} className="hub-product">
-              <h3 className="hub-product-title">{t(`products.${product.key}.title`)}</h3>
-              <p className="hub-product-desc">{t(`products.${product.key}.desc`)}</p>
-              <div className="hub-product-links">
-                <Link href={product.href} className="hub-product-link">{t(`products.${product.key}.link`)}</Link>
-                {product.extra && (
-                  <Link href={product.extra.href} className="hub-product-link">{t(`products.${product.key}.${product.extra.key}`)}</Link>
+      <div className="hub-more">
+        {sections.map((section) => (
+          <section key={section.key} className="hub-section" aria-labelledby={`hub-${section.key}-heading`}>
+            <div className="hub-more-header">
+              <p className="label">{t(`pillars.${section.key}.label`)}</p>
+              <h2 className="hub-more-h2" id={`hub-${section.key}-heading`}>{t(`pillars.${section.key}.title`)}</h2>
+              <p className="hub-more-lead">{t(`pillars.${section.key}.desc`)}</p>
+            </div>
+            <ul className="hub-products" role="list">
+              {section.items.map((item) => (
+                <li key={item} className="hub-product">
+                  <h3 className="hub-product-title">{t(`sections.${section.key}.items.${item}.title`)}</h3>
+                  <p className="hub-product-desc">{t(`sections.${section.key}.items.${item}.text`)}</p>
+                </li>
+              ))}
+            </ul>
+            <Link href={section.href} className="hub-product-link hub-section-all">{t(`sections.${section.key}.link`)}</Link>
+          </section>
+        ))}
+
+        <section className="hub-section" aria-labelledby="hub-products-heading">
+          <div className="hub-more-header">
+            <h2 className="hub-more-h2" id="hub-products-heading">{t('products.title')}</h2>
+            <p className="hub-more-lead">{t('products.lead')}</p>
+          </div>
+          <ul className="hub-products hub-products--pairs" role="list">
+            {products.map((product) => (
+              <li key={product.key} className="hub-product">
+                <h3 className="hub-product-title">{t(`products.${product.key}.title`)}</h3>
+                <p className="hub-product-desc">{t(`products.${product.key}.desc`)}</p>
+                {product.href && (
+                  <div className="hub-product-links">
+                    <Link href={product.href} className="hub-product-link">{t(`products.${product.key}.link`)}</Link>
+                    {product.extra && (
+                      <Link href={product.extra.href} className="hub-product-link">{t(`products.${product.key}.${product.extra.key}`)}</Link>
+                    )}
+                  </div>
                 )}
-              </div>
-            </li>
-          ))}
-        </ul>
-        <div className="hub-more-header hub-start">
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <div className="hub-more-header hub-section">
           <h2 className="hub-more-h2">{t('start.title')}</h2>
           <p className="hub-more-lead">{t('start.text')}</p>
         </div>
-      </section>
+      </div>
     </main>
   )
 }
-

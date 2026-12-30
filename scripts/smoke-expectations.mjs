@@ -56,14 +56,16 @@ export const expectations = [
   ...['fr', 'en', 'nl'].map((l) => ok(`/${l}/blog/nimporte-quoi`, { label: 'noindex', match: /<meta name="robots" content="noindex/ })),
 ]
 
-// Lot 2 : accueil à trois blocs et JSON-LD de marque
+// Lot 2 : accueil et JSON-LD de marque
 expectations.push(
   ...['fr', 'en', 'nl'].map((l) =>
     ok(`/${l}`, {
       label: 'accueil',
       contains: [`href="/${l}/dev"`, `href="/${l}/design"`, `href="/${l}/automation-ai"`, 'Automation', '"@type":"Organization"', '"@id":"https://www.aubuscule.com/#organization"', '"founder"', 'linkedin.com/in/borisrorsvort', 'icon.svg'],
-      notMatch: [/class="hub-card-title">(Logiciels|Software)</, /Services aux artistes|Services for artists|Diensten voor artiesten/, /<title>[^<]*[Ss]tudio/],
-      count: [{ pattern: /class="hub-card"/g, n: 3 }],
+      // Une section par type de page, l'offre IA en premier, puis nos outils.
+      match: new RegExp(['automation', 'dev', 'design', 'products'].map((k) => `id="hub-${k}-heading"`).join('[\\s\\S]*')),
+      notMatch: [/class="hub-card/, /Services aux artistes|Services for artists|Diensten voor artiesten/, /<title>[^<]*[Ss]tudio/],
+      count: [{ pattern: /class="hub-section"/g, n: 4 }, { pattern: /class="hub-product"/g, n: 13 }],
     }),
   ),
   ok('/nl', { label: 'accueil nl', contains: ['Ontwikkeling', 'Software en apps op maat'] }),
