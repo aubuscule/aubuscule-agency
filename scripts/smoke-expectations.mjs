@@ -213,3 +213,15 @@ expectations.push(
     ok(`/${l}`, { label: 'SEO accueil', match: /<meta name="description" content="[^"]*(?:automatisation IA|AI automation|AI-automatisering)/i }),
   ),
 )
+
+// SEO : chaque page relie ses trois versions linguistiques par de vrais liens (pied de page).
+expectations.push(
+  ...['', '/dev', '/products/zones-tonales'].flatMap((p) =>
+    ['fr', 'en', 'nl'].map((l) =>
+      ok(`/${l}${p}`, {
+        label: 'liens de langue',
+        match: ['fr', 'en', 'nl'].map((to) => new RegExp(`<a(?=[^>]*class="footer-lang")(?=[^>]*hrefLang="${to}")(?=[^>]*href="/${to}${p}")[^>]*>`, 'i')),
+      }),
+    ),
+  ),
+)

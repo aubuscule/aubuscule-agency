@@ -1,15 +1,21 @@
 'use client'
 
-import { Link } from '@/i18n/navigation'
-import { useTranslations } from 'next-intl'
+import { Link, usePathname } from '@/i18n/navigation'
+import { useLocale, useTranslations } from 'next-intl'
+import { locales, type Locale } from '@/i18n/config'
 import { INSTAGRAM_URL, LINKEDIN_URL } from '@/lib/site'
 import { Logo } from './Logo'
 import { ContactButton } from './ContactButton'
 import { navLinks } from './Nav'
 
+// Each language named in itself: the labels are the same whatever the page language.
+const localeNames: Record<Locale, string> = { fr: 'Français', en: 'English', nl: 'Nederlands' }
+
 export function Footer() {
   const t = useTranslations('footer')
   const tNav = useTranslations('nav')
+  const pathname = usePathname()
+  const currentLocale = useLocale()
 
   return (
     <footer className="footer" role="contentinfo">
@@ -48,6 +54,22 @@ export function Footer() {
       </div>
       <div className="footer-bottom">
         <span className="footer-copy">&copy; 2026 Aubuscule</span>
+        {/* Real links to the same page in each language, so crawlers can follow them. */}
+        <nav className="footer-langs" aria-label={tNav('languageLabel')}>
+          {locales.map(locale => (
+            <Link
+              key={locale}
+              href={pathname}
+              locale={locale}
+              hrefLang={locale}
+              lang={locale}
+              className="footer-lang"
+              aria-current={locale === currentLocale ? 'true' : undefined}
+            >
+              {localeNames[locale]}
+            </Link>
+          ))}
+        </nav>
       </div>
     </footer>
   )
