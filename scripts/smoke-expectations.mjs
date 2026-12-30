@@ -225,3 +225,16 @@ expectations.push(
     ),
   ),
 )
+
+// SEO : l'accueil et /dev relient les pages produits.
+expectations.push(
+  ...['fr', 'en', 'nl'].flatMap((l) =>
+    ['', '/dev'].map((p) =>
+      ok(`/${l}${p}`, {
+        label: 'liens produits',
+        contains: ['remplate', 'remplate/templates', 'remplate/faq', 'zones-tonales'].map((x) => `href="/${l}/products/${x}"`),
+      }),
+    ),
+  ),
+  ...['fr', 'en', 'nl'].map((l) => ok(`/${l}/products/zones-tonales`, { label: 'lien /dev', contains: [`href="/${l}/dev"`] })),
+)

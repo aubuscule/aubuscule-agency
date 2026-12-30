@@ -13,6 +13,13 @@ const pillars = [
   { key: 'automation', href: '/automation-ai' },
 ] as const
 
+// Our own products. `extra` is a second link on the same item.
+const products = [
+  { key: 'remplate', href: '/products/remplate', extra: { key: 'faq', href: '/products/remplate/faq' } },
+  { key: 'templates', href: '/products/remplate/templates', extra: null },
+  { key: 'zonesTonales', href: '/products/zones-tonales', extra: null },
+] as const
+
 export function HubHome() {
   const t = useTranslations('home')
   const heroRef = useRef<HTMLElement>(null)
@@ -53,6 +60,31 @@ export function HubHome() {
             </Link>
           ))}
         </section>
+      </section>
+
+      <section className="hub-more" aria-labelledby="hub-products-heading">
+        <div className="hub-more-header">
+          <h2 className="hub-more-h2" id="hub-products-heading">{t('products.title')}</h2>
+          <p className="hub-more-lead">{t('products.lead')}</p>
+        </div>
+        <ul className="hub-products" role="list">
+          {products.map((product) => (
+            <li key={product.key} className="hub-product">
+              <h3 className="hub-product-title">{t(`products.${product.key}.title`)}</h3>
+              <p className="hub-product-desc">{t(`products.${product.key}.desc`)}</p>
+              <div className="hub-product-links">
+                <Link href={product.href} className="hub-product-link">{t(`products.${product.key}.link`)}</Link>
+                {product.extra && (
+                  <Link href={product.extra.href} className="hub-product-link">{t(`products.${product.key}.${product.extra.key}`)}</Link>
+                )}
+              </div>
+            </li>
+          ))}
+        </ul>
+        <div className="hub-more-header hub-start">
+          <h2 className="hub-more-h2">{t('start.title')}</h2>
+          <p className="hub-more-lead">{t('start.text')}</p>
+        </div>
       </section>
     </main>
   )

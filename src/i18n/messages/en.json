@@ -46,6 +46,30 @@
         "title": "Automate what eats your time",
         "desc": "Emails sorted, records filled in, quotes drafted. One fixed price per automation, no forced subscription."
       }
+    },
+    "products": {
+      "title": "Our own tools",
+      "lead": "Each one started from a real need, on a tablet or with an instrument.",
+      "remplate": {
+        "title": "Remplate",
+        "desc": "A Mac app that sends your own templates to a reMarkable tablet over Wi-Fi, without touching system files.",
+        "link": "Discover Remplate",
+        "faq": "Frequently asked questions"
+      },
+      "templates": {
+        "title": "Free reMarkable templates",
+        "desc": "Future Log, Daily Log and a monthly bundle in PNG, for the reMarkable 2, Paper Pure, Paper Pro and Paper Pro Move.",
+        "link": "See the templates"
+      },
+      "zonesTonales": {
+        "title": "Tonal Zones",
+        "desc": "Chord tables in a PDF for moving from one key to another, based on Alexandre Furnelle’s method.",
+        "link": "Discover Tonal Zones"
+      }
+    },
+    "start": {
+      "title": "Getting started",
+      "text": "Tell us what eats your time or what your project is missing, and we will talk it over on a call. We work from Brussels."
     }
   },
   "testimonials": {
@@ -276,7 +300,20 @@
     "ctaDesc": "A one-time 29 € purchase. Immediate download.",
     "trust1": "Interactive PDF",
     "trust2": "Lifetime access",
-    "trust3": "Secure payment"
+    "trust3": "Secure payment",
+    "reading": {
+      "title": "How to read a table",
+      "p1": "Pick a key on the first page. Its table brings together that key, its dominant and its subdominant, each with its relative minor.",
+      "p2": "Every seventh chord is marked with its degree. Chords built on the same note sit in the same column, so you can see what two keys share and where to cross from one to the other.",
+      "p3": "At the foot of the page, a link takes you to the parallel minor scale, which often lends chords."
+    },
+    "origin": {
+      "title": "Where this PDF comes from",
+      "p1": "The method is Alexandre Furnelle’s and draws on a background in teaching harmony. We designed the PDF and wrote the tool that produces the tables.",
+      "p2": "Every key has the same layout. Once you can read the first table, you can read the others.",
+      "p3": "It is the same work as our custom software: start from a precise need and turn it into a tool you can open and use.",
+      "devLink": "See what we build"
+    }
   },
   "dev": {
     "meta": {
@@ -396,7 +433,9 @@
           ],
           "linkText": "Discover Remplate",
           "linkHref": "/products/remplate",
-          "external": false
+          "external": false,
+          "templatesText": "Free templates",
+          "faqText": "Frequently asked questions"
         },
         "aubuscores": {
           "num": "02",

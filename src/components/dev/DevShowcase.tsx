@@ -230,7 +230,7 @@ export function DevShowcase() {
                 <h3 className="dev-project-title">{t(`items.${key}.title`)}</h3>
                 <p className="dev-project-summary">{t(`items.${key}.summary`)}</p>
 
-                <div className="dev-project-footer">
+                <div className={`dev-project-footer${key === 'remplate' ? ' dev-project-footer--links' : ''}`}>
                   {linkHref === null ? (
                     <>
                       <p className="dev-project-note">{linkText}</p>
@@ -258,6 +258,17 @@ export function DevShowcase() {
                         <polyline points="12 5 19 12 12 19" />
                       </svg>
                     </Link>
+                  )}
+                  {/* Remplate has two more public pages than its main link. */}
+                  {key === 'remplate' && (
+                    <>
+                      <Link href="/products/remplate/templates" className="dev-project-link">
+                        {t('items.remplate.templatesText')}
+                      </Link>
+                      <Link href="/products/remplate/faq" className="dev-project-link">
+                        {t('items.remplate.faqText')}
+                      </Link>
+                    </>
                   )}
                 </div>
               </div>
