@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
-import { NextIntlClientProvider } from 'next-intl'
-import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
-import { pickMessages } from '@/i18n/pick'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { INSTAGRAM_URL, LINKEDIN_URL, SITE_URL } from '@/lib/site'
+// the dev visuals need only illustration.css (global); the rack illustration needs its .rk rules
+import '@/components/forfait-ia/forfait-ia.css'
 import '@/components/hub/hub.css'
 import { HubHome } from '@/components/hub/HubHome'
 
@@ -47,10 +47,7 @@ export async function generateMetadata({
 export default async function HubPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
   setRequestLocale(locale)
-  const [messages, t] = await Promise.all([
-    getMessages(),
-    getTranslations({ locale, namespace: 'meta' }),
-  ])
+  const t = await getTranslations({ locale, namespace: 'meta' })
 
   // One @graph: the Organization is referenced by @id from the /dev and /design pillars.
   const jsonLd = {
@@ -88,9 +85,7 @@ export default async function HubPage({ params }: { params: Promise<{ locale: st
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <NextIntlClientProvider locale={locale} messages={pickMessages(messages, ['home', 'nav'])}>
-        <HubHome />
-      </NextIntlClientProvider>
+      <HubHome />
     </>
   )
 }

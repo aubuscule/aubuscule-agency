@@ -20,7 +20,7 @@ function Visual240({ children }: { children: (dots: string) => React.ReactNode }
   )
 }
 
-function AubuscoresVisual() {
+export function AubuscoresVisual() {
   return (
     <Visual240>
       {(d) => (
@@ -53,7 +53,7 @@ function AubuscoresVisual() {
   )
 }
 
-function RemplateVisual() {
+export function RemplateVisual() {
   return (
     <Visual240>
       {(d) => (
@@ -82,7 +82,7 @@ function RemplateVisual() {
   )
 }
 
-function DetourVisual() {
+export function DetourVisual() {
   const m = useDotsId()
   return (
     <svg className="il" width="240" height="130" viewBox="0 0 240 130" aria-hidden="true" focusable="false">

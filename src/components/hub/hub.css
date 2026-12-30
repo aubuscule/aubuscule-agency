@@ -1,20 +1,19 @@
 .hub-page {
   position: relative;
-  min-height: 100vh;
   display: flex;
   flex-direction: column;
   background: var(--bg);
   color: var(--ink);
 }
+
+/* ---- Intro: the lockup, the call, and the three outputs ---- */
 .hub-hero {
   position: relative;
-  flex: 1 1 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: var(--sp-6);
-  padding: var(--sp-16) var(--sp-10);
+  gap: var(--sp-3_5);
+  padding: var(--sp-8) var(--sp-10) 0;
   background:
     radial-gradient(ellipse 80% 160% at 50% 90%, var(--hero-grad-center) 0%, var(--hero-grad-mid) 40%, var(--hero-grad-edge) 100%);
   overflow: hidden;
@@ -28,33 +27,18 @@
   z-index: 0;
   pointer-events: none;
 }
-.hub-hero-parallax,
+.hub-hero-mark,
 .hub-h1,
-.hub-sub {
+.hub-sub,
+.hub-hero .hub-cta,
+.patch-outputs {
   position: relative;
   z-index: 1;
 }
-.hub-hero--visible .hub-hero-parallax,
-.hub-hero--visible .hub-h1,
-.hub-hero--visible .hub-sub {
-  opacity: 1;
-  transform: translateY(0);
-}
-.hub-hero-parallax {
-  opacity: 0;
-  transform: translateY(var(--sp-6));
-  transition: opacity 1.2s cubic-bezier(.23,1,.32,1),
-              transform 0.5s cubic-bezier(.25,.1,.25,1);
-  will-change: transform;
-}
 .hub-mark-svg { width: 100px; height: 100px; color: var(--accent); --mark-color: var(--accent); }
 .hub-h1 {
-  margin-top: calc(var(--sp-4) * -1);
+  margin-top: calc(var(--sp-2) * -1);
   font-size: 48px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.04;
-  opacity: 0;
-  transform: translateY(var(--sp-5));
-  transition: opacity 1s cubic-bezier(.23,1,.32,1) .15s, transform 1s cubic-bezier(.23,1,.32,1) .15s;
-  
   background: linear-gradient(90deg, var(--hero-accent-1) 0%, var(--hero-accent-2) 50%, var(--hero-accent-1) 100%);
   background-size: 200% auto;
   background-position: 200% center;
@@ -71,82 +55,271 @@
 }
 
 .hub-sub {
-  font-size: 17px; line-height: 1.65; color: var(--ink-soft);
-  text-align: center; max-width: 620px; margin-inline: auto;
-  opacity: 0;
-  transform: translateY(var(--sp-4));
-  transition: opacity .9s cubic-bezier(.23,1,.32,1) .35s, transform .9s cubic-bezier(.23,1,.32,1) .35s;
+  font-size: 22px; line-height: 1.5; color: var(--ink);
+  text-align: center; max-width: 720px; margin-inline: auto;
+  text-wrap: balance;
 }
+.hub-cta { align-self: center; text-decoration: none; }
 
-/* Below the hero: one section per kind of page, then how a project starts. */
-.hub-more {
+/* The column every panel and cable is measured against */
+.patch-col {
   width: 100%;
   max-width: 1040px;
-  margin: 0 auto;
-  padding: var(--sp-16) var(--sp-10);
+  margin-inline: auto;
 }
-.hub-more-header { display: flex; flex-direction: column; gap: var(--sp-3); text-align: center; }
-.hub-more-h2 { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
-.hub-more-lead { font-size: 15px; line-height: 1.65; color: var(--ink-soft); max-width: 620px; margin-inline: auto; }
-.hub-products {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--sp-5);
-  margin-top: var(--sp-8);
+
+/* A rack faceplate: surface, two tinted ears holding the screws */
+.patch-plate {
+  position: relative;
+  background: var(--surface);
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .07);
 }
-.hub-product {
+.patch-plate::before,
+.patch-plate::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 32px;
+  background: color-mix(in srgb, var(--accent) 9%, var(--surface));
+  pointer-events: none;
+}
+.patch-plate::before { left: 0; border-radius: 3px 0 0 3px; }
+.patch-plate::after { right: 0; border-radius: 0 3px 3px 0; }
+.patch-screws i {
+  position: absolute;
+  z-index: 1;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1.3px solid var(--ink-mute);
+  background: var(--surface);
+}
+.patch-screws i::after {
+  content: '';
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  top: calc(50% - 0.65px);
+  border-top: 1.3px solid var(--ink-mute);
+  transform: rotate(var(--turn, 30deg));
+}
+.patch-screws i:nth-child(1) { top: 14px; left: 9.5px; --turn: 12deg; }
+.patch-screws i:nth-child(2) { top: 14px; right: 9.5px; --turn: 71deg; }
+.patch-screws i:nth-child(3) { bottom: 14px; left: 9.5px; --turn: 160deg; }
+.patch-screws i:nth-child(4) { bottom: 14px; right: 9.5px; --turn: 104deg; }
+
+/* The output strip at the foot of the intro */
+.patch-outputs {
+  margin-top: var(--sp-2);
+  border-radius: 3px 3px 0 0;
+}
+.patch-outputs ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); }
+.patch-outputs li + li { border-left: 1px solid var(--hairline); }
+.patch-output {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: var(--sp-2_5);
+  padding: var(--sp-4) var(--sp-2) var(--sp-2_5); /* the jack's centre sits 23px above the edge */
+  color: var(--ink);
+  text-decoration: none;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
+  font-size: 11px;
+  line-height: 1.4;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.patch-output:hover { color: var(--accent); }
+.patch-output:active .patch-jack { transform: scale(0.9); }
+.patch-jack {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--ink-faint);
+  background: radial-gradient(circle, var(--bg) 0 6px, var(--surface) 6.5px);
+}
+.patch-output:hover .patch-jack,
+.patch-outputs li:first-child .patch-jack { border-color: var(--accent); }
+
+/* ---- The rack ---- */
+.patch-bay { padding: 0 var(--sp-10) var(--sp-16); }
+
+/* A cable run, from the jack 23px inside one unit to the jack 23px inside the next */
+.patch-cable {
+  --gap: 88px;
+  position: relative;
+  height: calc(var(--gap) + 46px);
+  margin-block: -23px;
+  z-index: 2;
+  pointer-events: none;
+}
+.patch-cable--automation { --gap: 48px; }
+.patch-cable-line { display: block; width: 100%; height: 100%; overflow: visible; }
+.patch-cable-line path { fill: none; stroke: var(--accent); stroke-width: 4.5; stroke-linecap: round; }
+.patch-cable-narrow { display: none; }
+.patch-cable .patch-jack {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-color: var(--accent);
+  z-index: -1; /* under the cable */
+}
+.patch-plug {
+  position: absolute;
+  width: 12px;
+  height: 22px;
+  border-radius: 3px;
+  background: var(--accent);
+  transform: translateX(-50%);
+}
+.patch-jack--from { left: var(--from); top: 0; }
+.patch-jack--to { left: var(--to); top: 100%; }
+.patch-plug--from { left: var(--from); top: -6px; }
+.patch-plug--to { left: var(--to); bottom: -6px; }
+
+.patch-panel {
+  padding: var(--sp-16) var(--sp-16) var(--sp-12);
+  scroll-margin-top: var(--sp-20);
+}
+.patch-bus {
+  position: absolute;
+  top: 0;
+  left: 32px;
+  width: calc(100% - 64px);
+  height: 46px;
+}
+
+.patch-head { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-12); }
+.patch-intro { display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-4); max-width: 520px; }
+.patch-h2 { color: var(--ink); font-size: 32px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.12; text-wrap: balance; }
+.patch-panel--automation .patch-h2 { font-size: 40px; }
+.patch-lead { font-size: 16px; line-height: 1.65; color: var(--ink-soft); }
+.patch-link { margin-top: var(--sp-2); text-decoration: none; }
+.patch-rack { flex: 0 1 440px; min-width: 0; }
+.patch-rack svg { display: block; width: 100%; height: auto; }
+
+/* Channels: same anatomy everywhere, divided by hairlines, never boxed */
+.patch-channels {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--sp-12);
+  margin-top: var(--sp-10);
   border-top: 1px solid var(--hairline);
-  padding-top: var(--sp-5);
 }
-.hub-product-title { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
-.hub-product-desc { font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
-.hub-product-links { display: flex; flex-wrap: wrap; column-gap: var(--sp-5); margin-top: auto; }
-.hub-product-link {
-  font-size: 14.5px;
-  font-weight: 500;
-  color: var(--accent);
-  padding-block: var(--sp-1_5);
-  text-underline-offset: 4px;
+.patch-channel { position: relative; padding-top: var(--sp-6); }
+.patch-channel + .patch-channel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--sp-6) * -1);
+  border-left: 1px solid var(--hairline);
 }
-.hub-products--pairs { grid-template-columns: repeat(2, 1fr); }
-.hub-section + .hub-section { margin-top: var(--sp-16); }
-.hub-section-all { display: block; width: fit-content; margin: var(--sp-6) auto 0; }
+.patch-channel-title { color: var(--ink); font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
+.patch-channel-text { margin-top: var(--sp-2); font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
 
-@media (max-width: 899px) {
-  .hub-more { padding: var(--sp-12) var(--sp-6); }
+/* The work, on a screen above its channel */
+.patch-screen {
+  aspect-ratio: 240 / 140;
+  margin-bottom: var(--sp-5);
+  border-radius: 2px;
+  background: var(--bg);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.patch-screen > svg { width: 92%; height: 100%; }
+.patch-screen > img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.patch-logos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  width: 100%;
+  height: 100%;
+  background: #f4efe6; /* logos are drawn for a light ground, in both themes (as on /design) */
+}
+.patch-logos img { width: 100%; height: 100%; min-height: 0; object-fit: contain; padding: var(--sp-3); }
+
+/* The last unit: where the cable ends, on the booking button */
+.patch-end {
+  max-width: 640px;
+  margin-inline: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-4);
 }
 
-@media (max-width: 719px) {
-  .hub-more { padding: var(--sp-10) var(--sp-5); }
-  .hub-products { grid-template-columns: 1fr; max-width: 480px; margin-inline: auto; }
+/* The one authored motion: the runs below the first are patched as they scroll into view. Drawn by default. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .patch-cable--dev .patch-cable-line,
+    .patch-cable--design .patch-cable-line,
+    .patch-cable--start .patch-cable-line {
+      animation: patch-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 45%;
+    }
+  }
+}
+@keyframes patch-draw {
+  from { clip-path: inset(-8px -8px 100% -8px); }
+  to { clip-path: inset(-8px -8px -8px -8px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hub-hero-parallax,
-  .hub-h1,
-  .hub-sub {
-    opacity: 1;
-    transform: none !important;
-    transition: none;
-  }
+  .hub-h1 { animation: none; }
 }
 
 @media (max-width: 899px) {
-  .hub-hero { gap: var(--sp-5); padding: var(--sp-12) var(--sp-6); }
+  .hub-hero { padding: var(--sp-7) var(--sp-6) 0; }
   .hub-mark-svg { width: 72px; height: 72px; }
   .hub-h1 { font-size: 40px; }
+  .hub-sub { font-size: 19px; }
+  .patch-bay { padding: 0 var(--sp-6) var(--sp-12); }
+  .patch-panel { padding: var(--sp-16) var(--sp-14) var(--sp-12); }
+  .patch-head { flex-direction: column; align-items: stretch; gap: var(--sp-8); }
+  .patch-rack { flex: none; width: 100%; max-width: 440px; margin-inline: auto; }
 }
 
+/* One column: channels stack, the cable runs straight down under the first output */
 @media (max-width: 719px) {
   .hub-h1 { font-size: 38px; }
+  .patch-bay { padding: 0 var(--sp-5) var(--sp-10); }
+  .patch-channels { grid-template-columns: 1fr; }
+  .patch-channel { padding-block: var(--sp-6) var(--sp-2); }
+  .patch-channel + .patch-channel { border-top: 1px solid var(--hairline); }
+  .patch-channel + .patch-channel::before { content: none; }
+  .patch-h2,
+  .patch-panel--automation .patch-h2 { font-size: 28px; }
+  .patch-cable,
+  .patch-cable--automation { --gap: 40px; }
+  .patch-cable-wide { display: none; }
+  .patch-cable-narrow { display: inline; }
+  .patch-jack--from,
+  .patch-jack--to,
+  .patch-plug--from,
+  .patch-plug--to { left: 16.667%; }
 }
 
 @media (max-width: 479px) {
-  .hub-hero { padding: var(--sp-10) var(--sp-5); }
+  .hub-hero { padding: var(--sp-5) var(--sp-5) 0; }
   .hub-h1 { font-size: 32px; }
+  .hub-sub { font-size: 17px; }
   .hub-mark-svg { width: 56px; height: 56px; }
+  .patch-plate::before,
+  .patch-plate::after { width: 18px; }
+  .patch-screws i { width: 9px; height: 9px; }
+  .patch-screws i:nth-child(1),
+  .patch-screws i:nth-child(3) { left: 4.5px; }
+  .patch-screws i:nth-child(2),
+  .patch-screws i:nth-child(4) { right: 4.5px; }
+  .patch-bus { left: 18px; width: calc(100% - 36px); }
+  .patch-panel { padding: var(--sp-16) var(--sp-8) var(--sp-12); }
+  .patch-output { font-size: 10px; letter-spacing: 0.04em; }
 }

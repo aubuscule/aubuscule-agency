@@ -62,10 +62,10 @@ expectations.push(
     ok(`/${l}`, {
       label: 'accueil',
       contains: [`href="/${l}/dev"`, `href="/${l}/design"`, `href="/${l}/automation-ai"`, 'Automation', '"@type":"Organization"', '"@id":"https://www.aubuscule.com/#organization"', '"founder"', 'linkedin.com/in/borisrorsvort', 'icon.svg'],
-      // Une section par type de page, l'offre IA en premier, puis nos outils.
-      match: new RegExp(['automation', 'dev', 'design', 'products'].map((k) => `id="hub-${k}-heading"`).join('[\\s\\S]*')),
-      notMatch: [/class="hub-card/, /Services aux artistes|Services for artists|Diensten voor artiesten/, /<title>[^<]*[Ss]tudio/],
-      count: [{ pattern: /class="hub-section"/g, n: 4 }, { pattern: /class="hub-product"/g, n: 13 }],
+      // Un panneau par offre, l'IA en premier, puis « Pour commencer » ; l'appel est proposé en haut et en bas.
+      match: new RegExp(['automation', 'dev', 'design', 'start'].map((k) => `id="hub-${k}-heading"`).join('[\\s\\S]*')),
+      notMatch: [/class="hub-(card|product)/, /hub-products-heading/, /Services aux artistes|Services for artists|Diensten voor artiesten/, /<title>[^<]*[Ss]tudio/],
+      count: [{ pattern: /class="patch-channel"/g, n: 9 }, { pattern: /class="btn-primary hub-cta"/g, n: 2 }],
     }),
   ),
   ok('/nl', { label: 'accueil nl', contains: ['Ontwikkeling', 'Software en apps op maat'] }),
@@ -228,15 +228,13 @@ expectations.push(
   ),
 )
 
-// SEO : l'accueil et /dev relient les pages produits.
+// SEO : /dev relie les pages produits (l'accueil mène à /dev).
 expectations.push(
-  ...['fr', 'en', 'nl'].flatMap((l) =>
-    ['', '/dev'].map((p) =>
-      ok(`/${l}${p}`, {
-        label: 'liens produits',
-        contains: ['remplate', 'remplate/templates', 'remplate/faq', 'zones-tonales'].map((x) => `href="/${l}/products/${x}"`),
-      }),
-    ),
+  ...['fr', 'en', 'nl'].map((l) =>
+    ok(`/${l}/dev`, {
+      label: 'liens produits',
+      contains: ['remplate', 'remplate/templates', 'remplate/faq', 'zones-tonales'].map((x) => `href="/${l}/products/${x}"`),
+    }),
   ),
   ...['fr', 'en', 'nl'].map((l) => ok(`/${l}/products/zones-tonales`, { label: 'lien /dev', contains: [`href="/${l}/dev"`] })),
 )

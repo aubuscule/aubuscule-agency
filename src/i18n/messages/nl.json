@@ -29,6 +29,7 @@
   },
   "home": {
     "subtitle": "Wij ontwerpen uw visuele identiteit, geven uw softwareideeën vorm en automatiseren uw saaie taken.",
+    "pillarsSectionLabel": "Wat wij doen",
     "pillars": {
       "dev": {
         "label": "Ontwikkeling",
@@ -44,30 +45,6 @@
         "label": "Automation",
         "title": "Automatiseer wat uw tijd opslorpt",
         "desc": "Met het Forfait IA laat ik wat uw team met de hand overtypt over aan een automatisering die op uw tools aansluit. Een vaste prijs per automatisering, zonder verplicht abonnement."
-      }
-    },
-    "products": {
-      "title": "Onze eigen tools",
-      "lead": "Ze zijn ontstaan uit echte behoeften, op een tablet, bij een instrument of bij het zoeken naar optredens.",
-      "remplate": {
-        "title": "Remplate",
-        "desc": "Een Mac-app die uw eigen sjablonen via wifi op een reMarkable-tablet zet, zonder aan systeembestanden te komen.",
-        "link": "Ontdek Remplate",
-        "faq": "Veelgestelde vragen"
-      },
-      "templates": {
-        "title": "Gratis reMarkable-sjablonen",
-        "desc": "Future Log, Daily Log en een maandpakket in PNG, voor de reMarkable 2, Paper Pure, Paper Pro en Paper Pro Move.",
-        "link": "Bekijk de sjablonen"
-      },
-      "zonesTonales": {
-        "title": "Tonale Zones",
-        "desc": "Akkoordtabellen in een pdf om van de ene toonsoort naar de andere te gaan, volgens de methode van Alexandre Furnelle.",
-        "link": "Ontdek Tonale Zones"
-      },
-      "booking": {
-        "title": "Boekingsassistent",
-        "desc": "Een Claude-plugin voor artiesten met meerdere projecten: hij zoekt zalen, bereidt de e-mails voor en houdt antwoorden, herinneringen en concerten bij in uw Google Sheet. Elke e-mail blijft een concept dat u zelf verstuurt, en uw gegevens staan in uw eigen Google-account."
       }
     },
     "start": {

@@ -29,6 +29,7 @@
   },
   "home": {
     "subtitle": "On conçoit et dessine votre identité graphique, on donne vie à vos idées de logiciel et on automatise vos tâches ingrates.",
+    "pillarsSectionLabel": "Ce qu’on fait",
     "pillars": {
       "dev": {
         "label": "Développement",
@@ -44,30 +45,6 @@
         "label": "Automation",
         "title": "Automatisez ce qui vous prend du temps",
         "desc": "Avec le Forfait IA, ce que votre équipe retape à la main, je le confie à une automatisation branchée sur vos outils. Un prix fixe par automatisation, sans abonnement imposé."
-      }
-    },
-    "products": {
-      "title": "Nos propres outils",
-      "lead": "Ils sont partis de besoins réels, sur une tablette, avec un instrument ou en cherchant des dates.",
-      "remplate": {
-        "title": "Remplate",
-        "desc": "Une application Mac qui envoie vos propres modèles sur une tablette reMarkable, en Wi-Fi et sans toucher aux fichiers système.",
-        "link": "Découvrir Remplate",
-        "faq": "Questions fréquentes"
-      },
-      "templates": {
-        "title": "Modèles reMarkable gratuits",
-        "desc": "Future Log, Daily Log et un pack mensuel en PNG, pour la reMarkable 2, la Paper Pure, la Paper Pro et la Paper Pro Move.",
-        "link": "Voir les modèles"
-      },
-      "zonesTonales": {
-        "title": "Zones Tonales",
-        "desc": "Des tables d’accords en PDF pour passer d’une tonalité à l’autre, d’après la méthode d’Alexandre Furnelle.",
-        "link": "Découvrir Zones Tonales"
-      },
-      "booking": {
-        "title": "Assistant de booking",
-        "desc": "Un plugin Claude pour les artistes qui mènent plusieurs projets : il trouve des salles, prépare les e-mails et suit les réponses, les relances et les concerts dans votre Google Sheets. Chaque e-mail reste un brouillon que vous envoyez vous-même, et vos données sont dans votre propre compte Google."
       }
     },
     "start": {
