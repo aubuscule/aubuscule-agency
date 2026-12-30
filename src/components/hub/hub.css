@@ -112,7 +112,7 @@
 
 /* The output strip at the foot of the intro */
 .patch-outputs {
-  margin-top: var(--sp-2);
+  margin-top: var(--sp-9);
   border-radius: 3px 3px 0 0;
 }
 .patch-outputs ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); }
@@ -321,5 +321,6 @@
   .patch-screws i:nth-child(4) { right: 4.5px; }
   .patch-bus { left: 18px; width: calc(100% - 36px); }
   .patch-panel { padding: var(--sp-16) var(--sp-8) var(--sp-12); }
+  .patch-outputs { margin-top: var(--sp-6); }
   .patch-output { font-size: 10px; letter-spacing: 0.04em; }
 }
