@@ -302,8 +302,8 @@
   },
   "zonesTonales": {
     "meta": {
-      "title": "Tonal Zones",
-      "desc": "Cover 99% of Western musical harmony in a single PDF."
+      "title": "Tonal Zones: chord tables for every key (PDF)",
+      "desc": "A 20-page PDF of chord tables for every key, with degrees, to understand chord progressions and modulations. Alexandre Furnelle’s method."
     },
     "hero": {
       "badge": "PDF · 20 PAGES",

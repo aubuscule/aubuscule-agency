@@ -46,42 +46,54 @@ export function isDirectHtmlRequest(request, url) {
   return true
 }
 
+// Preview and *.workers.dev copies must stay out of search engines. Static
+// assets never reach this worker: public/_headers carries the same rule for them.
+export function withPreviewNoindex(response, url) {
+  if (!url.hostname.endsWith('.workers.dev')) return response
+  const res = new Response(response.body, response)
+  res.headers.set('X-Robots-Tag', 'noindex')
+  return res
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url)
-
-    if (request.method === 'GET' || request.method === 'HEAD') {
-      const target = legacyRedirectTarget(url.pathname)
-      if (target) {
-        const headers = new Headers({ Location: target })
-        for (const { key, value } of securityHeaders) headers.set(key, value)
-        return new Response(null, { status: 308, headers })
-      }
-    }
-
-    // Fast path: stream prerendered HTML directly from Workers static assets
-    // without loading OpenNext middleware or JSON.parse'ing .cache files.
-    // Keeps Worker CPU around ~0–1 ms (well below the 10 ms Free plan limit).
-    if (env.ASSETS && isDirectHtmlRequest(request, url)) {
-      const assetUrl = `http://assets.local/cdn-cgi/_static_html${url.pathname}.html`
-      const assetRes = await env.ASSETS.fetch(new Request(assetUrl, { method: request.method }))
-      if (assetRes.ok) {
-        const headers = new Headers()
-        headers.set('Content-Type', 'text/html; charset=utf-8')
-        headers.set('Cache-Control', HTML_CACHE_CONTROL)
-        headers.set('Vary', HTML_VARY)
-        for (const { key, value } of securityHeaders) {
-          headers.set(key, value)
-        }
-        return new Response(request.method === 'HEAD' ? null : assetRes.body, {
-          status: 200,
-          headers,
-        })
-      }
-      await assetRes.body?.cancel()
-    }
-
-    const openNextWorker = await getOpenNextWorker()
-    return openNextWorker.fetch(request, env, ctx)
+    return withPreviewNoindex(await handle(request, env, ctx, url), url)
   },
+}
+
+async function handle(request, env, ctx, url) {
+  if (request.method === 'GET' || request.method === 'HEAD') {
+    const target = legacyRedirectTarget(url.pathname)
+    if (target) {
+      const headers = new Headers({ Location: target })
+      for (const { key, value } of securityHeaders) headers.set(key, value)
+      return new Response(null, { status: 308, headers })
+    }
+  }
+
+  // Fast path: stream prerendered HTML directly from Workers static assets
+  // without loading OpenNext middleware or JSON.parse'ing .cache files.
+  // Keeps Worker CPU around ~0–1 ms (well below the 10 ms Free plan limit).
+  if (env.ASSETS && isDirectHtmlRequest(request, url)) {
+    const assetUrl = `http://assets.local/cdn-cgi/_static_html${url.pathname}.html`
+    const assetRes = await env.ASSETS.fetch(new Request(assetUrl, { method: request.method }))
+    if (assetRes.ok) {
+      const headers = new Headers()
+      headers.set('Content-Type', 'text/html; charset=utf-8')
+      headers.set('Cache-Control', HTML_CACHE_CONTROL)
+      headers.set('Vary', HTML_VARY)
+      for (const { key, value } of securityHeaders) {
+        headers.set(key, value)
+      }
+      return new Response(request.method === 'HEAD' ? null : assetRes.body, {
+        status: 200,
+        headers,
+      })
+    }
+    await assetRes.body?.cancel()
+  }
+
+  const openNextWorker = await getOpenNextWorker()
+  return openNextWorker.fetch(request, env, ctx)
 }

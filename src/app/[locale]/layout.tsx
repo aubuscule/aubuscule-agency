@@ -5,6 +5,7 @@ import { ThemeProvider } from '@/components/shared/ThemeProvider'
 import { Nav } from '@/components/shared/Nav'
 import { Footer } from '@/components/shared/Footer'
 import { SITE_URL } from '@/lib/site'
+import { ORGANIZATION } from '@/lib/structured-data'
 import { NextIntlClientProvider, hasLocale } from 'next-intl'
 import { notFound } from 'next/navigation'
 import { routing } from '@/i18n/routing'
@@ -80,6 +81,12 @@ export default async function LocaleLayout({
         />
       </head>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({ '@context': 'https://schema.org', ...ORGANIZATION }),
+          }}
+        />
         <NextIntlClientProvider locale={locale} messages={chromeMessages}>
           <a href="#main-content" className="skip-link">
             {t('skipLink')}

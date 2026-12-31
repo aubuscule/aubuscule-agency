@@ -104,7 +104,7 @@
   color: var(--ink);
 }
 
-/* Mobile bottom tab bar — shown only at <= 479px (see responsive.css) */
+/* Bottom tab bar — shown only at <= 899px (see responsive.css) */
 .tabbar {
   display: none;
   position: fixed;

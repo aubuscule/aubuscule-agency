@@ -10,14 +10,14 @@ export function ZonesTonalesPage() {
 
   const getImagePath = (baseName: string) => {
     if (locale === 'en') {
-      if (baseName === 'zones-tonales-cover') return '/images/tonal-zones-cover-en.png';
-      return `/images/${baseName}-en.png`;
+      if (baseName === 'zones-tonales-cover') return '/images/tonal-zones-cover-en.webp';
+      return `/images/${baseName}-en.webp`;
     }
     if (locale === 'nl') {
-      if (baseName === 'zones-tonales-cover') return '/images/tonale-zones-cover-nl.png';
-      return `/images/${baseName}-nl.png`;
+      if (baseName === 'zones-tonales-cover') return '/images/tonale-zones-cover-nl.webp';
+      return `/images/${baseName}-nl.webp`;
     }
-    return `/images/${baseName}.png`;
+    return `/images/${baseName}.webp`;
   };
 
   return (
@@ -68,6 +68,9 @@ export function ZonesTonalesPage() {
             src={getImagePath("zones-tonales-cover")}
             alt={t("hero.title")}
             className="app-screenshot-img"
+            width={1200}
+            height={849}
+            fetchPriority="high"
           />
         </div>
       </section>
@@ -217,17 +220,26 @@ export function ZonesTonalesPage() {
           <img
             src={getImagePath("zt-page-2")}
             alt="Page 2"
-            style={{ width: "100%", borderRadius: "12px", border: "1px solid var(--border)", boxShadow: "0 1px 3px rgba(0,0,0,.07)" }}
+            width={1200}
+            height={849}
+            loading="lazy"
+            style={{ width: "100%", height: "auto", borderRadius: "12px", border: "1px solid var(--border)", boxShadow: "0 1px 3px rgba(0,0,0,.07)" }}
           />
           <img
             src={getImagePath("zt-page-4")}
             alt="Page 4"
-            style={{ width: "100%", borderRadius: "12px", border: "1px solid var(--border)", boxShadow: "0 1px 3px rgba(0,0,0,.07)" }}
+            width={1200}
+            height={849}
+            loading="lazy"
+            style={{ width: "100%", height: "auto", borderRadius: "12px", border: "1px solid var(--border)", boxShadow: "0 1px 3px rgba(0,0,0,.07)" }}
           />
           <img
             src={getImagePath("zt-page-9")}
             alt="Page 9"
-            style={{ width: "100%", borderRadius: "12px", border: "1px solid var(--border)", boxShadow: "0 1px 3px rgba(0,0,0,.07)" }}
+            width={1200}
+            height={849}
+            loading="lazy"
+            style={{ width: "100%", height: "auto", borderRadius: "12px", border: "1px solid var(--border)", boxShadow: "0 1px 3px rgba(0,0,0,.07)" }}
           />
         </div>
       </section>

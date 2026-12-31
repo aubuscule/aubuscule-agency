@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
-import { getTranslations } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { SITE_URL } from '@/lib/site'
+import { ORGANIZATION_ID } from '@/lib/structured-data'
 
 const PATH = '/automation-ai'
 
@@ -45,6 +46,48 @@ export async function generateMetadata({
   }
 }
 
-export default function AutomationAiLayout({ children }: { children: React.ReactNode }) {
-  return children
+// The page's own wording for who it serves (FAQ, "Pour qui ?").
+const AREA_SERVED: Record<string, string> = {
+  fr: 'Belgique francophone',
+  en: 'Belgium',
+  nl: 'België',
+}
+
+export default async function AutomationAiLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode
+  params: Promise<{ locale: string }>
+}) {
+  const { locale } = await params
+  setRequestLocale(locale)
+  const t = await getTranslations({ locale, namespace: 'forfaitIa.hero' })
+
+  // No Offer: the price of a package only appears in the written proposal.
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${SITE_URL}/${locale}${PATH}#service`,
+    name: 'Forfait IA',
+    serviceType: t('h1'),
+    description: t('lead'),
+    url: `${SITE_URL}/${locale}${PATH}`,
+    provider: { '@id': ORGANIZATION_ID },
+    areaServed: { '@type': 'AdministrativeArea', name: AREA_SERVED[locale] ?? AREA_SERVED.fr },
+    audience: {
+      '@type': 'BusinessAudience',
+      numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 20, maxValue: 200 },
+    },
+  }
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      {children}
+    </>
+  )
 }
