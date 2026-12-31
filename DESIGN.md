@@ -208,9 +208,9 @@ No Level 2 (modals, dropdowns) defined yet. Separation is handled by hairline bo
 
 Desktop-first at 1120px, with breakpoints in `src/styles/responsive.css` and the per-section CSS files:
 
-- **≤ 899px:** hero grids collapse to a single column
+- **≤ 899px:** hero grids collapse to a single column; nav links and the nav Contact button hide and a fixed bottom tab bar (Développement, Design, Automation, Contact) takes over (the header row needs about 880px); footer links are 44px tall
 - **≤ 719px:** multi-column grids stack; page padding drops to 24px
-- **≤ 479px:** nav links and the nav Contact button hide; a fixed bottom tab bar (Développement, Design, Automation, Contact) takes over; padding drops to 20px
+- **≤ 479px:** padding drops to 20px
 
 **Confidence: HIGH**
 

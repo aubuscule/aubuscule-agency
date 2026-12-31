@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
-import { INSTAGRAM_URL, LINKEDIN_URL, SITE_URL } from '@/lib/site'
+import { SITE_URL } from '@/lib/site'
+import { ORGANIZATION, ORGANIZATION_ID } from '@/lib/structured-data'
 // the dev visuals need only illustration.css (global); the rack illustration needs its .rk rules
 import '@/components/forfait-ia/forfait-ia.css'
 import '@/components/hub/hub.css'
@@ -60,16 +61,11 @@ export default async function HubPage({ params }: { params: Promise<{ locale: st
         url: `${SITE_URL}/${locale}`,
         description: t('siteDescription'),
         inLanguage: locale === 'fr' ? 'fr-BE' : locale === 'nl' ? 'nl-BE' : 'en-US',
-        publisher: { '@id': `${SITE_URL}/#organization` },
+        publisher: { '@id': ORGANIZATION_ID },
       },
       {
-        '@type': 'Organization',
-        '@id': `${SITE_URL}/#organization`,
-        name: 'Aubuscule',
-        url: SITE_URL,
-        logo: `${SITE_URL}/icon.svg`,
+        ...ORGANIZATION,
         founder: { '@type': 'Person', name: 'Boris Rorsvort' },
-        sameAs: [INSTAGRAM_URL, LINKEDIN_URL],
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Bruxelles',

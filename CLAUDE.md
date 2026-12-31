@@ -31,10 +31,10 @@ The site is organised around three pillars (Développement `/dev`, Design `/desi
 - **Components:** `src/components/shared/` (Nav, Footer, ContactButton, Logo, Mark, Select, ThemeProvider, ThemeToggle) and one folder per section (`hub`, `dev`, `design`, `forfait-ia`, `products`), each with its own CSS file imported by its page.
 - **Contact:** `ContactButton` is the single call to action ("Parler de votre projet"), linking to `BOOKING_URL` (cal.com). Site-wide constants (`SITE_URL`, `BOOKING_URL`, `INSTAGRAM_URL`, `LINKEDIN_URL`) are in `src/lib/site.ts`.
 - **Styles:** `src/app/globals.css` imports `src/styles/` (`tokens.css`, `reset.css`, `shared.css`, `nav.css`, `footer.css`, `responsive.css`). Global CSS only, no CSS Modules. Light and dark themes via `[data-theme]`.
-- **Navigation:** `Nav.tsx` (`'use client'`) exports `navLinks` and `isNavActive`; product pages count as the Développement pillar. Below 480 px the links move to a fixed bottom tab bar.
+- **Navigation:** `Nav.tsx` (`'use client'`) exports `navLinks` and `isNavActive`; product pages count as the Développement pillar. Below 900 px the links and the Contact button move to a fixed bottom tab bar.
 - **SEO:** `src/app/sitemap.ts` (paths × locales with hreflang), `src/app/robots.ts`.
 - **`public/img/`** — photos and the Open Graph image.
-- **Responsive breakpoints:** 899 px, 719 px, 479 px (tab bar).
+- **Responsive breakpoints:** 899 px (tab bar), 719 px, 479 px.
 
 ## Design constraints
 

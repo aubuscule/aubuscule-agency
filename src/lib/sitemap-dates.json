@@ -1,7 +1,7 @@
 {
   "": {
-    "hash": "f5d1531362a81dafd17bea1cf5f894a7d4f2d2ec2f5af4e9a273a5f2eabb0fdc",
-    "date": "2026-12-30"
+    "hash": "5517ae59ed81248a2c3edc33e2389fbd9237ca03629577853cb554d728cbc175",
+    "date": "2026-12-31"
   },
   "/dev": {
     "hash": "f7e9410c5ee626afb9225b93f18623ae3fd56b558346a3a140b68b9b6f4d1023",
@@ -12,12 +12,12 @@
     "date": "2026-12-30"
   },
   "/automation-ai": {
-    "hash": "dbcbe2cd4798ecbcc743f83cfab9bf9737849a3e4c1e1546292b825336065c97",
-    "date": "2026-12-30"
+    "hash": "2cee8be3aef1908a60709687b0edef9e029ec30518ca75081215613d3d480356",
+    "date": "2026-12-31"
   },
   "/products/remplate": {
-    "hash": "d0461615d16918f8daeb492e1e6aba114229b8d2a728a80c553b0961d4236dfb",
-    "date": "2026-12-30"
+    "hash": "d9e722462dc133ea52ccd6ef8035345753660e0ee72c0f69a20e138d2e867140",
+    "date": "2026-12-31"
   },
   "/products/remplate/templates": {
     "hash": "90c20bfa47768127c80c98ca84d70725887f803e1767e4453645e34ccbe61ce2",
@@ -28,7 +28,7 @@
     "date": "2026-12-30"
   },
   "/products/zones-tonales": {
-    "hash": "226ae588a4c8dc2f436c58911fcc4b2a13cc1c21569185f1a10a067ca8c54e2f",
-    "date": "2026-12-30"
+    "hash": "aac732aea65544105189ba543b498433566a66016e2196804db6793a0dd3bc66",
+    "date": "2026-12-31"
   }
 }

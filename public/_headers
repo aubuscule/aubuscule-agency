@@ -3,3 +3,8 @@
 # before the worker runs (no CPU cost, worker.mjs fast path untouched).
 /img/*
   Cache-Control: public, max-age=86400
+
+# Preview and *.workers.dev copies must stay out of search engines (worker.mjs
+# does the same for the responses it builds). Never matches www.aubuscule.com.
+https://:worker.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
